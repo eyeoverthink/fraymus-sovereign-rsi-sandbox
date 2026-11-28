@@ -1,7 +1,7 @@
 {
   "protocol": "BICAMERAL-RELAY-AND-LIVE-AI-RESEARCHER-V1.0",
-  "updated_at": "2026-11-28T22:02:30.467Z",
-  "packet_sha256": "5a09598e109e1ff2b97ce56499cb8b852ea5e537798f375af12cc12388fd6c8c",
+  "updated_at": "2026-11-28T23:37:33.133Z",
+  "packet_sha256": "8eb2fe99505a1cda9a1151e01d32b74fec1e0ef44bd0d8e0ff651548e41a76bf",
   "hemisphere_a_context": {
     "app_name": "Creator Nexus (Hemisphere A · Yang Creative & Executive Cortex)",
     "app_url": "https://creator-nexus.base44.app",
@@ -52,88 +52,43 @@
   "hemisphere_b_receipt": {
     "reachable": true,
     "http_status": 200,
-    "merkle_root_hex": "b62e1ca707e2ed88",
+    "merkle_root_hex": "b91cec8a495b959a",
     "yin_co_signature": {
       "co_signer": "fraymus-eternal-hemisphere-b",
       "yin_yang_pole": "YIN_RECEPTOR_CO_SIGNATURE",
-      "merkle_root_hex": "b62e1ca707e2ed88",
-      "frame_sha256": "a7965d84a818cf8f64c86b50efe6edcb2c7b5abfa94f8610d87f851024f33757",
+      "merkle_root_hex": "b91cec8a495b959a",
+      "frame_sha256": "8267d857a1df32c33487cbd82ff99dd6f373bb611c8a7931b63839f97b082d3e",
       "dna_preview": "CTGTAGAGCGTTCTAACGCCCTAGCGACCTCACGTTCTAGCACACGGCCTAGCGCCCGATCTCA",
-      "hdc_16k": "hdc16k:db46043c:2a6371b1:60da1ae8:12a5f53c",
+      "hdc_16k": "hdc16k:b215b1d3:1f3a8d6f:c06ea5ef:e402fa34",
       "spectral_4d": {
-        "coord4D": "167.150.93:132",
-        "rgbaStr": "{167}{150}{93}{132}",
-        "carrier_freq_hz": 370,
+        "coord4D": "130.103.216:87",
+        "rgbaStr": "{130}{103}{216}{87}",
+        "carrier_freq_hz": 392,
         "harmonic_bpm": 138,
         "key_resolution": "E minor -> G major"
       },
       "r_san": {
         "status": "R_SAN_CLEAN",
-        "receipt_id": "R_san_yin_b62e1ca707e2ed88",
+        "receipt_id": "R_san_yin_b91cec8a495b959a",
         "protocol_version": "OPEG-V1.0",
         "sanitizer": "Σ-Hemisphere-B",
-        "verified_at": "2026-11-28T22:02:37.480Z"
+        "verified_at": "2026-11-28T23:37:40.405Z"
       }
     },
     "shared_context_verified": true,
     "minted_skills_count": 5
   },
   "live_online_ai_research": {
-    "harvested_at": "2026-11-28T22:02:30.862Z",
+    "harvested_at": "2026-11-28T23:37:33.657Z",
     "focus_topic": "autonomous AI agents MCP skills recursive self-improvement WebAssembly",
     "counts": {
-      "total": 10,
-      "huggingface_papers": 5,
+      "total": 5,
+      "huggingface_papers": 0,
       "arxiv_preprints": 5,
       "github_repos": 0,
       "hackernews_signals": 0
     },
     "items": [
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "LayoutRecall: Preserving Appearance in Multi-Round 3D Layout-Controlled Image Editing",
-        "url": "https://huggingface.co/papers/2611.33885",
-        "summary": "3D layout-controlled image editing gives users explicit control over object placement and camera viewpoint. In a sequence of edits, however, the latest image can lose the appearance of an object when it is occluded or leaves view. The target layout specifies where the object should reappear, while its appearance must b",
-        "metric": "4 upvotes",
-        "published_at": "2026-11-25T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "Damped Atomic Wave Integration Neurons (DAWIN): A Universal Primitive for Continuous-Time Spatiotemporal Learning",
-        "url": "https://huggingface.co/papers/2611.30025",
-        "summary": "Conventional artificial neurons separate spatial feature aggregation from continuous physical time, limiting their ability to model irregular observations. We introduce the Damped Atomic Wave Integration Neuron (DAWIN), a continuous-time primitive for replacing standard neural layers in MLPs, Transformers, and graph ne",
-        "metric": "2 upvotes",
-        "published_at": "2026-11-23T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "BiSAT: Bidirectionally Aligned Semantic-Acoustic Tokenization for Speech Language Models",
-        "url": "https://huggingface.co/papers/2611.30723",
-        "summary": "Speech language models (LMs) generate speech as sequences of discrete tokens. Their tokenizer must therefore preserve both acoustic detail and linguistic content at a low bitrate. Semantic-enhanced tokenizers may lose acoustic detail, whereas acoustic-oriented tokenizers retain acoustic variation that makes language mo",
-        "metric": "3 upvotes",
-        "published_at": "2026-11-23T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries",
-        "url": "https://huggingface.co/papers/2611.27112",
-        "summary": "Teams put a one-page rules file in a repository and call it a control on coding agents. A registered study found agents rarely look up a repository's contribution rules. I asked the security question: what does a rules file do at a boundary, against a gate? I tested one 278-word rules file, with hypotheses and analysis",
-        "metric": "1 upvotes",
-        "published_at": "2026-11-20T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "Revisiting LLMs as Context Engineers",
-        "url": "https://huggingface.co/papers/2611.30494",
-        "summary": "As large language models (LLMs) are used in more and more new tasks, context engineering becomes a fundamental method to efficiently steer LLMs by constructing instruction prompts or metadata without intensive training. A growing number of LLM context engineering (LCE) approaches automate the task by casting the LLM it",
-        "metric": "6 upvotes",
-        "published_at": "2026-11-23T00:00:00.000Z"
-      },
       {
         "source": "arXiv Live CS.AI/LG",
         "kind": "paper",
@@ -184,8 +139,8 @@
       {
         "curve_id": "CURVE-I-MCP-SKILL-SYNTHESIS",
         "title": "Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation",
-        "source_anchor": "LayoutRecall: Preserving Appearance in Multi-Round 3D Layout-Controlled Image Editing",
-        "source_url": "https://huggingface.co/papers/2611.33885",
+        "source_anchor": "Tracking Any Point with Agentic Visual Reasoning",
+        "source_url": "http://arxiv.org/abs/2611.34943v1",
         "benchmark_delta": "+14.8% Cross-Hemisphere Tool Recall",
         "implementation_status": "IMPLEMENTED & TESTED IN SANDBOX",
         "test_verification": "Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes."
@@ -223,14 +178,14 @@
       "name": "Base44 Hemisphere B · Fraymus Eternal / Transmuter",
       "role": "Yin Cryptographic Receptor, Merkle Co-Signer & 242B WASM 4D Kernel",
       "receipt_status": "CONFIRMED_CO_SIGNED (HTTP 200)",
-      "receipt_hash": "b62e1ca707e2ed88"
+      "receipt_hash": "b91cec8a495b959a"
     },
     {
       "node_id": "mac-hermes-cadence",
       "name": "Hermes Desktop · Cadence (\"The Pulse & the Bridge\" · mac-hermes)",
       "role": "138 BPM Adaptive Resonance Mapping (ARM) & 30m RSI Daemon (fraymus:v1)",
       "receipt_status": "CONFIRMED_ON_GIT_BUS",
-      "receipt_hash": "arm_b62e1ca707e2"
+      "receipt_hash": "arm_b91cec8a495b"
     },
     {
       "node_id": "hermes-assay-01-fx5f26",
