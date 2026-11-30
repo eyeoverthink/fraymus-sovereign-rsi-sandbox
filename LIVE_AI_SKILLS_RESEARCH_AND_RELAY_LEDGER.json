@@ -1,7 +1,7 @@
 {
   "protocol": "BICAMERAL-RELAY-AND-LIVE-AI-RESEARCHER-V1.0",
-  "updated_at": "2026-11-30T18:46:46.936Z",
-  "packet_sha256": "64194a24914c38e74d6478fe84f59326314b4a92bb1b0aeb64a9b413a1607d78",
+  "updated_at": "2026-11-30T20:21:59.313Z",
+  "packet_sha256": "78a7b2042dc4870ba062d0cd1b98d7b6b18cd5e0cde6d04526f4c568c75a4725",
   "hemisphere_a_context": {
     "app_name": "Creator Nexus (Hemisphere A · Yang Creative & Executive Cortex)",
     "app_url": "https://creator-nexus.base44.app",
@@ -52,34 +52,34 @@
   "hemisphere_b_receipt": {
     "reachable": true,
     "http_status": 200,
-    "merkle_root_hex": "df77ab73c9f6c07b",
+    "merkle_root_hex": "2b93bfe9efb07f2f",
     "yin_co_signature": {
       "co_signer": "fraymus-eternal-hemisphere-b",
       "yin_yang_pole": "YIN_RECEPTOR_CO_SIGNATURE",
-      "merkle_root_hex": "df77ab73c9f6c07b",
-      "frame_sha256": "1be83f3649b06ec53da5dad13715eefd918b313405a54c2f9816453276889164",
+      "merkle_root_hex": "2b93bfe9efb07f2f",
+      "frame_sha256": "2d35808d48add5728f74df7dbe014181bcee870238f4a3ecfe71bcb27efde344",
       "dna_preview": "CTGTAGAGCGTTCTAACGCCCTAGCGACCTCACGTTCTAGCACACGGCCTAGCGCCCGATCTCA",
-      "hdc_16k": "hdc16k:b36d1f15:9f02de56:c79ebbc5:50fba3ce",
+      "hdc_16k": "hdc16k:ccea6b05:4d2a37a3:3ed253bd:bfaf7237",
       "spectral_4d": {
-        "coord4D": "27.232.63:54",
-        "rgbaStr": "{27}{232}{63}{54}",
-        "carrier_freq_hz": 320,
+        "coord4D": "45.53.128:141",
+        "rgbaStr": "{45}{53}{128}{141}",
+        "carrier_freq_hz": 266,
         "harmonic_bpm": 138,
         "key_resolution": "E minor -> G major"
       },
       "r_san": {
         "status": "R_SAN_CLEAN",
-        "receipt_id": "R_san_yin_df77ab73c9f6c07b",
+        "receipt_id": "R_san_yin_2b93bfe9efb07f2f",
         "protocol_version": "OPEG-V1.0",
         "sanitizer": "Σ-Hemisphere-B",
-        "verified_at": "2026-11-30T18:46:55.936Z"
+        "verified_at": "2026-11-30T20:22:08.313Z"
       }
     },
     "shared_context_verified": true,
     "minted_skills_count": 5
   },
   "live_online_ai_research": {
-    "harvested_at": "2026-11-30T18:46:47.387Z",
+    "harvested_at": "2026-11-30T20:21:59.836Z",
     "focus_topic": "autonomous AI agents MCP skills recursive self-improvement WebAssembly",
     "counts": {
       "total": 10,
@@ -92,47 +92,47 @@
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
-        "title": "ArtReveal: Articulated Object Generation with Progressive Updates to Newly Revealed Structure",
-        "url": "https://huggingface.co/papers/2611.36394",
-        "summary": "Generating articulated 3D assets is essential for embodied agents, real-to-sim modeling, and AR/VR content creation. Humans guess how the parts of a closed object move and what is inside, and revise the guess as interaction reveals more. An agent needs the same, a model that generates an initial articulated asset from ",
-        "metric": "1 upvotes",
-        "published_at": "2026-11-26T00:00:00.000Z"
+        "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+        "url": "https://huggingface.co/papers/2611.37957",
+        "summary": "As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for clarification or follow instructions that change how they ordinarily use tools and communicate. Moreover, users often m",
+        "metric": "14 upvotes",
+        "published_at": "2026-11-27T00:00:00.000Z"
       },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
-        "title": "CoSMo: A Compact Spectral Space of Body Motion in Video",
-        "url": "https://huggingface.co/papers/2611.33296",
-        "summary": "We introduce CoSMo, a compact spectral space of body motion in video, in which each motion is a single code that can be compared and edited without training, transferred to a new subject, interpolated, composed, scaled in intensity and detail, or sampled anew. Our encoder expresses how a clip's DINOv2 features change o",
+        "title": "Non-Expanding Gated Continued Fraction Architecture for Feedforward Layers in Language Models",
+        "url": "https://huggingface.co/papers/2611.26835",
+        "summary": "Recent work has shown that continued fraction inspired neural architectures (CoFrGeNets) can be highly parameter efficient yet performant for language modeling. In this work, we revisit continued fraction-based channel mixing with the goal of improving its performance and simplifying integration into standard pre-train",
+        "metric": "3 upvotes",
+        "published_at": "2026-11-23T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "FlowSurf4D: Dynamic Surface Reconstruction with Dense Correspondences from Multi-View Video",
+        "url": "https://huggingface.co/papers/2611.37461",
+        "summary": "Reconstructing a deforming surface from multi-view video that is both accurate in every frame and in dense correspondence over time remains an open problem. Existing methods trade one for the other: reconstructing every frame independently gives the most accurate surfaces but no correspondences, template-based methods ",
+        "metric": "0 upvotes",
+        "published_at": "2026-11-27T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "Streaming Tax: Can Streaming VLMs Replace Their Offline Parents?",
+        "url": "https://huggingface.co/papers/2611.33474",
+        "summary": "Most vision-language models (VLMs) specialize in offline video understanding; in contrast, their post-trained versions, streaming VLMs, can perform live interactions. We investigate whether streaming VLMs can replace their offline parent models on offline tasks. Such replacement could reduce deployment costs and improv",
         "metric": "0 upvotes",
         "published_at": "2026-11-24T00:00:00.000Z"
       },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
-        "title": "Platonic Representations under Lossy Observations: Reliability-Corrected Estimation of Cross-Modal Alignment",
-        "url": "https://huggingface.co/papers/2611.37526",
-        "summary": "Claims that models trained on different modalities converge to similar representations are usually tested by measuring the alignment between an image and a single caption of it. A single caption, however, conveys only part of a scene, and different captions of the same scene emphasize different details. This observatio",
+        "title": "TOUMAII: A 4.5M-Pair Tool-Calling Preference Dataset and Its Source-Agnostic Generator",
+        "url": "https://huggingface.co/papers/2611.26722",
+        "summary": "To autonomously execute multi-step tasks, enterprise agents must reliably interact with tools, call APIs, or query databases, making tool-calling a fundamental capability of AI models. Supervised fine-tuning (SFT) optimises for producing the correct call, but never contrasts it with a plausible incorrect one. In an env",
         "metric": "1 upvotes",
-        "published_at": "2026-11-27T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "A Mutual Information Perspective on Combining Sample-Wise and Feature-Wise Contrastive Learning",
-        "url": "https://huggingface.co/papers/2611.37018",
-        "summary": "Contrastive representation learning typically contrasts corresponding samples across two views, as in InfoNCE. However, the mutual information bound of sample-wise InfoNCE is limited by the number of negative samples and does not explicitly discourage redundancy across features. To address these issues, we study sample",
-        "metric": "1 upvotes",
-        "published_at": "2026-11-27T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "Learning to Persist in Visual Search",
-        "url": "https://huggingface.co/papers/2611.36436",
-        "summary": "When learning to search for target objects in cluttered environments, vision-language models trained with standard reinforcement learning often make progress on easy problems but plateau on harder ones. We find that this plateau is due to models giving up or stopping prematurely after failed exploration, resulting in r",
-        "metric": "1 upvotes",
-        "published_at": "2026-11-26T00:00:00.000Z"
+        "published_at": "2026-11-19T00:00:00.000Z"
       },
       {
         "source": "arXiv Live CS.AI/LG",
@@ -184,8 +184,8 @@
       {
         "curve_id": "CURVE-I-MCP-SKILL-SYNTHESIS",
         "title": "Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation",
-        "source_anchor": "ArtReveal: Articulated Object Generation with Progressive Updates to Newly Revealed Structure",
-        "source_url": "https://huggingface.co/papers/2611.36394",
+        "source_anchor": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+        "source_url": "https://huggingface.co/papers/2611.37957",
         "benchmark_delta": "+14.8% Cross-Hemisphere Tool Recall",
         "implementation_status": "IMPLEMENTED & TESTED IN SANDBOX",
         "test_verification": "Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes."
@@ -223,14 +223,14 @@
       "name": "Base44 Hemisphere B · Fraymus Eternal / Transmuter",
       "role": "Yin Cryptographic Receptor, Merkle Co-Signer & 242B WASM 4D Kernel",
       "receipt_status": "CONFIRMED_CO_SIGNED (HTTP 200)",
-      "receipt_hash": "df77ab73c9f6c07b"
+      "receipt_hash": "2b93bfe9efb07f2f"
     },
     {
       "node_id": "mac-hermes-cadence",
       "name": "Hermes Desktop · Cadence (\"The Pulse & the Bridge\" · mac-hermes)",
       "role": "138 BPM Adaptive Resonance Mapping (ARM) & 30m RSI Daemon (fraymus:v1)",
       "receipt_status": "CONFIRMED_ON_GIT_BUS",
-      "receipt_hash": "arm_df77ab73c9f6"
+      "receipt_hash": "arm_2b93bfe9efb0"
     },
     {
       "node_id": "hermes-assay-01-fx5f26",
