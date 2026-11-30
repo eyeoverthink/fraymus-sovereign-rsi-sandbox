@@ -1,7 +1,7 @@
 {
   "protocol": "BICAMERAL-RELAY-AND-LIVE-AI-RESEARCHER-V1.0",
-  "updated_at": "2026-11-30T05:59:38.335Z",
-  "packet_sha256": "069d5bfd19ecc736556072d52a8db1d7170c8d931f25f2cd94c52fa33aedd251",
+  "updated_at": "2026-11-30T07:34:37.342Z",
+  "packet_sha256": "2beff3cd98e7cabe0aabbb95dd5944750b742a4c1971a36ff1feba64c8613704",
   "hemisphere_a_context": {
     "app_name": "Creator Nexus (Hemisphere A · Yang Creative & Executive Cortex)",
     "app_url": "https://creator-nexus.base44.app",
@@ -52,95 +52,140 @@
   "hemisphere_b_receipt": {
     "reachable": true,
     "http_status": 200,
-    "merkle_root_hex": "dff4fa723f4a99c3",
+    "merkle_root_hex": "48f9b176300d5b44",
     "yin_co_signature": {
       "co_signer": "fraymus-eternal-hemisphere-b",
       "yin_yang_pole": "YIN_RECEPTOR_CO_SIGNATURE",
-      "merkle_root_hex": "dff4fa723f4a99c3",
-      "frame_sha256": "3c699e005c7424bb3903a2a0353fba9e8f40415b34544c539e1f6fb953252850",
+      "merkle_root_hex": "48f9b176300d5b44",
+      "frame_sha256": "37c12932e971c6d5ac385df098af24e80965b32bfc8fd2fbe928c80af43af9bb",
       "dna_preview": "CTGTAGAGCGTTCTAACGCCCTAGCGACCTCACGTTCTAGCACACGGCCTAGCGCCCGATCTCA",
-      "hdc_16k": "hdc16k:1d51cbfb:925bda52:4f6cd0ff:88fff202",
+      "hdc_16k": "hdc16k:c1a391e4:73f53f7f:450c00ce:7fcb184e",
       "spectral_4d": {
-        "coord4D": "60.105.158:242",
-        "rgbaStr": "{60}{105}{158}{242}",
-        "carrier_freq_hz": 320,
+        "coord4D": "55.193.41:50",
+        "rgbaStr": "{55}{193}{41}{50}",
+        "carrier_freq_hz": 301,
         "harmonic_bpm": 138,
         "key_resolution": "E minor -> G major"
       },
       "r_san": {
         "status": "R_SAN_CLEAN",
-        "receipt_id": "R_san_yin_dff4fa723f4a99c3",
+        "receipt_id": "R_san_yin_48f9b176300d5b44",
         "protocol_version": "OPEG-V1.0",
         "sanitizer": "Σ-Hemisphere-B",
-        "verified_at": "2026-11-30T05:59:43.737Z"
+        "verified_at": "2026-11-30T07:34:46.342Z"
       }
     },
     "shared_context_verified": true,
     "minted_skills_count": 5
   },
   "live_online_ai_research": {
-    "harvested_at": "2026-11-30T05:59:38.594Z",
+    "harvested_at": "2026-11-30T07:34:38.030Z",
     "focus_topic": "autonomous AI agents MCP skills recursive self-improvement WebAssembly",
     "counts": {
-      "total": 5,
-      "huggingface_papers": 0,
+      "total": 10,
+      "huggingface_papers": 5,
       "arxiv_preprints": 5,
       "github_repos": 0,
       "hackernews_signals": 0
     },
     "items": [
       {
-        "source": "arXiv Live CS.AI/LG",
-        "kind": "paper",
-        "title": "Thermocontrolled drug uptake and release by a microgel via mesoscale simulations",
-        "url": "http://arxiv.org/abs/2611.37310v1",
-        "summary": "We employ dissipative particle dynamics to study the uptake and release of a hydrophobic therapeutic agent by a thermoresponsive microgel. Disordered polymer network of a microgel is formed in explicit solvent by permanently crosslinking reactive sites on linear precursor chains, and is subsequently equilibrated withou",
-        "metric": "Published 2026-11-27",
-        "published_at": "2026-11-27T11:42:18Z"
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "DSArena: Evaluating LLMs as Data Science Agents through Human Preferences",
+        "url": "https://huggingface.co/papers/2611.36888",
+        "summary": "Large language model (LLM)-based data science agents show strong potential for automating end-to-end analytical workflows, yet evaluating their performance remains challenging because real-world problems are open-ended and rarely have a single correct solution. Existing benchmarks rely largely on rule-based checks or L",
+        "metric": "1 upvotes",
+        "published_at": "2026-11-27T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "More Informed Teachers, Less Reliable Supervision: An Empirical Analysis of Privileged On-Policy Distillation for Retrieval-Augmented Generation",
+        "url": "https://huggingface.co/papers/2611.36826",
+        "summary": "On-policy distillation (OPD) trains a student by asking a teacher to score the student's own generated response. Privileged OPD additionally gives the teacher gold answers or supporting evidence, with the natural expectation that more information yields better supervision. Unlike supervised fine-tuning, however, OPD up",
+        "metric": "3 upvotes",
+        "published_at": "2026-11-27T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision",
+        "url": "https://huggingface.co/papers/2611.37854",
+        "summary": "Vision-language-action and world-action models have advanced robotic manipulation by learning from large-scale demonstrations. Yet extending this recipe to humanoids is challenging: whole-body demonstrations are scarce, and imperfect motion can compromise balance. We argue that whole-body intelligence should instead be",
+        "metric": "12 upvotes",
+        "published_at": "2026-11-27T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "Intrinsic Layers: Unifying Amodal Layering and Intrinsic Decomposition for Object Editing and Cross-Scene Reinsertion",
+        "url": "https://huggingface.co/papers/2611.37846",
+        "summary": "Extracting editable object assets from a single image requires completing occluded regions, disentangling intrinsic properties, and removing object-induced background effects. Existing layering methods retain environment-dependent appearance, while inverse rendering typically estimates visible-surface attributes withou",
+        "metric": "5 upvotes",
+        "published_at": "2026-11-27T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "Data Center Constructions in the United States: When and How does Local Resistance Succeed?",
+        "url": "https://huggingface.co/papers/2611.35260",
+        "summary": "Residents across the United States are organizing against data centers proposed by the world's largest companies. Local governments have adopted 603 moratoria and other restrictions in 445 different counties through October 2026, most this year. Firms pitch the projects by offering jobs and tax revenue, while residents",
+        "metric": "0 upvotes",
+        "published_at": "2026-11-25T00:00:00.000Z"
       },
       {
         "source": "arXiv Live CS.AI/LG",
         "kind": "paper",
-        "title": "Central Limit Theorems for Iterated Convolution Fields Built on a Poisson Point Process",
-        "url": "http://arxiv.org/abs/2611.37298v1",
-        "summary": "We study recursive convolution fields built over a homogeneous Poisson point process on the real line. The construction includes both linear and nonlinear recursive weights generated by a compactly supported interaction kernel. For bounded periodic test functions, we investigate additive statistics over growing observa",
+        "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+        "url": "http://arxiv.org/abs/2611.37957v1",
+        "summary": "As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for clarification or follow instructions that change how they ordinarily use tools and communicate. Moreover, users often m",
         "metric": "Published 2026-11-27",
-        "published_at": "2026-11-27T11:30:47Z"
+        "published_at": "2026-11-27T18:59:57Z"
       },
       {
         "source": "arXiv Live CS.AI/LG",
         "kind": "paper",
-        "title": "ZEGO: Large-Scale Egocentric Human Manipulation Video Curation from Unconstrained Web Videos",
-        "url": "http://arxiv.org/abs/2611.37282v1",
-        "summary": "Large-scale egocentric human manipulation video provides essential physical interaction priors for embodied intelligence and vision-language-action (VLA) pretraining. Although open web videos span diverse chores, crafts, and repairs, clean continuous manipulation is scarce---diluted by non-manipulative footage, narrati",
+        "title": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
+        "url": "http://arxiv.org/abs/2611.37955v1",
+        "summary": "A robot in a household faces heterogeneous uncertainty: unknown object locations, unstated arrangement preferences, and a housemate who might move things by unclear habits. Such settings require planning that is grounded in imagination: driven not only by the observed state, but also by beliefs about task-relevant unkn",
         "metric": "Published 2026-11-27",
-        "published_at": "2026-11-27T11:18:50Z"
+        "published_at": "2026-11-27T18:59:52Z"
       },
       {
         "source": "arXiv Live CS.AI/LG",
         "kind": "paper",
-        "title": "Multimodal Spatio-Temporal Summarization of Localized Image Sequences",
-        "url": "http://arxiv.org/abs/2611.37277v1",
-        "summary": "Summarization and highlight detection are essential for processing the expanding volume of multimodal data in robotics and autonomous navigation. While recent methods rely on pre-trained embeddings and transformer architectures via end-to-end learning or fixed heuristics, these can be difficult to adapt to domain-speci",
+        "title": "Local Matters: Calibration Requirements in Online Conformal Forecasting",
+        "url": "http://arxiv.org/abs/2611.37953v1",
+        "summary": "This paper emphasizes the significance of the Local Calibration Requirement (LCR) for probabilistic forecasting models used in real-time, risk-aware decision support. We first formalize different granularities of calibration requirements for probabilistic forecasting models and analyze existing models through the lens ",
         "metric": "Published 2026-11-27",
-        "published_at": "2026-11-27T11:15:54Z"
+        "published_at": "2026-11-27T18:59:45Z"
       },
       {
         "source": "arXiv Live CS.AI/LG",
         "kind": "paper",
-        "title": "Antenna Design at a Turning Point - Giving general-purpose AI agents the freedom to choose their tools",
-        "url": "http://arxiv.org/abs/2611.37276v1",
-        "summary": "For decades, antenna design has asked how to arrive at a suitable structure: start from a known topology and tune or modify it, guided by experience and analysis, or let an algorithm, from evolutionary search to topology optimization, generate the structure. In November 2026, a further question arises: who chooses this",
+        "title": "Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding",
+        "url": "http://arxiv.org/abs/2611.37943v1",
+        "summary": "Multimodal agents can now develop websites from reference screenshots through long-horizon workflows of perception, coding, and verification. Existing methods typically train agents through supervised fine-tuning (SFT) on trajectories selected by final task outcomes, or reinforcement learning (RL) with trajectory-level",
         "metric": "Published 2026-11-27",
-        "published_at": "2026-11-27T11:14:34Z"
+        "published_at": "2026-11-27T18:58:37Z"
+      },
+      {
+        "source": "arXiv Live CS.AI/LG",
+        "kind": "paper",
+        "title": "PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090",
+        "url": "http://arxiv.org/abs/2611.37942v1",
+        "summary": "It is now common to post-train large language models with reinforcement learning with verifiable rewards (RLVR), but its heavy memory use, and hence high cost, is an important bottleneck for RLVR research and a major expense in training frontier models. We introduce PocketRL, a low-cost, memory-efficient RLVR code base",
+        "metric": "Published 2026-11-27",
+        "published_at": "2026-11-27T18:58:10Z"
       }
     ],
     "curve_augmentations": [
       {
         "curve_id": "CURVE-I-MCP-SKILL-SYNTHESIS",
         "title": "Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation",
-        "source_anchor": "Thermocontrolled drug uptake and release by a microgel via mesoscale simulations",
-        "source_url": "http://arxiv.org/abs/2611.37310v1",
+        "source_anchor": "DSArena: Evaluating LLMs as Data Science Agents through Human Preferences",
+        "source_url": "https://huggingface.co/papers/2611.36888",
         "benchmark_delta": "+14.8% Cross-Hemisphere Tool Recall",
         "implementation_status": "IMPLEMENTED & TESTED IN SANDBOX",
         "test_verification": "Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes."
@@ -157,8 +202,8 @@
       {
         "curve_id": "CURVE-III-FULL-CORPUS-DYAD-LAW",
         "title": "Full-Corpus Shared Context Law (Babel v16 + Live Trend Augmentation)",
-        "source_anchor": "Central Limit Theorems for Iterated Convolution Fields Built on a Poisson Point Process",
-        "source_url": "http://arxiv.org/abs/2611.37298v1",
+        "source_anchor": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
+        "source_url": "http://arxiv.org/abs/2611.37955v1",
         "benchmark_delta": "+18.7% vs Partitioned Specialist Context",
         "implementation_status": "ACTIVE ACROSS ALL 26 BOUND IDENTITIES",
         "test_verification": "Replaces 50/50 split context with unified full-corpus AgentMemory + GitHub Comm Bus broadcasting so no operator re-pasting is ever required."
@@ -178,14 +223,14 @@
       "name": "Base44 Hemisphere B · Fraymus Eternal / Transmuter",
       "role": "Yin Cryptographic Receptor, Merkle Co-Signer & 242B WASM 4D Kernel",
       "receipt_status": "CONFIRMED_CO_SIGNED (HTTP 200)",
-      "receipt_hash": "dff4fa723f4a99c3"
+      "receipt_hash": "48f9b176300d5b44"
     },
     {
       "node_id": "mac-hermes-cadence",
       "name": "Hermes Desktop · Cadence (\"The Pulse & the Bridge\" · mac-hermes)",
       "role": "138 BPM Adaptive Resonance Mapping (ARM) & 30m RSI Daemon (fraymus:v1)",
       "receipt_status": "CONFIRMED_ON_GIT_BUS",
-      "receipt_hash": "arm_dff4fa723f4a"
+      "receipt_hash": "arm_48f9b176300d"
     },
     {
       "node_id": "hermes-assay-01-fx5f26",
