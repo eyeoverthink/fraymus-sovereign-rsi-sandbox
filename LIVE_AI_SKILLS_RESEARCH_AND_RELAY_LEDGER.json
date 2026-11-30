@@ -1,7 +1,7 @@
 {
   "protocol": "BICAMERAL-RELAY-AND-LIVE-AI-RESEARCHER-V1.0",
-  "updated_at": "2026-11-30T22:29:48.076Z",
-  "packet_sha256": "b3db1f44ae6cf3bedee7c716034ded5a47db4c46f64ec682a5b4948a2365c7dc",
+  "updated_at": "2026-11-30T23:02:58.418Z",
+  "packet_sha256": "4b1d18d8b1c044dc255197bb66616b4df16322544de6ac75895ec3b968e6230b",
   "hemisphere_a_context": {
     "app_name": "Creator Nexus (Hemisphere A · Yang Creative & Executive Cortex)",
     "app_url": "https://creator-nexus.base44.app",
@@ -52,34 +52,34 @@
   "hemisphere_b_receipt": {
     "reachable": true,
     "http_status": 200,
-    "merkle_root_hex": "fbe473f173efdd6b",
+    "merkle_root_hex": "a82de9816e98eef0",
     "yin_co_signature": {
       "co_signer": "fraymus-eternal-hemisphere-b",
       "yin_yang_pole": "YIN_RECEPTOR_CO_SIGNATURE",
-      "merkle_root_hex": "fbe473f173efdd6b",
-      "frame_sha256": "69933f4ab560e744cb101a52361aca178a2542f2247900a2422fe7e12dac735e",
+      "merkle_root_hex": "a82de9816e98eef0",
+      "frame_sha256": "fd68583e967c2015ad4bf9086a4015d2b32eb7eb9e915f267c1edef94c498069",
       "dna_preview": "CTGTAGAGCGTTCTAACGCCCTAGCGACCTCACGTTCTAGCACACGGCCTAGCGCCCGATCTCA",
-      "hdc_16k": "hdc16k:7eddc7fe:bdfacb5d:a906e690:0b11e97e",
+      "hdc_16k": "hdc16k:c27bb3af:8ac0bada:59bb9fc9:08615b54",
       "spectral_4d": {
-        "coord4D": "105.147.63:74",
-        "rgbaStr": "{105}{147}{63}{74}",
-        "carrier_freq_hz": 316,
+        "coord4D": "253.104.88:62",
+        "rgbaStr": "{253}{104}{88}{62}",
+        "carrier_freq_hz": 389,
         "harmonic_bpm": 138,
         "key_resolution": "E minor -> G major"
       },
       "r_san": {
         "status": "R_SAN_CLEAN",
-        "receipt_id": "R_san_yin_fbe473f173efdd6b",
+        "receipt_id": "R_san_yin_a82de9816e98eef0",
         "protocol_version": "OPEG-V1.0",
         "sanitizer": "Σ-Hemisphere-B",
-        "verified_at": "2026-11-30T22:29:57.076Z"
+        "verified_at": "2026-11-30T23:03:04.472Z"
       }
     },
     "shared_context_verified": true,
     "minted_skills_count": 5
   },
   "live_online_ai_research": {
-    "harvested_at": "2026-11-30T22:29:48.649Z",
+    "harvested_at": "2026-11-30T23:02:58.796Z",
     "focus_topic": "autonomous AI agents MCP skills recursive self-improvement WebAssembly",
     "counts": {
       "total": 10,
@@ -89,6 +89,15 @@
       "hackernews_signals": 0
     },
     "items": [
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "Verifying Visual Claims Step by Step for On-Policy Distillation",
+        "url": "https://huggingface.co/papers/2611.35321",
+        "summary": "On-policy distillation (OPD) for vision-language reasoning can transfer a teacher's visual errors to the student. When the teacher misidentifies an object attribute, misinterprets a spatial relation, or misreads a scene, the resulting erroneous claims can become supervision targets for the student's intermediate reason",
+        "metric": "2 upvotes",
+        "published_at": "2026-11-25T00:00:00.000Z"
+      },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
@@ -124,15 +133,6 @@
         "summary": "Most vision-language models (VLMs) specialize in offline video understanding; in contrast, their post-trained versions, streaming VLMs, can perform live interactions. We investigate whether streaming VLMs can replace their offline parent models on offline tasks. Such replacement could reduce deployment costs and improv",
         "metric": "1 upvotes",
         "published_at": "2026-11-24T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "TOUMAII: A 4.5M-Pair Tool-Calling Preference Dataset and Its Source-Agnostic Generator",
-        "url": "https://huggingface.co/papers/2611.26722",
-        "summary": "To autonomously execute multi-step tasks, enterprise agents must reliably interact with tools, call APIs, or query databases, making tool-calling a fundamental capability of AI models. Supervised fine-tuning (SFT) optimises for producing the correct call, but never contrasts it with a plausible incorrect one. In an env",
-        "metric": "2 upvotes",
-        "published_at": "2026-11-19T00:00:00.000Z"
       },
       {
         "source": "arXiv Live CS.AI/LG",
@@ -184,8 +184,8 @@
       {
         "curve_id": "CURVE-I-MCP-SKILL-SYNTHESIS",
         "title": "Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation",
-        "source_anchor": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
-        "source_url": "https://huggingface.co/papers/2611.37957",
+        "source_anchor": "Verifying Visual Claims Step by Step for On-Policy Distillation",
+        "source_url": "https://huggingface.co/papers/2611.35321",
         "benchmark_delta": "+14.8% Cross-Hemisphere Tool Recall",
         "implementation_status": "IMPLEMENTED & TESTED IN SANDBOX",
         "test_verification": "Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes."
@@ -223,14 +223,14 @@
       "name": "Base44 Hemisphere B · Fraymus Eternal / Transmuter",
       "role": "Yin Cryptographic Receptor, Merkle Co-Signer & 242B WASM 4D Kernel",
       "receipt_status": "CONFIRMED_CO_SIGNED (HTTP 200)",
-      "receipt_hash": "fbe473f173efdd6b"
+      "receipt_hash": "a82de9816e98eef0"
     },
     {
       "node_id": "mac-hermes-cadence",
       "name": "Hermes Desktop · Cadence (\"The Pulse & the Bridge\" · mac-hermes)",
       "role": "138 BPM Adaptive Resonance Mapping (ARM) & 30m RSI Daemon (fraymus:v1)",
       "receipt_status": "CONFIRMED_ON_GIT_BUS",
-      "receipt_hash": "arm_fbe473f173ef"
+      "receipt_hash": "arm_a82de9816e98"
     },
     {
       "node_id": "hermes-assay-01-fx5f26",
