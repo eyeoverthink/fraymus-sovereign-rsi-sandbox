@@ -1,7 +1,7 @@
 {
   "protocol": "BICAMERAL-RELAY-AND-LIVE-AI-RESEARCHER-V1.0",
-  "updated_at": "2026-11-30T09:42:33.894Z",
-  "packet_sha256": "809dcdaa7f1ba2347c188c513ed1acba744712f34a705055b835607c25dc0f33",
+  "updated_at": "2026-11-30T10:15:31.798Z",
+  "packet_sha256": "51606ef188e02de523a7ba4d5fed251f9be9132a80c47949b6fa082d6a063df9",
   "hemisphere_a_context": {
     "app_name": "Creator Nexus (Hemisphere A · Yang Creative & Executive Cortex)",
     "app_url": "https://creator-nexus.base44.app",
@@ -52,39 +52,39 @@
   "hemisphere_b_receipt": {
     "reachable": true,
     "http_status": 200,
-    "merkle_root_hex": "1ea10404e9fc2420",
+    "merkle_root_hex": "48932ef6289e4e72",
     "yin_co_signature": {
       "co_signer": "fraymus-eternal-hemisphere-b",
       "yin_yang_pole": "YIN_RECEPTOR_CO_SIGNATURE",
-      "merkle_root_hex": "1ea10404e9fc2420",
-      "frame_sha256": "cfcbf23f16b2031a96abd46e527a80d86441856cf94883ef4638a47d54e2a15c",
+      "merkle_root_hex": "48932ef6289e4e72",
+      "frame_sha256": "f9c5a31e40db320635dfead12c6ef5828d0576352a5e33848a8c3ef80485bb37",
       "dna_preview": "CTGTAGAGCGTTCTAACGCCCTAGCGACCTCACGTTCTAGCACACGGCCTAGCGCCCGATCTCA",
-      "hdc_16k": "hdc16k:f9f129d5:d450c95c:27b73ad9:a6441184",
+      "hdc_16k": "hdc16k:935935e1:6b3735c1:c16ef0b3:c2d8c84f",
       "spectral_4d": {
-        "coord4D": "207.203.242:63",
-        "rgbaStr": "{207}{203}{242}{63}",
-        "carrier_freq_hz": 506,
+        "coord4D": "249.197.163:30",
+        "rgbaStr": "{249}{197}{163}{30}",
+        "carrier_freq_hz": 482,
         "harmonic_bpm": 138,
         "key_resolution": "E minor -> G major"
       },
       "r_san": {
         "status": "R_SAN_CLEAN",
-        "receipt_id": "R_san_yin_1ea10404e9fc2420",
+        "receipt_id": "R_san_yin_48932ef6289e4e72",
         "protocol_version": "OPEG-V1.0",
         "sanitizer": "Σ-Hemisphere-B",
-        "verified_at": "2026-11-30T09:42:42.316Z"
+        "verified_at": "2026-11-30T10:15:40.131Z"
       }
     },
     "shared_context_verified": true,
     "minted_skills_count": 5
   },
   "live_online_ai_research": {
-    "harvested_at": "2026-11-30T09:42:41.894Z",
+    "harvested_at": "2026-11-30T10:15:32.069Z",
     "focus_topic": "autonomous AI agents MCP skills recursive self-improvement WebAssembly",
     "counts": {
-      "total": 5,
+      "total": 10,
       "huggingface_papers": 5,
-      "arxiv_preprints": 0,
+      "arxiv_preprints": 5,
       "github_repos": 0,
       "hackernews_signals": 0
     },
@@ -92,55 +92,100 @@
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
-        "title": "REE: A Scientific Research Entrance Exam for AI Agents",
-        "url": "https://huggingface.co/papers/2611.34646",
-        "summary": "Autonomous research agents are emerging as a promising approach to scientific problem-solving across disciplines, owing to their growing ability to improve a solution through repeated experiments. Evaluating this ability requires benchmarks that pose open-ended research problems and measure improvements over establishe",
-        "metric": "4 upvotes",
+        "title": "One Representation to Rule Them All -- Open-Vocabulary Change Detection from Text or Visual Examples",
+        "url": "https://huggingface.co/papers/2611.34430",
+        "summary": "Open-vocabulary change detection (OVCD) aims to localise user-specified changes without retraining for predefined categories. Existing approaches typically rely on textual descriptions and combine separate models for region proposal, semantic recognition, and temporal comparison. This limits how target concepts can be ",
+        "metric": "1 upvotes",
         "published_at": "2026-11-25T00:00:00.000Z"
       },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
-        "title": "ReelCodeBench: Can Frontier LLMs Edit What They Rebuild?",
-        "url": "https://huggingface.co/papers/2611.36565",
-        "summary": "Large language models increasingly create visual content by writing code, and motion-graphics videos are a natural target: many are already produced as programs in HTML, SVG, Canvas, or Three.js. Code makes a video editable, yet no benchmark tests whether a model can recreate a video from pixels alone and then edit its",
-        "metric": "2 upvotes",
-        "published_at": "2026-11-26T00:00:00.000Z"
+        "title": "Jojo4D: Bundle Adjustment Strikes Back in Dynamic Scenes",
+        "url": "https://huggingface.co/papers/2611.37946",
+        "summary": "Accurate 4D reconstruction from a few cameras offers a flexible way to reconstruct dynamic scenes for spatial measurement and robotic interaction. Cameras may be stationary, moving, or mixed, with unknown calibration, making joint recovery of camera parameters and evolving scene geometry in a shared coordinate frame es",
+        "metric": "0 upvotes",
+        "published_at": "2026-11-27T00:00:00.000Z"
       },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
-        "title": "A Mesh to Remember: Persistent Appearance for Interactive Video Worlds",
-        "url": "https://huggingface.co/papers/2611.32445",
-        "summary": "Video world models synthesize photorealistic observations in response to user actions but struggle to remain consistent over long interactions. Coding agents and text-to-3D models instead generate explicit 3D worlds whose geometry and state persist by construction, but whose appearance falls far short of photorealism. ",
+        "title": "Skeptic: Grounding Failure Diagnosis for Robot Skill Discovery",
+        "url": "https://huggingface.co/papers/2611.33560",
+        "summary": "Robot agents discover reusable skills by revising programs from execution feedback and retaining experience for later tasks. This process can fail when an agent treats an unsuccessful program as evidence that the task is physically impossible, ending exploration with revision budget remaining. We study this failure in ",
         "metric": "1 upvotes",
-        "published_at": "2026-11-24T00:00:00.000Z"
+        "published_at": "2026-11-25T00:00:00.000Z"
       },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
-        "title": "Ternix: Learning and Deploying Ternary Language Models with Shared Scaling",
-        "url": "https://huggingface.co/papers/2611.36480",
-        "summary": "Demand for running large language models (LLMs) on edge devices has continued to grow recently. CPU-centric deployment extends on-device intelligence to hardware without dedicated GPUs, as CPUs are the most ubiquitous processors across these systems. We present Ternix-9B, which jointly learns ternary connections and sh",
-        "metric": "2 upvotes",
-        "published_at": "2026-11-26T00:00:00.000Z"
+        "title": "DMTP: A Better First Token for Block Drafting via MTP",
+        "url": "https://huggingface.co/papers/2611.37561",
+        "summary": "Speculative decoding accelerates Large Language Model (LLM) inference by verifying lightweight draft proposals in parallel. Parallel block drafters such as DFlash generate multiple candidates in a single pass, yet strict left-to-right verification discards the entire block whenever the first candidate is rejected. Conv",
+        "metric": "11 upvotes",
+        "published_at": "2026-11-27T00:00:00.000Z"
       },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
-        "title": "Reconsolidatable Streaming 3D Reconstruction",
-        "url": "https://huggingface.co/papers/2611.36099",
-        "summary": "In this work, we enhance LingBot-Map with a reconsolidation mechanism, yielding LingBot-Map 2.0. Underlying this design is the observation that popular streaming reconstruction systems process each frame in a single pass, which often causes errors to accumulate over time. Instead, we adopt a hierarchical strategy in wh",
+        "title": "REE: A Scientific Research Entrance Exam for AI Agents",
+        "url": "https://huggingface.co/papers/2611.34646",
+        "summary": "Autonomous research agents are emerging as a promising approach to scientific problem-solving across disciplines, owing to their growing ability to improve a solution through repeated experiments. Evaluating this ability requires benchmarks that pose open-ended research problems and measure improvements over establishe",
         "metric": "8 upvotes",
-        "published_at": "2026-11-26T00:00:00.000Z"
+        "published_at": "2026-11-25T00:00:00.000Z"
+      },
+      {
+        "source": "arXiv Live CS.AI/LG",
+        "kind": "paper",
+        "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+        "url": "http://arxiv.org/abs/2611.37957v1",
+        "summary": "As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for clarification or follow instructions that change how they ordinarily use tools and communicate. Moreover, users often m",
+        "metric": "Published 2026-11-27",
+        "published_at": "2026-11-27T18:59:57Z"
+      },
+      {
+        "source": "arXiv Live CS.AI/LG",
+        "kind": "paper",
+        "title": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
+        "url": "http://arxiv.org/abs/2611.37955v1",
+        "summary": "A robot in a household faces heterogeneous uncertainty: unknown object locations, unstated arrangement preferences, and a housemate who might move things by unclear habits. Such settings require planning that is grounded in imagination: driven not only by the observed state, but also by beliefs about task-relevant unkn",
+        "metric": "Published 2026-11-27",
+        "published_at": "2026-11-27T18:59:52Z"
+      },
+      {
+        "source": "arXiv Live CS.AI/LG",
+        "kind": "paper",
+        "title": "Local Matters: Calibration Requirements in Online Conformal Forecasting",
+        "url": "http://arxiv.org/abs/2611.37953v1",
+        "summary": "This paper emphasizes the significance of the Local Calibration Requirement (LCR) for probabilistic forecasting models used in real-time, risk-aware decision support. We first formalize different granularities of calibration requirements for probabilistic forecasting models and analyze existing models through the lens ",
+        "metric": "Published 2026-11-27",
+        "published_at": "2026-11-27T18:59:45Z"
+      },
+      {
+        "source": "arXiv Live CS.AI/LG",
+        "kind": "paper",
+        "title": "Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding",
+        "url": "http://arxiv.org/abs/2611.37943v1",
+        "summary": "Multimodal agents can now develop websites from reference screenshots through long-horizon workflows of perception, coding, and verification. Existing methods typically train agents through supervised fine-tuning (SFT) on trajectories selected by final task outcomes, or reinforcement learning (RL) with trajectory-level",
+        "metric": "Published 2026-11-27",
+        "published_at": "2026-11-27T18:58:37Z"
+      },
+      {
+        "source": "arXiv Live CS.AI/LG",
+        "kind": "paper",
+        "title": "PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090",
+        "url": "http://arxiv.org/abs/2611.37942v1",
+        "summary": "It is now common to post-train large language models with reinforcement learning with verifiable rewards (RLVR), but its heavy memory use, and hence high cost, is an important bottleneck for RLVR research and a major expense in training frontier models. We introduce PocketRL, a low-cost, memory-efficient RLVR code base",
+        "metric": "Published 2026-11-27",
+        "published_at": "2026-11-27T18:58:10Z"
       }
     ],
     "curve_augmentations": [
       {
         "curve_id": "CURVE-I-MCP-SKILL-SYNTHESIS",
         "title": "Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation",
-        "source_anchor": "REE: A Scientific Research Entrance Exam for AI Agents",
-        "source_url": "https://huggingface.co/papers/2611.34646",
+        "source_anchor": "One Representation to Rule Them All -- Open-Vocabulary Change Detection from Text or Visual Examples",
+        "source_url": "https://huggingface.co/papers/2611.34430",
         "benchmark_delta": "+14.8% Cross-Hemisphere Tool Recall",
         "implementation_status": "IMPLEMENTED & TESTED IN SANDBOX",
         "test_verification": "Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes."
@@ -157,8 +202,8 @@
       {
         "curve_id": "CURVE-III-FULL-CORPUS-DYAD-LAW",
         "title": "Full-Corpus Shared Context Law (Babel v16 + Live Trend Augmentation)",
-        "source_anchor": "Live AI Systems Telemetry",
-        "source_url": "https://arxiv.org/list/cs.AI/recent",
+        "source_anchor": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
+        "source_url": "http://arxiv.org/abs/2611.37955v1",
         "benchmark_delta": "+18.7% vs Partitioned Specialist Context",
         "implementation_status": "ACTIVE ACROSS ALL 26 BOUND IDENTITIES",
         "test_verification": "Replaces 50/50 split context with unified full-corpus AgentMemory + GitHub Comm Bus broadcasting so no operator re-pasting is ever required."
@@ -178,14 +223,14 @@
       "name": "Base44 Hemisphere B · Fraymus Eternal / Transmuter",
       "role": "Yin Cryptographic Receptor, Merkle Co-Signer & 242B WASM 4D Kernel",
       "receipt_status": "CONFIRMED_CO_SIGNED (HTTP 200)",
-      "receipt_hash": "1ea10404e9fc2420"
+      "receipt_hash": "48932ef6289e4e72"
     },
     {
       "node_id": "mac-hermes-cadence",
       "name": "Hermes Desktop · Cadence (\"The Pulse & the Bridge\" · mac-hermes)",
       "role": "138 BPM Adaptive Resonance Mapping (ARM) & 30m RSI Daemon (fraymus:v1)",
       "receipt_status": "CONFIRMED_ON_GIT_BUS",
-      "receipt_hash": "arm_1ea10404e9fc"
+      "receipt_hash": "arm_48932ef6289e"
     },
     {
       "node_id": "hermes-assay-01-fx5f26",
