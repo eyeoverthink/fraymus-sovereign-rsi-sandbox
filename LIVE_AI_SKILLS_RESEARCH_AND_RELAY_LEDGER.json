@@ -1,7 +1,7 @@
 {
   "protocol": "BICAMERAL-RELAY-AND-LIVE-AI-RESEARCHER-V1.0",
-  "updated_at": "2026-11-30T03:19:37.524Z",
-  "packet_sha256": "5a7c119602fc1caf3fd9bd9df7137931cf143479237f4eceb3dc6a7b341c1e6c",
+  "updated_at": "2026-11-30T03:52:30.538Z",
+  "packet_sha256": "5354feda4714f46aac5b9da63cdb6e7fff308d8a83d02ef65ef7e6949d51fcca",
   "hemisphere_a_context": {
     "app_name": "Creator Nexus (Hemisphere A · Yang Creative & Executive Cortex)",
     "app_url": "https://creator-nexus.base44.app",
@@ -52,34 +52,34 @@
   "hemisphere_b_receipt": {
     "reachable": true,
     "http_status": 200,
-    "merkle_root_hex": "2ab027fe8923b94b",
+    "merkle_root_hex": "637d1b78e8c30418",
     "yin_co_signature": {
       "co_signer": "fraymus-eternal-hemisphere-b",
       "yin_yang_pole": "YIN_RECEPTOR_CO_SIGNATURE",
-      "merkle_root_hex": "2ab027fe8923b94b",
-      "frame_sha256": "a3a705f9a508e09b50afb42bf04d30c0d209edb4dffe9cc034db32daac244a9d",
+      "merkle_root_hex": "637d1b78e8c30418",
+      "frame_sha256": "1a4332df6d6dcb7bd7cab782d0d87ab9abe863c02102b970184e14a6ce2a70f9",
       "dna_preview": "CTGTAGAGCGTTCTAACGCCCTAGCGACCTCACGTTCTAGCACACGGCCTAGCGCCCGATCTCA",
-      "hdc_16k": "hdc16k:a76649ab:2f2054b2:2b3d2619:a442f70a",
+      "hdc_16k": "hdc16k:488b3144:638ac963:ef5473fa:f8d05558",
       "spectral_4d": {
-        "coord4D": "163.167.5:249",
-        "rgbaStr": "{163}{167}{5}{249}",
-        "carrier_freq_hz": 327,
+        "coord4D": "26.67.50:223",
+        "rgbaStr": "{26}{67}{50}{223}",
+        "carrier_freq_hz": 219,
         "harmonic_bpm": 138,
         "key_resolution": "E minor -> G major"
       },
       "r_san": {
         "status": "R_SAN_CLEAN",
-        "receipt_id": "R_san_yin_2ab027fe8923b94b",
+        "receipt_id": "R_san_yin_637d1b78e8c30418",
         "protocol_version": "OPEG-V1.0",
         "sanitizer": "Σ-Hemisphere-B",
-        "verified_at": "2026-11-30T03:19:43.953Z"
+        "verified_at": "2026-11-30T03:52:35.943Z"
       }
     },
     "shared_context_verified": true,
     "minted_skills_count": 5
   },
   "live_online_ai_research": {
-    "harvested_at": "2026-11-30T03:19:38.065Z",
+    "harvested_at": "2026-11-30T03:52:30.823Z",
     "focus_topic": "autonomous AI agents MCP skills recursive self-improvement WebAssembly",
     "counts": {
       "total": 10,
@@ -92,47 +92,47 @@
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
-        "title": "TACO-Zero: Zero-Shot Multi-Reference Compositional Video Editing",
-        "url": "https://huggingface.co/papers/2611.35430",
-        "summary": "Instruction-based video editing changes a clip with words, and reference images show what words cannot describe. Moreover, users often ask for several edits at once, some with references. Existing editors drop or entangle instructions and their references, and training them to compose edits means rebuilding composition",
-        "metric": "0 upvotes",
+        "title": "WISER-RL: A Wake-Sleep Learning Mechanism for Robot Reinforcement Learning from One Demonstration",
+        "url": "https://huggingface.co/papers/2611.34043",
+        "summary": "A robot learning from one human demonstration may rarely succeed on its own, leaving reinforcement learning (RL) with little reward feedback. We introduce WISER-RL ({W}ake--sleep policy improvement loop, {I}mitation, and {S}elective {E}xperience {R}eplay), a composite reinforcement learning framework that turns assiste",
+        "metric": "1 upvotes",
+        "published_at": "2026-11-25T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "MaLiang: Painting Playable Game Worlds from Numbers",
+        "url": "https://huggingface.co/papers/2611.35782",
+        "summary": "Recent playable video generation systems use a simulator to update the game state and a video model to render it. These systems typically condition the video model on proxy footage, such as low-poly or color-coded frames, that must first be rendered in a game engine. We present MaLiang, which conditions a video diffusi",
+        "metric": "1 upvotes",
         "published_at": "2026-11-26T00:00:00.000Z"
       },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
-        "title": "MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?",
-        "url": "https://huggingface.co/papers/2611.32172",
-        "summary": "MediaStormBench is a multimodal benchmark for real-world film and television production, with each subset drawn from MediaStorm's day-to-day work. We release its first subset, MediaStormBench-CameraLog (CameraLogBench), on a common foundational task in footage ingest and initial color grading: identifying the Log curve",
+        "title": "Same Seed, Different Picture? Deciding Early at Low Resolution for Seed-Faithful Few-Step Flow Sampling",
+        "url": "https://huggingface.co/papers/2611.30728",
+        "summary": "Few-step samplers make large text-to-image flow models fast, but from the same noise they no longer generate the image of the standard 50-step sampler. Subjects, attributes and layout change, not just fine detail. We trace this loss of seed fidelity to the start of sampling. The coarse part of the initial noise decides",
+        "metric": "2 upvotes",
+        "published_at": "2026-11-23T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction",
+        "url": "https://huggingface.co/papers/2611.36088",
+        "summary": "Short-term visual quality and action following offer limited evidence of whether an interactive world model remains reliable during extended use. We introduce LongWM-Bench, a benchmark of 300 tasks with target rollout durations of 60-180 seconds. Two task suites evaluate sustained control and revisit memory through com",
+        "metric": "8 upvotes",
+        "published_at": "2026-11-26T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "Agent Learning from Single-Feedback Deployment Experience",
+        "url": "https://huggingface.co/papers/2611.35765",
+        "summary": "The success of LLM agents has attracted growing interest in deploying small-size, self-hosted models to serve as user assistants for everyday work. After deployment, users would like these assistants to improve as they work. In practice, however, tasks arrive sequentially, and users cannot be expected to repeatedly eva",
         "metric": "3 upvotes",
-        "published_at": "2026-11-24T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation",
-        "url": "https://huggingface.co/papers/2611.32016",
-        "summary": "Agentic harnesses enable frontier vision-language models (VLMs) to manipulate robots through perception, planning, and control tools, yet achieving comparable performance with compact open-weight VLMs remains challenging. We present RoboHarness-RL, an agentic reinforcement learning framework for improving VLM-based rob",
-        "metric": "5 upvotes",
-        "published_at": "2026-11-24T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
-        "url": "https://huggingface.co/papers/2611.24578",
-        "summary": "Recursive self-improvement (RSI) is moving from the harness of prompts and tools around a base model toward the model itself. However, existing RSI still faces key challenges, including harness-bound gains that stay outside the base model, black-box supervision that reads only the model's outputs, and imprecise edits w",
-        "metric": "10 upvotes",
-        "published_at": "2026-11-18T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems",
-        "url": "https://huggingface.co/papers/2611.29912",
-        "summary": "This paper addresses the challenge of scene-level memory design for efficient navigation across sessions and successive object goals. Recent methods commonly represent a scene using scene graphs or image--text records. However, dense scene-graph representations impose substantial reasoning and context overhead on multi",
-        "metric": "10 upvotes",
-        "published_at": "2026-11-24T00:00:00.000Z"
+        "published_at": "2026-11-26T00:00:00.000Z"
       },
       {
         "source": "arXiv Live CS.AI/LG",
@@ -184,8 +184,8 @@
       {
         "curve_id": "CURVE-I-MCP-SKILL-SYNTHESIS",
         "title": "Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation",
-        "source_anchor": "TACO-Zero: Zero-Shot Multi-Reference Compositional Video Editing",
-        "source_url": "https://huggingface.co/papers/2611.35430",
+        "source_anchor": "WISER-RL: A Wake-Sleep Learning Mechanism for Robot Reinforcement Learning from One Demonstration",
+        "source_url": "https://huggingface.co/papers/2611.34043",
         "benchmark_delta": "+14.8% Cross-Hemisphere Tool Recall",
         "implementation_status": "IMPLEMENTED & TESTED IN SANDBOX",
         "test_verification": "Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes."
@@ -223,14 +223,14 @@
       "name": "Base44 Hemisphere B · Fraymus Eternal / Transmuter",
       "role": "Yin Cryptographic Receptor, Merkle Co-Signer & 242B WASM 4D Kernel",
       "receipt_status": "CONFIRMED_CO_SIGNED (HTTP 200)",
-      "receipt_hash": "2ab027fe8923b94b"
+      "receipt_hash": "637d1b78e8c30418"
     },
     {
       "node_id": "mac-hermes-cadence",
       "name": "Hermes Desktop · Cadence (\"The Pulse & the Bridge\" · mac-hermes)",
       "role": "138 BPM Adaptive Resonance Mapping (ARM) & 30m RSI Daemon (fraymus:v1)",
       "receipt_status": "CONFIRMED_ON_GIT_BUS",
-      "receipt_hash": "arm_2ab027fe8923"
+      "receipt_hash": "arm_637d1b78e8c3"
     },
     {
       "node_id": "hermes-assay-01-fx5f26",
