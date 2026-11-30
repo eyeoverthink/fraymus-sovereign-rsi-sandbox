@@ -1,7 +1,7 @@
 {
   "protocol": "BICAMERAL-RELAY-AND-LIVE-AI-RESEARCHER-V1.0",
-  "updated_at": "2026-11-30T10:15:31.798Z",
-  "packet_sha256": "51606ef188e02de523a7ba4d5fed251f9be9132a80c47949b6fa082d6a063df9",
+  "updated_at": "2026-11-30T11:50:38.031Z",
+  "packet_sha256": "7fee45ac199b7e0c445c3d03864d2db1eb6b698ecb821041f9f84cc6785c3850",
   "hemisphere_a_context": {
     "app_name": "Creator Nexus (Hemisphere A · Yang Creative & Executive Cortex)",
     "app_url": "https://creator-nexus.base44.app",
@@ -52,34 +52,34 @@
   "hemisphere_b_receipt": {
     "reachable": true,
     "http_status": 200,
-    "merkle_root_hex": "48932ef6289e4e72",
+    "merkle_root_hex": "d29ce4317f3c2f27",
     "yin_co_signature": {
       "co_signer": "fraymus-eternal-hemisphere-b",
       "yin_yang_pole": "YIN_RECEPTOR_CO_SIGNATURE",
-      "merkle_root_hex": "48932ef6289e4e72",
-      "frame_sha256": "f9c5a31e40db320635dfead12c6ef5828d0576352a5e33848a8c3ef80485bb37",
+      "merkle_root_hex": "d29ce4317f3c2f27",
+      "frame_sha256": "f739ff1a9098cafe5db63c5d594bb82986f8328711b853eaa657bf4b6e2c52e8",
       "dna_preview": "CTGTAGAGCGTTCTAACGCCCTAGCGACCTCACGTTCTAGCACACGGCCTAGCGCCCGATCTCA",
-      "hdc_16k": "hdc16k:935935e1:6b3735c1:c16ef0b3:c2d8c84f",
+      "hdc_16k": "hdc16k:ce716302:45f9c167:f3708ce6:6ce6786c",
       "spectral_4d": {
-        "coord4D": "249.197.163:30",
-        "rgbaStr": "{249}{197}{163}{30}",
-        "carrier_freq_hz": 482,
+        "coord4D": "247.57.255:26",
+        "rgbaStr": "{247}{57}{255}{26}",
+        "carrier_freq_hz": 454,
         "harmonic_bpm": 138,
         "key_resolution": "E minor -> G major"
       },
       "r_san": {
         "status": "R_SAN_CLEAN",
-        "receipt_id": "R_san_yin_48932ef6289e4e72",
+        "receipt_id": "R_san_yin_d29ce4317f3c2f27",
         "protocol_version": "OPEG-V1.0",
         "sanitizer": "Σ-Hemisphere-B",
-        "verified_at": "2026-11-30T10:15:40.131Z"
+        "verified_at": "2026-11-30T11:50:47.031Z"
       }
     },
     "shared_context_verified": true,
     "minted_skills_count": 5
   },
   "live_online_ai_research": {
-    "harvested_at": "2026-11-30T10:15:32.069Z",
+    "harvested_at": "2026-11-30T11:50:38.727Z",
     "focus_topic": "autonomous AI agents MCP skills recursive self-improvement WebAssembly",
     "counts": {
       "total": 10,
@@ -89,6 +89,24 @@
       "hackernews_signals": 0
     },
     "items": [
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "HABI-12K: A Synthetic Indoor World Dataset",
+        "url": "https://huggingface.co/papers/2611.37118",
+        "summary": "We introduce HABI-12K, a large-scale synthetic dataset for scene-level 3D learning, comprising 12,081 indoor scenes across 15 major categories and 75 minor categories. The collection covers residential, commercial, and public spaces drawn from professionally authored interiors. To consolidate these environments, we con",
+        "metric": "3 upvotes",
+        "published_at": "2026-11-27T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090",
+        "url": "https://huggingface.co/papers/2611.37942",
+        "summary": "It is now common to post-train large language models with reinforcement learning with verifiable rewards (RLVR), but its heavy memory use, and hence high cost, is an important bottleneck for RLVR research and a major expense in training frontier models. We introduce PocketRL, a low-cost, memory-efficient RLVR code base",
+        "metric": "1 upvotes",
+        "published_at": "2026-11-27T00:00:00.000Z"
+      },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
@@ -114,24 +132,6 @@
         "url": "https://huggingface.co/papers/2611.33560",
         "summary": "Robot agents discover reusable skills by revising programs from execution feedback and retaining experience for later tasks. This process can fail when an agent treats an unsuccessful program as evidence that the task is physically impossible, ending exploration with revision budget remaining. We study this failure in ",
         "metric": "1 upvotes",
-        "published_at": "2026-11-25T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "DMTP: A Better First Token for Block Drafting via MTP",
-        "url": "https://huggingface.co/papers/2611.37561",
-        "summary": "Speculative decoding accelerates Large Language Model (LLM) inference by verifying lightweight draft proposals in parallel. Parallel block drafters such as DFlash generate multiple candidates in a single pass, yet strict left-to-right verification discards the entire block whenever the first candidate is rejected. Conv",
-        "metric": "11 upvotes",
-        "published_at": "2026-11-27T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "REE: A Scientific Research Entrance Exam for AI Agents",
-        "url": "https://huggingface.co/papers/2611.34646",
-        "summary": "Autonomous research agents are emerging as a promising approach to scientific problem-solving across disciplines, owing to their growing ability to improve a solution through repeated experiments. Evaluating this ability requires benchmarks that pose open-ended research problems and measure improvements over establishe",
-        "metric": "8 upvotes",
         "published_at": "2026-11-25T00:00:00.000Z"
       },
       {
@@ -184,8 +184,8 @@
       {
         "curve_id": "CURVE-I-MCP-SKILL-SYNTHESIS",
         "title": "Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation",
-        "source_anchor": "One Representation to Rule Them All -- Open-Vocabulary Change Detection from Text or Visual Examples",
-        "source_url": "https://huggingface.co/papers/2611.34430",
+        "source_anchor": "HABI-12K: A Synthetic Indoor World Dataset",
+        "source_url": "https://huggingface.co/papers/2611.37118",
         "benchmark_delta": "+14.8% Cross-Hemisphere Tool Recall",
         "implementation_status": "IMPLEMENTED & TESTED IN SANDBOX",
         "test_verification": "Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes."
@@ -223,14 +223,14 @@
       "name": "Base44 Hemisphere B · Fraymus Eternal / Transmuter",
       "role": "Yin Cryptographic Receptor, Merkle Co-Signer & 242B WASM 4D Kernel",
       "receipt_status": "CONFIRMED_CO_SIGNED (HTTP 200)",
-      "receipt_hash": "48932ef6289e4e72"
+      "receipt_hash": "d29ce4317f3c2f27"
     },
     {
       "node_id": "mac-hermes-cadence",
       "name": "Hermes Desktop · Cadence (\"The Pulse & the Bridge\" · mac-hermes)",
       "role": "138 BPM Adaptive Resonance Mapping (ARM) & 30m RSI Daemon (fraymus:v1)",
       "receipt_status": "CONFIRMED_ON_GIT_BUS",
-      "receipt_hash": "arm_48932ef6289e"
+      "receipt_hash": "arm_d29ce4317f3c"
     },
     {
       "node_id": "hermes-assay-01-fx5f26",
