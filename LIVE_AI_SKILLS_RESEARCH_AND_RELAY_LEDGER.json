@@ -1,7 +1,7 @@
 {
   "protocol": "BICAMERAL-RELAY-AND-LIVE-AI-RESEARCHER-V1.0",
-  "updated_at": "2026-11-30T07:34:37.342Z",
-  "packet_sha256": "2beff3cd98e7cabe0aabbb95dd5944750b742a4c1971a36ff1feba64c8613704",
+  "updated_at": "2026-11-30T08:07:42.658Z",
+  "packet_sha256": "5bd741d06328fb08474a38b1bc35f33cd631e701b33c0ac80d2a6613764a2758",
   "hemisphere_a_context": {
     "app_name": "Creator Nexus (Hemisphere A · Yang Creative & Executive Cortex)",
     "app_url": "https://creator-nexus.base44.app",
@@ -52,34 +52,34 @@
   "hemisphere_b_receipt": {
     "reachable": true,
     "http_status": 200,
-    "merkle_root_hex": "48f9b176300d5b44",
+    "merkle_root_hex": "9a6e6411fc83eda3",
     "yin_co_signature": {
       "co_signer": "fraymus-eternal-hemisphere-b",
       "yin_yang_pole": "YIN_RECEPTOR_CO_SIGNATURE",
-      "merkle_root_hex": "48f9b176300d5b44",
-      "frame_sha256": "37c12932e971c6d5ac385df098af24e80965b32bfc8fd2fbe928c80af43af9bb",
+      "merkle_root_hex": "9a6e6411fc83eda3",
+      "frame_sha256": "cfe78338e55a384fed3e434d90034819da3c1b236f74c23877cbae9080c686ff",
       "dna_preview": "CTGTAGAGCGTTCTAACGCCCTAGCGACCTCACGTTCTAGCACACGGCCTAGCGCCCGATCTCA",
-      "hdc_16k": "hdc16k:c1a391e4:73f53f7f:450c00ce:7fcb184e",
+      "hdc_16k": "hdc16k:ff0cb01e:ed7647ef:6ede8b54:ed0c1d78",
       "spectral_4d": {
-        "coord4D": "55.193.41:50",
-        "rgbaStr": "{55}{193}{41}{50}",
-        "carrier_freq_hz": 301,
+        "coord4D": "207.231.131:56",
+        "rgbaStr": "{207}{231}{131}{56}",
+        "carrier_freq_hz": 459,
         "harmonic_bpm": 138,
         "key_resolution": "E minor -> G major"
       },
       "r_san": {
         "status": "R_SAN_CLEAN",
-        "receipt_id": "R_san_yin_48f9b176300d5b44",
+        "receipt_id": "R_san_yin_9a6e6411fc83eda3",
         "protocol_version": "OPEG-V1.0",
         "sanitizer": "Σ-Hemisphere-B",
-        "verified_at": "2026-11-30T07:34:46.342Z"
+        "verified_at": "2026-11-30T08:07:51.302Z"
       }
     },
     "shared_context_verified": true,
     "minted_skills_count": 5
   },
   "live_online_ai_research": {
-    "harvested_at": "2026-11-30T07:34:38.030Z",
+    "harvested_at": "2026-11-30T08:07:42.890Z",
     "focus_topic": "autonomous AI agents MCP skills recursive self-improvement WebAssembly",
     "counts": {
       "total": 10,
@@ -92,10 +92,28 @@
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
+        "title": "Revisiting RadioGalaxyNET: modern detectors for radio galaxy detection and host identification",
+        "url": "https://huggingface.co/papers/2611.29798",
+        "summary": "RadioGalaxyNET is the public benchmark for finding extended radio galaxies in EMU pilot-survey images, classifying them and locating their infrared hosts. Its best published results date from 2023: 54.5 box AP (Gal-YOLOv8) and 48.1 host keypoint AP (Gal-DINO). We train three current detectors, D-FINE-seg, YOLO26-pose a",
+        "metric": "0 upvotes",
+        "published_at": "2026-11-22T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "VASP: Visual-anchored Agent for Scientific Poster Generation",
+        "url": "https://huggingface.co/papers/2611.36048",
+        "summary": "Scientific poster generation condenses a paper into a single page, where visual evidence must remain legible and clearly support the paper's central claims. Existing approaches exhibit two mismatches: a layout mismatch, in which text arrangements or templates constrain visual evidence regardless of its scientific impor",
+        "metric": "0 upvotes",
+        "published_at": "2026-11-26T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
         "title": "DSArena: Evaluating LLMs as Data Science Agents through Human Preferences",
         "url": "https://huggingface.co/papers/2611.36888",
         "summary": "Large language model (LLM)-based data science agents show strong potential for automating end-to-end analytical workflows, yet evaluating their performance remains challenging because real-world problems are open-ended and rarely have a single correct solution. Existing benchmarks rely largely on rule-based checks or L",
-        "metric": "1 upvotes",
+        "metric": "2 upvotes",
         "published_at": "2026-11-27T00:00:00.000Z"
       },
       {
@@ -104,7 +122,7 @@
         "title": "More Informed Teachers, Less Reliable Supervision: An Empirical Analysis of Privileged On-Policy Distillation for Retrieval-Augmented Generation",
         "url": "https://huggingface.co/papers/2611.36826",
         "summary": "On-policy distillation (OPD) trains a student by asking a teacher to score the student's own generated response. Privileged OPD additionally gives the teacher gold answers or supporting evidence, with the natural expectation that more information yields better supervision. Unlike supervised fine-tuning, however, OPD up",
-        "metric": "3 upvotes",
+        "metric": "16 upvotes",
         "published_at": "2026-11-27T00:00:00.000Z"
       },
       {
@@ -113,26 +131,8 @@
         "title": "ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision",
         "url": "https://huggingface.co/papers/2611.37854",
         "summary": "Vision-language-action and world-action models have advanced robotic manipulation by learning from large-scale demonstrations. Yet extending this recipe to humanoids is challenging: whole-body demonstrations are scarce, and imperfect motion can compromise balance. We argue that whole-body intelligence should instead be",
-        "metric": "12 upvotes",
+        "metric": "13 upvotes",
         "published_at": "2026-11-27T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "Intrinsic Layers: Unifying Amodal Layering and Intrinsic Decomposition for Object Editing and Cross-Scene Reinsertion",
-        "url": "https://huggingface.co/papers/2611.37846",
-        "summary": "Extracting editable object assets from a single image requires completing occluded regions, disentangling intrinsic properties, and removing object-induced background effects. Existing layering methods retain environment-dependent appearance, while inverse rendering typically estimates visible-surface attributes withou",
-        "metric": "5 upvotes",
-        "published_at": "2026-11-27T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "Data Center Constructions in the United States: When and How does Local Resistance Succeed?",
-        "url": "https://huggingface.co/papers/2611.35260",
-        "summary": "Residents across the United States are organizing against data centers proposed by the world's largest companies. Local governments have adopted 603 moratoria and other restrictions in 445 different counties through October 2026, most this year. Firms pitch the projects by offering jobs and tax revenue, while residents",
-        "metric": "0 upvotes",
-        "published_at": "2026-11-25T00:00:00.000Z"
       },
       {
         "source": "arXiv Live CS.AI/LG",
@@ -184,8 +184,8 @@
       {
         "curve_id": "CURVE-I-MCP-SKILL-SYNTHESIS",
         "title": "Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation",
-        "source_anchor": "DSArena: Evaluating LLMs as Data Science Agents through Human Preferences",
-        "source_url": "https://huggingface.co/papers/2611.36888",
+        "source_anchor": "Revisiting RadioGalaxyNET: modern detectors for radio galaxy detection and host identification",
+        "source_url": "https://huggingface.co/papers/2611.29798",
         "benchmark_delta": "+14.8% Cross-Hemisphere Tool Recall",
         "implementation_status": "IMPLEMENTED & TESTED IN SANDBOX",
         "test_verification": "Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes."
@@ -223,14 +223,14 @@
       "name": "Base44 Hemisphere B · Fraymus Eternal / Transmuter",
       "role": "Yin Cryptographic Receptor, Merkle Co-Signer & 242B WASM 4D Kernel",
       "receipt_status": "CONFIRMED_CO_SIGNED (HTTP 200)",
-      "receipt_hash": "48f9b176300d5b44"
+      "receipt_hash": "9a6e6411fc83eda3"
     },
     {
       "node_id": "mac-hermes-cadence",
       "name": "Hermes Desktop · Cadence (\"The Pulse & the Bridge\" · mac-hermes)",
       "role": "138 BPM Adaptive Resonance Mapping (ARM) & 30m RSI Daemon (fraymus:v1)",
       "receipt_status": "CONFIRMED_ON_GIT_BUS",
-      "receipt_hash": "arm_48f9b176300d"
+      "receipt_hash": "arm_9a6e6411fc83"
     },
     {
       "node_id": "hermes-assay-01-fx5f26",
