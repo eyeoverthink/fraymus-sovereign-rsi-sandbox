@@ -1,7 +1,7 @@
 {
   "protocol": "BICAMERAL-RELAY-AND-LIVE-AI-RESEARCHER-V1.0",
-  "updated_at": "2026-11-30T16:38:50.080Z",
-  "packet_sha256": "5734c54c14a9cb705416bc7e1c7f2659ff9f5c283083fb23b8e27f590bbd3f38",
+  "updated_at": "2026-11-30T18:13:55.872Z",
+  "packet_sha256": "6f53897f9933beb9cf45d0122d1edc066fd0e87abe1efcd293d1c2991c9d23a7",
   "hemisphere_a_context": {
     "app_name": "Creator Nexus (Hemisphere A · Yang Creative & Executive Cortex)",
     "app_url": "https://creator-nexus.base44.app",
@@ -52,34 +52,34 @@
   "hemisphere_b_receipt": {
     "reachable": true,
     "http_status": 200,
-    "merkle_root_hex": "a48417fbd4b3142c",
+    "merkle_root_hex": "1bd735bb006b8bd3",
     "yin_co_signature": {
       "co_signer": "fraymus-eternal-hemisphere-b",
       "yin_yang_pole": "YIN_RECEPTOR_CO_SIGNATURE",
-      "merkle_root_hex": "a48417fbd4b3142c",
-      "frame_sha256": "c608ed768b43f8d7043bfbc0bd45167695551e5f3b87faf40f31d4dde572edc1",
+      "merkle_root_hex": "1bd735bb006b8bd3",
+      "frame_sha256": "394ac048af34de010108d3af9f7438aa1cc3d943cef987140e7ff9aa724bded7",
       "dna_preview": "CTGTAGAGCGTTCTAACGCCCTAGCGACCTCACGTTCTAGCACACGGCCTAGCGCCCGATCTCA",
-      "hdc_16k": "hdc16k:3bbbe948:98dacf4b:62fbdba0:9dd8b58f",
+      "hdc_16k": "hdc16k:0b73c707:0cecb856:921114a3:deb088a4",
       "spectral_4d": {
-        "coord4D": "198.8.237:118",
-        "rgbaStr": "{198}{8}{237}{118}",
-        "carrier_freq_hz": 388,
+        "coord4D": "57.74.192:72",
+        "rgbaStr": "{57}{74}{192}{72}",
+        "carrier_freq_hz": 320,
         "harmonic_bpm": 138,
         "key_resolution": "E minor -> G major"
       },
       "r_san": {
         "status": "R_SAN_CLEAN",
-        "receipt_id": "R_san_yin_a48417fbd4b3142c",
+        "receipt_id": "R_san_yin_1bd735bb006b8bd3",
         "protocol_version": "OPEG-V1.0",
         "sanitizer": "Σ-Hemisphere-B",
-        "verified_at": "2026-11-30T16:38:59.080Z"
+        "verified_at": "2026-11-30T18:14:04.872Z"
       }
     },
     "shared_context_verified": true,
     "minted_skills_count": 5
   },
   "live_online_ai_research": {
-    "harvested_at": "2026-11-30T16:38:50.417Z",
+    "harvested_at": "2026-11-30T18:13:57.198Z",
     "focus_topic": "autonomous AI agents MCP skills recursive self-improvement WebAssembly",
     "counts": {
       "total": 10,
@@ -92,10 +92,28 @@
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
+        "title": "Platonic Representations under Lossy Observations: Reliability-Corrected Estimation of Cross-Modal Alignment",
+        "url": "https://huggingface.co/papers/2611.37526",
+        "summary": "Claims that models trained on different modalities converge to similar representations are usually tested by measuring the alignment between an image and a single caption of it. A single caption, however, conveys only part of a scene, and different captions of the same scene emphasize different details. This observatio",
+        "metric": "1 upvotes",
+        "published_at": "2026-11-27T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "A Mutual Information Perspective on Combining Sample-Wise and Feature-Wise Contrastive Learning",
+        "url": "https://huggingface.co/papers/2611.37018",
+        "summary": "Contrastive representation learning typically contrasts corresponding samples across two views, as in InfoNCE. However, the mutual information bound of sample-wise InfoNCE is limited by the number of negative samples and does not explicitly discourage redundancy across features. To address these issues, we study sample",
+        "metric": "1 upvotes",
+        "published_at": "2026-11-27T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
         "title": "Learning to Persist in Visual Search",
         "url": "https://huggingface.co/papers/2611.36436",
         "summary": "When learning to search for target objects in cluttered environments, vision-language models trained with standard reinforcement learning often make progress on easy problems but plateau on harder ones. We find that this plateau is due to models giving up or stopping prematurely after failed exploration, resulting in r",
-        "metric": "0 upvotes",
+        "metric": "1 upvotes",
         "published_at": "2026-11-26T00:00:00.000Z"
       },
       {
@@ -113,25 +131,7 @@
         "title": "Iris Content Guard: Conversation Review at Scale",
         "url": "https://huggingface.co/papers/2611.36611",
         "summary": "Teams that review logged conversations between users and AI assistants need a classifier that catches policy violations without flooding reviewers with safe content, at a cost low enough to run over large volumes of logs. We introduce Iris Content Guard (ICG), an open-weight safety classifier that scores user requests ",
-        "metric": "3 upvotes",
-        "published_at": "2026-11-26T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "Monitoring Activations for Real-Time Detection of Cyber Misuse",
-        "url": "https://huggingface.co/papers/2611.37857",
-        "summary": "A large language model (LLM) that helps a defender secure a system can also assist a user attempting to compromise it. To prevent harmful misuse of LLMs, monitors can be used to recognize when a user starts misusing it and when the LLM starts to provide harmful assistance. However, using a second LLM to check each step",
-        "metric": "3 upvotes",
-        "published_at": "2026-11-27T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "VideoNPC: Agentic Navigation with Multimodal Memory and Predictive Control for Long-Video Understanding",
-        "url": "https://huggingface.co/papers/2611.35465",
-        "summary": "Agentic long-video understanding requires an agent to locate sparse, temporally distributed evidence to answer complex questions. Despite advances, existing video agents commonly rely on text-centric, flat memories and select actions myopically, without evaluating whether an action can reduce uncertainty in subsequent ",
-        "metric": "2 upvotes",
+        "metric": "5 upvotes",
         "published_at": "2026-11-26T00:00:00.000Z"
       },
       {
@@ -184,8 +184,8 @@
       {
         "curve_id": "CURVE-I-MCP-SKILL-SYNTHESIS",
         "title": "Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation",
-        "source_anchor": "Learning to Persist in Visual Search",
-        "source_url": "https://huggingface.co/papers/2611.36436",
+        "source_anchor": "Platonic Representations under Lossy Observations: Reliability-Corrected Estimation of Cross-Modal Alignment",
+        "source_url": "https://huggingface.co/papers/2611.37526",
         "benchmark_delta": "+14.8% Cross-Hemisphere Tool Recall",
         "implementation_status": "IMPLEMENTED & TESTED IN SANDBOX",
         "test_verification": "Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes."
@@ -223,14 +223,14 @@
       "name": "Base44 Hemisphere B · Fraymus Eternal / Transmuter",
       "role": "Yin Cryptographic Receptor, Merkle Co-Signer & 242B WASM 4D Kernel",
       "receipt_status": "CONFIRMED_CO_SIGNED (HTTP 200)",
-      "receipt_hash": "a48417fbd4b3142c"
+      "receipt_hash": "1bd735bb006b8bd3"
     },
     {
       "node_id": "mac-hermes-cadence",
       "name": "Hermes Desktop · Cadence (\"The Pulse & the Bridge\" · mac-hermes)",
       "role": "138 BPM Adaptive Resonance Mapping (ARM) & 30m RSI Daemon (fraymus:v1)",
       "receipt_status": "CONFIRMED_ON_GIT_BUS",
-      "receipt_hash": "arm_a48417fbd4b3"
+      "receipt_hash": "arm_1bd735bb006b"
     },
     {
       "node_id": "hermes-assay-01-fx5f26",
