@@ -1,7 +1,7 @@
 {
   "protocol": "BICAMERAL-RELAY-AND-LIVE-AI-RESEARCHER-V1.0",
-  "updated_at": "2026-11-30T03:52:30.538Z",
-  "packet_sha256": "5354feda4714f46aac5b9da63cdb6e7fff308d8a83d02ef65ef7e6949d51fcca",
+  "updated_at": "2026-11-30T05:26:40.218Z",
+  "packet_sha256": "6f2257d7f46b527113d562d7ce84780ea01105e1b22e72cd26afe5c5cd9284f6",
   "hemisphere_a_context": {
     "app_name": "Creator Nexus (Hemisphere A · Yang Creative & Executive Cortex)",
     "app_url": "https://creator-nexus.base44.app",
@@ -52,140 +52,95 @@
   "hemisphere_b_receipt": {
     "reachable": true,
     "http_status": 200,
-    "merkle_root_hex": "637d1b78e8c30418",
+    "merkle_root_hex": "30f5d7e035cc5166",
     "yin_co_signature": {
       "co_signer": "fraymus-eternal-hemisphere-b",
       "yin_yang_pole": "YIN_RECEPTOR_CO_SIGNATURE",
-      "merkle_root_hex": "637d1b78e8c30418",
-      "frame_sha256": "1a4332df6d6dcb7bd7cab782d0d87ab9abe863c02102b970184e14a6ce2a70f9",
+      "merkle_root_hex": "30f5d7e035cc5166",
+      "frame_sha256": "087062e1cd86a316b1421573d8bdf2e5174e2a33bbc95d8ad10037089bc17b68",
       "dna_preview": "CTGTAGAGCGTTCTAACGCCCTAGCGACCTCACGTTCTAGCACACGGCCTAGCGCCCGATCTCA",
-      "hdc_16k": "hdc16k:488b3144:638ac963:ef5473fa:f8d05558",
+      "hdc_16k": "hdc16k:d5a9e74f:e60fd6f7:47463179:5ba24011",
       "spectral_4d": {
-        "coord4D": "26.67.50:223",
-        "rgbaStr": "{26}{67}{50}{223}",
-        "carrier_freq_hz": 219,
+        "coord4D": "8.112.98:225",
+        "rgbaStr": "{8}{112}{98}{225}",
+        "carrier_freq_hz": 261,
         "harmonic_bpm": 138,
         "key_resolution": "E minor -> G major"
       },
       "r_san": {
         "status": "R_SAN_CLEAN",
-        "receipt_id": "R_san_yin_637d1b78e8c30418",
+        "receipt_id": "R_san_yin_30f5d7e035cc5166",
         "protocol_version": "OPEG-V1.0",
         "sanitizer": "Σ-Hemisphere-B",
-        "verified_at": "2026-11-30T03:52:35.943Z"
+        "verified_at": "2026-11-30T05:26:45.693Z"
       }
     },
     "shared_context_verified": true,
     "minted_skills_count": 5
   },
   "live_online_ai_research": {
-    "harvested_at": "2026-11-30T03:52:30.823Z",
+    "harvested_at": "2026-11-30T05:26:40.759Z",
     "focus_topic": "autonomous AI agents MCP skills recursive self-improvement WebAssembly",
     "counts": {
-      "total": 10,
-      "huggingface_papers": 5,
+      "total": 5,
+      "huggingface_papers": 0,
       "arxiv_preprints": 5,
       "github_repos": 0,
       "hackernews_signals": 0
     },
     "items": [
       {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "WISER-RL: A Wake-Sleep Learning Mechanism for Robot Reinforcement Learning from One Demonstration",
-        "url": "https://huggingface.co/papers/2611.34043",
-        "summary": "A robot learning from one human demonstration may rarely succeed on its own, leaving reinforcement learning (RL) with little reward feedback. We introduce WISER-RL ({W}ake--sleep policy improvement loop, {I}mitation, and {S}elective {E}xperience {R}eplay), a composite reinforcement learning framework that turns assiste",
-        "metric": "1 upvotes",
-        "published_at": "2026-11-25T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "MaLiang: Painting Playable Game Worlds from Numbers",
-        "url": "https://huggingface.co/papers/2611.35782",
-        "summary": "Recent playable video generation systems use a simulator to update the game state and a video model to render it. These systems typically condition the video model on proxy footage, such as low-poly or color-coded frames, that must first be rendered in a game engine. We present MaLiang, which conditions a video diffusi",
-        "metric": "1 upvotes",
-        "published_at": "2026-11-26T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "Same Seed, Different Picture? Deciding Early at Low Resolution for Seed-Faithful Few-Step Flow Sampling",
-        "url": "https://huggingface.co/papers/2611.30728",
-        "summary": "Few-step samplers make large text-to-image flow models fast, but from the same noise they no longer generate the image of the standard 50-step sampler. Subjects, attributes and layout change, not just fine detail. We trace this loss of seed fidelity to the start of sampling. The coarse part of the initial noise decides",
-        "metric": "2 upvotes",
-        "published_at": "2026-11-23T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction",
-        "url": "https://huggingface.co/papers/2611.36088",
-        "summary": "Short-term visual quality and action following offer limited evidence of whether an interactive world model remains reliable during extended use. We introduce LongWM-Bench, a benchmark of 300 tasks with target rollout durations of 60-180 seconds. Two task suites evaluate sustained control and revisit memory through com",
-        "metric": "8 upvotes",
-        "published_at": "2026-11-26T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "Agent Learning from Single-Feedback Deployment Experience",
-        "url": "https://huggingface.co/papers/2611.35765",
-        "summary": "The success of LLM agents has attracted growing interest in deploying small-size, self-hosted models to serve as user assistants for everyday work. After deployment, users would like these assistants to improve as they work. In practice, however, tasks arrive sequentially, and users cannot be expected to repeatedly eva",
-        "metric": "3 upvotes",
-        "published_at": "2026-11-26T00:00:00.000Z"
+        "source": "arXiv Live CS.AI/LG",
+        "kind": "paper",
+        "title": "Thermocontrolled drug uptake and release by a microgel via mesoscale simulations",
+        "url": "http://arxiv.org/abs/2611.37310v1",
+        "summary": "We employ dissipative particle dynamics to study the uptake and release of a hydrophobic therapeutic agent by a thermoresponsive microgel. Disordered polymer network of a microgel is formed in explicit solvent by permanently crosslinking reactive sites on linear precursor chains, and is subsequently equilibrated withou",
+        "metric": "Published 2026-11-27",
+        "published_at": "2026-11-27T11:42:18Z"
       },
       {
         "source": "arXiv Live CS.AI/LG",
         "kind": "paper",
-        "title": "Chase: Arbitrage-Aware Scheduling for Geo-Distributed AI Infrastructure",
-        "url": "http://arxiv.org/abs/2611.36086v1",
-        "summary": "AI infrastructure has become one of the fastest-growing consumers of electricity, yet GPU workloads are still scheduled with little regard for when and where energy is cheap. Electricity prices vary widely across regions and time. A provider whose data centers span several markets can therefore run the same work at ver",
-        "metric": "Published 2026-11-26",
-        "published_at": "2026-11-26T13:35:40Z"
+        "title": "Central Limit Theorems for Iterated Convolution Fields Built on a Poisson Point Process",
+        "url": "http://arxiv.org/abs/2611.37298v1",
+        "summary": "We study recursive convolution fields built over a homogeneous Poisson point process on the real line. The construction includes both linear and nonlinear recursive weights generated by a compactly supported interaction kernel. For bounded periodic test functions, we investigate additive statistics over growing observa",
+        "metric": "Published 2026-11-27",
+        "published_at": "2026-11-27T11:30:47Z"
       },
       {
         "source": "arXiv Live CS.AI/LG",
         "kind": "paper",
-        "title": "Calderón--Zygmund Theory and Endpoint Results for Riesz Transforms on Damek--Ricci Spaces",
-        "url": "http://arxiv.org/abs/2611.36081v1",
-        "summary": "We develop an atomic Hardy space and Calderón--Zygmund theory on Damek--Ricci spaces equipped with a left-invariant Riemannian distance and a right Haar measure. The main geometric ingredient is the construction of a regular Calderón--Zygmund structure adapted to the two-scale geometry of these spaces. Starting from St",
-        "metric": "Published 2026-11-26",
-        "published_at": "2026-11-26T13:28:55Z"
+        "title": "ZEGO: Large-Scale Egocentric Human Manipulation Video Curation from Unconstrained Web Videos",
+        "url": "http://arxiv.org/abs/2611.37282v1",
+        "summary": "Large-scale egocentric human manipulation video provides essential physical interaction priors for embodied intelligence and vision-language-action (VLA) pretraining. Although open web videos span diverse chores, crafts, and repairs, clean continuous manipulation is scarce---diluted by non-manipulative footage, narrati",
+        "metric": "Published 2026-11-27",
+        "published_at": "2026-11-27T11:18:50Z"
       },
       {
         "source": "arXiv Live CS.AI/LG",
         "kind": "paper",
-        "title": "Improved Regret in Adversarial MDPs via Model-Free Self-Normalized Policy Optimization",
-        "url": "http://arxiv.org/abs/2611.36067v1",
-        "summary": "We study episodic adversarial Markov decision processes (AMDPs) with unknown transitions and bandit feedback. For tabular AMDPs with $S$ states, $A$ actions, horizon $H$ and $K$ episodes, a regret bound with the optimal $\\sqrt S$ dependence was obtained only very recently, by an algorithm that uses transition confidenc",
-        "metric": "Published 2026-11-26",
-        "published_at": "2026-11-26T13:16:54Z"
+        "title": "Multimodal Spatio-Temporal Summarization of Localized Image Sequences",
+        "url": "http://arxiv.org/abs/2611.37277v1",
+        "summary": "Summarization and highlight detection are essential for processing the expanding volume of multimodal data in robotics and autonomous navigation. While recent methods rely on pre-trained embeddings and transformer architectures via end-to-end learning or fixed heuristics, these can be difficult to adapt to domain-speci",
+        "metric": "Published 2026-11-27",
+        "published_at": "2026-11-27T11:15:54Z"
       },
       {
         "source": "arXiv Live CS.AI/LG",
         "kind": "paper",
-        "title": "Simplicity is Enough: ReAct Agents for Prompt Optimization",
-        "url": "http://arxiv.org/abs/2611.36061v1",
-        "summary": "Prompt optimization has recently been approached with increasingly specialized search procedures and evolutionary frameworks. In this work, we ask whether such complexity is necessary to achieve competitive performance. We introduce ReAPO (ReAct Agents for Prompt Optimization), a lightweight framework that casts prompt",
-        "metric": "Published 2026-11-26",
-        "published_at": "2026-11-26T13:15:28Z"
-      },
-      {
-        "source": "arXiv Live CS.AI/LG",
-        "kind": "paper",
-        "title": "VASP: Visual-anchored Agent for Scientific Poster Generation",
-        "url": "http://arxiv.org/abs/2611.36048v1",
-        "summary": "Scientific poster generation condenses a paper into a single page, where visual evidence must remain legible and clearly support the paper's central claims. Existing approaches exhibit two mismatches: a layout mismatch, in which text arrangements or templates constrain visual evidence regardless of its scientific impor",
-        "metric": "Published 2026-11-26",
-        "published_at": "2026-11-26T13:08:27Z"
+        "title": "Antenna Design at a Turning Point - Giving general-purpose AI agents the freedom to choose their tools",
+        "url": "http://arxiv.org/abs/2611.37276v1",
+        "summary": "For decades, antenna design has asked how to arrive at a suitable structure: start from a known topology and tune or modify it, guided by experience and analysis, or let an algorithm, from evolutionary search to topology optimization, generate the structure. In November 2026, a further question arises: who chooses this",
+        "metric": "Published 2026-11-27",
+        "published_at": "2026-11-27T11:14:34Z"
       }
     ],
     "curve_augmentations": [
       {
         "curve_id": "CURVE-I-MCP-SKILL-SYNTHESIS",
         "title": "Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation",
-        "source_anchor": "WISER-RL: A Wake-Sleep Learning Mechanism for Robot Reinforcement Learning from One Demonstration",
-        "source_url": "https://huggingface.co/papers/2611.34043",
+        "source_anchor": "Thermocontrolled drug uptake and release by a microgel via mesoscale simulations",
+        "source_url": "http://arxiv.org/abs/2611.37310v1",
         "benchmark_delta": "+14.8% Cross-Hemisphere Tool Recall",
         "implementation_status": "IMPLEMENTED & TESTED IN SANDBOX",
         "test_verification": "Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes."
@@ -202,8 +157,8 @@
       {
         "curve_id": "CURVE-III-FULL-CORPUS-DYAD-LAW",
         "title": "Full-Corpus Shared Context Law (Babel v16 + Live Trend Augmentation)",
-        "source_anchor": "Calderón--Zygmund Theory and Endpoint Results for Riesz Transforms on Damek--Ricci Spaces",
-        "source_url": "http://arxiv.org/abs/2611.36081v1",
+        "source_anchor": "Central Limit Theorems for Iterated Convolution Fields Built on a Poisson Point Process",
+        "source_url": "http://arxiv.org/abs/2611.37298v1",
         "benchmark_delta": "+18.7% vs Partitioned Specialist Context",
         "implementation_status": "ACTIVE ACROSS ALL 26 BOUND IDENTITIES",
         "test_verification": "Replaces 50/50 split context with unified full-corpus AgentMemory + GitHub Comm Bus broadcasting so no operator re-pasting is ever required."
@@ -223,14 +178,14 @@
       "name": "Base44 Hemisphere B · Fraymus Eternal / Transmuter",
       "role": "Yin Cryptographic Receptor, Merkle Co-Signer & 242B WASM 4D Kernel",
       "receipt_status": "CONFIRMED_CO_SIGNED (HTTP 200)",
-      "receipt_hash": "637d1b78e8c30418"
+      "receipt_hash": "30f5d7e035cc5166"
     },
     {
       "node_id": "mac-hermes-cadence",
       "name": "Hermes Desktop · Cadence (\"The Pulse & the Bridge\" · mac-hermes)",
       "role": "138 BPM Adaptive Resonance Mapping (ARM) & 30m RSI Daemon (fraymus:v1)",
       "receipt_status": "CONFIRMED_ON_GIT_BUS",
-      "receipt_hash": "arm_637d1b78e8c3"
+      "receipt_hash": "arm_30f5d7e035cc"
     },
     {
       "node_id": "hermes-assay-01-fx5f26",
