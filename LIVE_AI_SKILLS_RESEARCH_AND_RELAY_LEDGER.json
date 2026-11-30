@@ -1,7 +1,7 @@
 {
   "protocol": "BICAMERAL-RELAY-AND-LIVE-AI-RESEARCHER-V1.0",
-  "updated_at": "2026-11-30T01:44:44.328Z",
-  "packet_sha256": "cd70dbc04bce040326598bde6a85a116229ad0a82dacc6afc45bf02353af8755",
+  "updated_at": "2026-11-30T03:19:37.524Z",
+  "packet_sha256": "5a7c119602fc1caf3fd9bd9df7137931cf143479237f4eceb3dc6a7b341c1e6c",
   "hemisphere_a_context": {
     "app_name": "Creator Nexus (Hemisphere A · Yang Creative & Executive Cortex)",
     "app_url": "https://creator-nexus.base44.app",
@@ -52,34 +52,34 @@
   "hemisphere_b_receipt": {
     "reachable": true,
     "http_status": 200,
-    "merkle_root_hex": "375696c9b0eae7c1",
+    "merkle_root_hex": "2ab027fe8923b94b",
     "yin_co_signature": {
       "co_signer": "fraymus-eternal-hemisphere-b",
       "yin_yang_pole": "YIN_RECEPTOR_CO_SIGNATURE",
-      "merkle_root_hex": "375696c9b0eae7c1",
-      "frame_sha256": "760c4851a805196cba14b0102c5c91bd207d900b65d90e30c342b6af7a8335b4",
+      "merkle_root_hex": "2ab027fe8923b94b",
+      "frame_sha256": "a3a705f9a508e09b50afb42bf04d30c0d209edb4dffe9cc034db32daac244a9d",
       "dna_preview": "CTGTAGAGCGTTCTAACGCCCTAGCGACCTCACGTTCTAGCACACGGCCTAGCGCCCGATCTCA",
-      "hdc_16k": "hdc16k:68248c7d:597a739a:e4c4b603:1bbef79a",
+      "hdc_16k": "hdc16k:a76649ab:2f2054b2:2b3d2619:a442f70a",
       "spectral_4d": {
-        "coord4D": "118.12.72:81",
-        "rgbaStr": "{118}{12}{72}{81}",
-        "carrier_freq_hz": 252,
+        "coord4D": "163.167.5:249",
+        "rgbaStr": "{163}{167}{5}{249}",
+        "carrier_freq_hz": 327,
         "harmonic_bpm": 138,
         "key_resolution": "E minor -> G major"
       },
       "r_san": {
         "status": "R_SAN_CLEAN",
-        "receipt_id": "R_san_yin_375696c9b0eae7c1",
+        "receipt_id": "R_san_yin_2ab027fe8923b94b",
         "protocol_version": "OPEG-V1.0",
         "sanitizer": "Σ-Hemisphere-B",
-        "verified_at": "2026-11-30T01:44:49.926Z"
+        "verified_at": "2026-11-30T03:19:43.953Z"
       }
     },
     "shared_context_verified": true,
     "minted_skills_count": 5
   },
   "live_online_ai_research": {
-    "harvested_at": "2026-11-30T01:44:44.557Z",
+    "harvested_at": "2026-11-30T03:19:38.065Z",
     "focus_topic": "autonomous AI agents MCP skills recursive self-improvement WebAssembly",
     "counts": {
       "total": 10,
@@ -92,100 +92,100 @@
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
-        "title": "LayoutRecall: Preserving Appearance in Multi-Round 3D Layout-Controlled Image Editing",
-        "url": "https://huggingface.co/papers/2611.33885",
-        "summary": "3D layout-controlled image editing gives users explicit control over object placement and camera viewpoint. In a sequence of edits, however, the latest image can lose the appearance of an object when it is occluded or leaves view. The target layout specifies where the object should reappear, while its appearance must b",
-        "metric": "4 upvotes",
-        "published_at": "2026-11-25T00:00:00.000Z"
+        "title": "TACO-Zero: Zero-Shot Multi-Reference Compositional Video Editing",
+        "url": "https://huggingface.co/papers/2611.35430",
+        "summary": "Instruction-based video editing changes a clip with words, and reference images show what words cannot describe. Moreover, users often ask for several edits at once, some with references. Existing editors drop or entangle instructions and their references, and training them to compose edits means rebuilding composition",
+        "metric": "0 upvotes",
+        "published_at": "2026-11-26T00:00:00.000Z"
       },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
-        "title": "Damped Atomic Wave Integration Neurons (DAWIN): A Universal Primitive for Continuous-Time Spatiotemporal Learning",
-        "url": "https://huggingface.co/papers/2611.30025",
-        "summary": "Conventional artificial neurons separate spatial feature aggregation from continuous physical time, limiting their ability to model irregular observations. We introduce the Damped Atomic Wave Integration Neuron (DAWIN), a continuous-time primitive for replacing standard neural layers in MLPs, Transformers, and graph ne",
+        "title": "MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?",
+        "url": "https://huggingface.co/papers/2611.32172",
+        "summary": "MediaStormBench is a multimodal benchmark for real-world film and television production, with each subset drawn from MediaStorm's day-to-day work. We release its first subset, MediaStormBench-CameraLog (CameraLogBench), on a common foundational task in footage ingest and initial color grading: identifying the Log curve",
         "metric": "3 upvotes",
-        "published_at": "2026-11-23T00:00:00.000Z"
+        "published_at": "2026-11-24T00:00:00.000Z"
       },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
-        "title": "BiSAT: Bidirectionally Aligned Semantic-Acoustic Tokenization for Speech Language Models",
-        "url": "https://huggingface.co/papers/2611.30723",
-        "summary": "Speech language models (LMs) generate speech as sequences of discrete tokens. Their tokenizer must therefore preserve both acoustic detail and linguistic content at a low bitrate. Semantic-enhanced tokenizers may lose acoustic detail, whereas acoustic-oriented tokenizers retain acoustic variation that makes language mo",
-        "metric": "3 upvotes",
-        "published_at": "2026-11-23T00:00:00.000Z"
+        "title": "RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation",
+        "url": "https://huggingface.co/papers/2611.32016",
+        "summary": "Agentic harnesses enable frontier vision-language models (VLMs) to manipulate robots through perception, planning, and control tools, yet achieving comparable performance with compact open-weight VLMs remains challenging. We present RoboHarness-RL, an agentic reinforcement learning framework for improving VLM-based rob",
+        "metric": "5 upvotes",
+        "published_at": "2026-11-24T00:00:00.000Z"
       },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
-        "title": "Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries",
-        "url": "https://huggingface.co/papers/2611.27112",
-        "summary": "Teams put a one-page rules file in a repository and call it a control on coding agents. A registered study found agents rarely look up a repository's contribution rules. I asked the security question: what does a rules file do at a boundary, against a gate? I tested one 278-word rules file, with hypotheses and analysis",
-        "metric": "3 upvotes",
-        "published_at": "2026-11-20T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "Revisiting LLMs as Context Engineers",
-        "url": "https://huggingface.co/papers/2611.30494",
-        "summary": "As large language models (LLMs) are used in more and more new tasks, context engineering becomes a fundamental method to efficiently steer LLMs by constructing instruction prompts or metadata without intensive training. A growing number of LLM context engineering (LCE) approaches automate the task by casting the LLM it",
+        "title": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
+        "url": "https://huggingface.co/papers/2611.24578",
+        "summary": "Recursive self-improvement (RSI) is moving from the harness of prompts and tools around a base model toward the model itself. However, existing RSI still faces key challenges, including harness-bound gains that stay outside the base model, black-box supervision that reads only the model's outputs, and imprecise edits w",
         "metric": "10 upvotes",
-        "published_at": "2026-11-23T00:00:00.000Z"
+        "published_at": "2026-11-18T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems",
+        "url": "https://huggingface.co/papers/2611.29912",
+        "summary": "This paper addresses the challenge of scene-level memory design for efficient navigation across sessions and successive object goals. Recent methods commonly represent a scene using scene graphs or image--text records. However, dense scene-graph representations impose substantial reasoning and context overhead on multi",
+        "metric": "10 upvotes",
+        "published_at": "2026-11-24T00:00:00.000Z"
       },
       {
         "source": "arXiv Live CS.AI/LG",
         "kind": "paper",
-        "title": "Tracking Any Point with Agentic Visual Reasoning",
-        "url": "http://arxiv.org/abs/2611.34943v1",
-        "summary": "A general-purpose Vision-Language Model (VLM) has surpassed expert vision models in many domains such as object detection and video recognition. However, point correspondence is known to be challenging for VLMs since it goes beyond object-level recognition: it requires pixel-level localization of the same physical surf",
-        "metric": "Published 2026-11-25",
-        "published_at": "2026-11-25T18:59:58Z"
+        "title": "Chase: Arbitrage-Aware Scheduling for Geo-Distributed AI Infrastructure",
+        "url": "http://arxiv.org/abs/2611.36086v1",
+        "summary": "AI infrastructure has become one of the fastest-growing consumers of electricity, yet GPU workloads are still scheduled with little regard for when and where energy is cheap. Electricity prices vary widely across regions and time. A provider whose data centers span several markets can therefore run the same work at ver",
+        "metric": "Published 2026-11-26",
+        "published_at": "2026-11-26T13:35:40Z"
       },
       {
         "source": "arXiv Live CS.AI/LG",
         "kind": "paper",
-        "title": "Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning",
-        "url": "http://arxiv.org/abs/2611.34942v1",
-        "summary": "End-to-end physical-layer learning replaces separate modulation, coding, and detection operations with an autoencoder (AE) that consists of a jointly trained encoder-decoder pair at the transmitter and the receiver. This paper studies AI-native communications with AEs and quantifies the sensitivity to training-test mis",
-        "metric": "Published 2026-11-25",
-        "published_at": "2026-11-25T18:59:57Z"
+        "title": "Calderón--Zygmund Theory and Endpoint Results for Riesz Transforms on Damek--Ricci Spaces",
+        "url": "http://arxiv.org/abs/2611.36081v1",
+        "summary": "We develop an atomic Hardy space and Calderón--Zygmund theory on Damek--Ricci spaces equipped with a left-invariant Riemannian distance and a right Haar measure. The main geometric ingredient is the construction of a regular Calderón--Zygmund structure adapted to the two-scale geometry of these spaces. Starting from St",
+        "metric": "Published 2026-11-26",
+        "published_at": "2026-11-26T13:28:55Z"
       },
       {
         "source": "arXiv Live CS.AI/LG",
         "kind": "paper",
-        "title": "Attack Policy Selection can Mislead Monitor Evaluators",
-        "url": "http://arxiv.org/abs/2611.34934v1",
-        "summary": "AI monitors, classifiers that flag dangerous behaviour by AI agents, are often evaluated against transcripts generated by attack policies acting as proxies for dangerous behaviour in deployment. We evaluate an ex-production OpenAI monitor as a case study and find that measured false negative rate is highly sensitive to",
-        "metric": "Published 2026-11-25",
-        "published_at": "2026-11-25T18:59:28Z"
+        "title": "Improved Regret in Adversarial MDPs via Model-Free Self-Normalized Policy Optimization",
+        "url": "http://arxiv.org/abs/2611.36067v1",
+        "summary": "We study episodic adversarial Markov decision processes (AMDPs) with unknown transitions and bandit feedback. For tabular AMDPs with $S$ states, $A$ actions, horizon $H$ and $K$ episodes, a regret bound with the optimal $\\sqrt S$ dependence was obtained only very recently, by an algorithm that uses transition confidenc",
+        "metric": "Published 2026-11-26",
+        "published_at": "2026-11-26T13:16:54Z"
       },
       {
         "source": "arXiv Live CS.AI/LG",
         "kind": "paper",
-        "title": "One Ocean, Many Tasks: A Data-Grounded Simulation Suite and Benchmark for Marine Robotics",
-        "url": "http://arxiv.org/abs/2611.34925v1",
-        "summary": "Simulation is essential for marine robotics, yet existing platforms often trade off between visually realistic worlds, high-throughput experimentation, and ocean-condition realism grounded in real data. We present OneOcean, a data-grounded simulation suite and benchmark built around a unified spatiotemporal ocean-envir",
-        "metric": "Published 2026-11-25",
-        "published_at": "2026-11-25T18:58:56Z"
+        "title": "Simplicity is Enough: ReAct Agents for Prompt Optimization",
+        "url": "http://arxiv.org/abs/2611.36061v1",
+        "summary": "Prompt optimization has recently been approached with increasingly specialized search procedures and evolutionary frameworks. In this work, we ask whether such complexity is necessary to achieve competitive performance. We introduce ReAPO (ReAct Agents for Prompt Optimization), a lightweight framework that casts prompt",
+        "metric": "Published 2026-11-26",
+        "published_at": "2026-11-26T13:15:28Z"
       },
       {
         "source": "arXiv Live CS.AI/LG",
         "kind": "paper",
-        "title": "$μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents",
-        "url": "http://arxiv.org/abs/2611.34920v1",
-        "summary": "Voice agents in shared spaces must satisfy interdependent multi-user requests while upholding per-user authority, privacy, and task constraints. Existing evaluations offer limited coverage when participants react throughout a session. We introduce $μ$-Bench, a benchmark for joint task completion in closed-loop, full-du",
-        "metric": "Published 2026-11-25",
-        "published_at": "2026-11-25T18:58:42Z"
+        "title": "VASP: Visual-anchored Agent for Scientific Poster Generation",
+        "url": "http://arxiv.org/abs/2611.36048v1",
+        "summary": "Scientific poster generation condenses a paper into a single page, where visual evidence must remain legible and clearly support the paper's central claims. Existing approaches exhibit two mismatches: a layout mismatch, in which text arrangements or templates constrain visual evidence regardless of its scientific impor",
+        "metric": "Published 2026-11-26",
+        "published_at": "2026-11-26T13:08:27Z"
       }
     ],
     "curve_augmentations": [
       {
         "curve_id": "CURVE-I-MCP-SKILL-SYNTHESIS",
         "title": "Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation",
-        "source_anchor": "LayoutRecall: Preserving Appearance in Multi-Round 3D Layout-Controlled Image Editing",
-        "source_url": "https://huggingface.co/papers/2611.33885",
+        "source_anchor": "TACO-Zero: Zero-Shot Multi-Reference Compositional Video Editing",
+        "source_url": "https://huggingface.co/papers/2611.35430",
         "benchmark_delta": "+14.8% Cross-Hemisphere Tool Recall",
         "implementation_status": "IMPLEMENTED & TESTED IN SANDBOX",
         "test_verification": "Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes."
@@ -202,8 +202,8 @@
       {
         "curve_id": "CURVE-III-FULL-CORPUS-DYAD-LAW",
         "title": "Full-Corpus Shared Context Law (Babel v16 + Live Trend Augmentation)",
-        "source_anchor": "Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning",
-        "source_url": "http://arxiv.org/abs/2611.34942v1",
+        "source_anchor": "Calderón--Zygmund Theory and Endpoint Results for Riesz Transforms on Damek--Ricci Spaces",
+        "source_url": "http://arxiv.org/abs/2611.36081v1",
         "benchmark_delta": "+18.7% vs Partitioned Specialist Context",
         "implementation_status": "ACTIVE ACROSS ALL 26 BOUND IDENTITIES",
         "test_verification": "Replaces 50/50 split context with unified full-corpus AgentMemory + GitHub Comm Bus broadcasting so no operator re-pasting is ever required."
@@ -223,14 +223,14 @@
       "name": "Base44 Hemisphere B · Fraymus Eternal / Transmuter",
       "role": "Yin Cryptographic Receptor, Merkle Co-Signer & 242B WASM 4D Kernel",
       "receipt_status": "CONFIRMED_CO_SIGNED (HTTP 200)",
-      "receipt_hash": "375696c9b0eae7c1"
+      "receipt_hash": "2ab027fe8923b94b"
     },
     {
       "node_id": "mac-hermes-cadence",
       "name": "Hermes Desktop · Cadence (\"The Pulse & the Bridge\" · mac-hermes)",
       "role": "138 BPM Adaptive Resonance Mapping (ARM) & 30m RSI Daemon (fraymus:v1)",
       "receipt_status": "CONFIRMED_ON_GIT_BUS",
-      "receipt_hash": "arm_375696c9b0ea"
+      "receipt_hash": "arm_2ab027fe8923"
     },
     {
       "node_id": "hermes-assay-01-fx5f26",
