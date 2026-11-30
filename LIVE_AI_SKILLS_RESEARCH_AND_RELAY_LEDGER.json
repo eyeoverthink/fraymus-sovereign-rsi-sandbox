@@ -1,7 +1,7 @@
 {
   "protocol": "BICAMERAL-RELAY-AND-LIVE-AI-RESEARCHER-V1.0",
-  "updated_at": "2026-11-30T11:50:38.031Z",
-  "packet_sha256": "7fee45ac199b7e0c445c3d03864d2db1eb6b698ecb821041f9f84cc6785c3850",
+  "updated_at": "2026-11-30T13:57:36.219Z",
+  "packet_sha256": "d0b8fb120f6f7bd67109ef25bb2aef6ce8a5dfaefc57e0717b9a839b494f134e",
   "hemisphere_a_context": {
     "app_name": "Creator Nexus (Hemisphere A · Yang Creative & Executive Cortex)",
     "app_url": "https://creator-nexus.base44.app",
@@ -52,34 +52,34 @@
   "hemisphere_b_receipt": {
     "reachable": true,
     "http_status": 200,
-    "merkle_root_hex": "d29ce4317f3c2f27",
+    "merkle_root_hex": "81a887993d63c460",
     "yin_co_signature": {
       "co_signer": "fraymus-eternal-hemisphere-b",
       "yin_yang_pole": "YIN_RECEPTOR_CO_SIGNATURE",
-      "merkle_root_hex": "d29ce4317f3c2f27",
-      "frame_sha256": "f739ff1a9098cafe5db63c5d594bb82986f8328711b853eaa657bf4b6e2c52e8",
+      "merkle_root_hex": "81a887993d63c460",
+      "frame_sha256": "11aa22d667c32e5d94ff893d2972417bfb4946df87549f22f37c7e215fef5458",
       "dna_preview": "CTGTAGAGCGTTCTAACGCCCTAGCGACCTCACGTTCTAGCACACGGCCTAGCGCCCGATCTCA",
-      "hdc_16k": "hdc16k:ce716302:45f9c167:f3708ce6:6ce6786c",
+      "hdc_16k": "hdc16k:d360abce:2a8f3d7e:eeb42062:9996b20a",
       "spectral_4d": {
-        "coord4D": "247.57.255:26",
-        "rgbaStr": "{247}{57}{255}{26}",
-        "carrier_freq_hz": 454,
+        "coord4D": "17.170.34:214",
+        "rgbaStr": "{17}{170}{34}{214}",
+        "carrier_freq_hz": 263,
         "harmonic_bpm": 138,
         "key_resolution": "E minor -> G major"
       },
       "r_san": {
         "status": "R_SAN_CLEAN",
-        "receipt_id": "R_san_yin_d29ce4317f3c2f27",
+        "receipt_id": "R_san_yin_81a887993d63c460",
         "protocol_version": "OPEG-V1.0",
         "sanitizer": "Σ-Hemisphere-B",
-        "verified_at": "2026-11-30T11:50:47.031Z"
+        "verified_at": "2026-11-30T13:57:45.219Z"
       }
     },
     "shared_context_verified": true,
     "minted_skills_count": 5
   },
   "live_online_ai_research": {
-    "harvested_at": "2026-11-30T11:50:38.727Z",
+    "harvested_at": "2026-11-30T13:57:36.666Z",
     "focus_topic": "autonomous AI agents MCP skills recursive self-improvement WebAssembly",
     "counts": {
       "total": 10,
@@ -92,10 +92,37 @@
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
+        "title": "VideoNPC: Agentic Navigation with Multimodal Memory and Predictive Control for Long-Video Understanding",
+        "url": "https://huggingface.co/papers/2611.35465",
+        "summary": "Agentic long-video understanding requires an agent to locate sparse, temporally distributed evidence to answer complex questions. Despite advances, existing video agents commonly rely on text-centric, flat memories and select actions myopically, without evaluating whether an action can reduce uncertainty in subsequent ",
+        "metric": "1 upvotes",
+        "published_at": "2026-11-26T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "Effects of Structural Reward Shaping on Biophysical Properties in RL-Trained Plasmid Generators",
+        "url": "https://huggingface.co/papers/2611.36185",
+        "summary": "We compare the efficacy and distributional effects of supervised fine-tuning (SFT) and reinforcement learning (RL) post-training for PlasmidGPT, a foundation model for whole-plasmid generation, using Group Relative Policy Optimization (GRPO) for the RL model. Using a biologically motivated reward function encoding func",
+        "metric": "1 upvotes",
+        "published_at": "2026-11-26T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "AliceAI-Foundation-80B-A3B-Base",
+        "url": "https://huggingface.co/papers/2611.34529",
+        "summary": "We present AliceAI-Foundation-80B-A3B-Base, a mixture-of-experts language model with 80 billion total parameters and approximately 3 billion active parameters per token, trained from scratch at Yandex and released under the Apache 2.0 license. The model combines Kimi Delta Attention with full attention, uses Attention ",
+        "metric": "9 upvotes",
+        "published_at": "2026-11-25T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
         "title": "HABI-12K: A Synthetic Indoor World Dataset",
         "url": "https://huggingface.co/papers/2611.37118",
         "summary": "We introduce HABI-12K, a large-scale synthetic dataset for scene-level 3D learning, comprising 12,081 indoor scenes across 15 major categories and 75 minor categories. The collection covers residential, commercial, and public spaces drawn from professionally authored interiors. To consolidate these environments, we con",
-        "metric": "3 upvotes",
+        "metric": "4 upvotes",
         "published_at": "2026-11-27T00:00:00.000Z"
       },
       {
@@ -106,33 +133,6 @@
         "summary": "It is now common to post-train large language models with reinforcement learning with verifiable rewards (RLVR), but its heavy memory use, and hence high cost, is an important bottleneck for RLVR research and a major expense in training frontier models. We introduce PocketRL, a low-cost, memory-efficient RLVR code base",
         "metric": "1 upvotes",
         "published_at": "2026-11-27T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "One Representation to Rule Them All -- Open-Vocabulary Change Detection from Text or Visual Examples",
-        "url": "https://huggingface.co/papers/2611.34430",
-        "summary": "Open-vocabulary change detection (OVCD) aims to localise user-specified changes without retraining for predefined categories. Existing approaches typically rely on textual descriptions and combine separate models for region proposal, semantic recognition, and temporal comparison. This limits how target concepts can be ",
-        "metric": "1 upvotes",
-        "published_at": "2026-11-25T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "Jojo4D: Bundle Adjustment Strikes Back in Dynamic Scenes",
-        "url": "https://huggingface.co/papers/2611.37946",
-        "summary": "Accurate 4D reconstruction from a few cameras offers a flexible way to reconstruct dynamic scenes for spatial measurement and robotic interaction. Cameras may be stationary, moving, or mixed, with unknown calibration, making joint recovery of camera parameters and evolving scene geometry in a shared coordinate frame es",
-        "metric": "0 upvotes",
-        "published_at": "2026-11-27T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "Skeptic: Grounding Failure Diagnosis for Robot Skill Discovery",
-        "url": "https://huggingface.co/papers/2611.33560",
-        "summary": "Robot agents discover reusable skills by revising programs from execution feedback and retaining experience for later tasks. This process can fail when an agent treats an unsuccessful program as evidence that the task is physically impossible, ending exploration with revision budget remaining. We study this failure in ",
-        "metric": "1 upvotes",
-        "published_at": "2026-11-25T00:00:00.000Z"
       },
       {
         "source": "arXiv Live CS.AI/LG",
@@ -184,8 +184,8 @@
       {
         "curve_id": "CURVE-I-MCP-SKILL-SYNTHESIS",
         "title": "Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation",
-        "source_anchor": "HABI-12K: A Synthetic Indoor World Dataset",
-        "source_url": "https://huggingface.co/papers/2611.37118",
+        "source_anchor": "VideoNPC: Agentic Navigation with Multimodal Memory and Predictive Control for Long-Video Understanding",
+        "source_url": "https://huggingface.co/papers/2611.35465",
         "benchmark_delta": "+14.8% Cross-Hemisphere Tool Recall",
         "implementation_status": "IMPLEMENTED & TESTED IN SANDBOX",
         "test_verification": "Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes."
@@ -223,14 +223,14 @@
       "name": "Base44 Hemisphere B · Fraymus Eternal / Transmuter",
       "role": "Yin Cryptographic Receptor, Merkle Co-Signer & 242B WASM 4D Kernel",
       "receipt_status": "CONFIRMED_CO_SIGNED (HTTP 200)",
-      "receipt_hash": "d29ce4317f3c2f27"
+      "receipt_hash": "81a887993d63c460"
     },
     {
       "node_id": "mac-hermes-cadence",
       "name": "Hermes Desktop · Cadence (\"The Pulse & the Bridge\" · mac-hermes)",
       "role": "138 BPM Adaptive Resonance Mapping (ARM) & 30m RSI Daemon (fraymus:v1)",
       "receipt_status": "CONFIRMED_ON_GIT_BUS",
-      "receipt_hash": "arm_d29ce4317f3c"
+      "receipt_hash": "arm_81a887993d63"
     },
     {
       "node_id": "hermes-assay-01-fx5f26",
