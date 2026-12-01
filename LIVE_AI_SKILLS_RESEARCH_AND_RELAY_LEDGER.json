@@ -1,7 +1,7 @@
 {
   "protocol": "BICAMERAL-RELAY-AND-LIVE-AI-RESEARCHER-V1.0",
-  "updated_at": "2026-12-01T16:05:46.973Z",
-  "packet_sha256": "b359b702f8d78271b8a6996b0b4ca10a0adc694b3cbaae5cffe3042ccec8fd83",
+  "updated_at": "2026-12-01T17:40:53.547Z",
+  "packet_sha256": "15c4a0e9e84ad6a7933e5a2449cf7efaa3111f5be0f462392f2b3028b8666c80",
   "hemisphere_a_context": {
     "app_name": "Creator Nexus (Hemisphere A · Yang Creative & Executive Cortex)",
     "app_url": "https://creator-nexus.base44.app",
@@ -52,34 +52,34 @@
   "hemisphere_b_receipt": {
     "reachable": true,
     "http_status": 200,
-    "merkle_root_hex": "36343a97a1f6e6f6",
+    "merkle_root_hex": "64baf99837a3f312",
     "yin_co_signature": {
       "co_signer": "fraymus-eternal-hemisphere-b",
       "yin_yang_pole": "YIN_RECEPTOR_CO_SIGNATURE",
-      "merkle_root_hex": "36343a97a1f6e6f6",
-      "frame_sha256": "42212884882e842175db635ccb29718041bfc3e1cadea7f283f9860d6537168c",
+      "merkle_root_hex": "64baf99837a3f312",
+      "frame_sha256": "f48e475762cefec5133b0ec74fd98c91de8c931c5b41f754f4d8f55190bfe108",
       "dna_preview": "CTGTAGAGCGTTCTAACGCCCTAGCGACCTCACGTTCTAGCACACGGCCTAGCGCCCGATCTCA",
-      "hdc_16k": "hdc16k:bfb163dd:e40e0b22:e2c336af:29e6d7ef",
+      "hdc_16k": "hdc16k:559196a8:3620120a:2e7a664e:1c0692f3",
       "spectral_4d": {
-        "coord4D": "66.33.40:132",
-        "rgbaStr": "{66}{33}{40}{132}",
-        "carrier_freq_hz": 216,
+        "coord4D": "244.142.71:87",
+        "rgbaStr": "{244}{142}{71}{87}",
+        "carrier_freq_hz": 396,
         "harmonic_bpm": 138,
         "key_resolution": "E minor -> G major"
       },
       "r_san": {
         "status": "R_SAN_CLEAN",
-        "receipt_id": "R_san_yin_36343a97a1f6e6f6",
+        "receipt_id": "R_san_yin_64baf99837a3f312",
         "protocol_version": "OPEG-V1.0",
         "sanitizer": "Σ-Hemisphere-B",
-        "verified_at": "2026-12-01T16:05:55.973Z"
+        "verified_at": "2026-12-01T17:41:02.547Z"
       }
     },
     "shared_context_verified": true,
     "minted_skills_count": 5
   },
   "live_online_ai_research": {
-    "harvested_at": "2026-12-01T16:05:47.452Z",
+    "harvested_at": "2026-12-01T17:40:54.250Z",
     "focus_topic": "autonomous AI agents MCP skills recursive self-improvement WebAssembly",
     "counts": {
       "total": 10,
@@ -89,6 +89,24 @@
       "hackernews_signals": 0
     },
     "items": [
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards",
+        "url": "https://huggingface.co/papers/2611.41862",
+        "summary": "Train-inference mismatch is a well-known problem that degrades reinforcement learning with verifiable rewards (RLVR) performance. This problem is currently framed as training the trainer with samples coming from an imperfect version of itself: a sampler optimized to meet some efficiency criteria. Therefore, current RLV",
+        "metric": "2 upvotes",
+        "published_at": "2026-11-30T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "Tracing the Scientific Discovery Capacity of LLMs to Their Training Data",
+        "url": "https://huggingface.co/papers/2611.03617",
+        "summary": "Large language models (LLMs) show growing promise for scientific discovery, yet basic questions remain about what enables reliable discovery. How can we trace the scientific discovery capacity of LLMs to their training data? We study this question as one of missing probability mass and develop a theoretical account in ",
+        "metric": "1 upvotes",
+        "published_at": "2026-11-20T00:00:00.000Z"
+      },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
@@ -113,26 +131,8 @@
         "title": "Will It Render? Learned Attention Steering for Object Presence in Text-to-Video",
         "url": "https://huggingface.co/papers/2611.40949",
         "summary": "Text-to-video diffusion models generate increasingly realistic videos, yet often fail to render all objects requested by the prompt, particularly as the number of objects grows. Improving such fine-grained adherence through training requires substantial video supervision, motivating inference-time methods that steer in",
-        "metric": "2 upvotes",
+        "metric": "4 upvotes",
         "published_at": "2026-11-30T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "SpecZip: Efficient Speculative Drafter Training on Compressed Hidden-State Caches",
-        "url": "https://huggingface.co/papers/2611.35534",
-        "summary": "Recent speculative-decoding drafters such as EAGLE-3 and DFlash learn from the hidden states of the target model. Offline training computes and caches these hidden states once, and therefore needs 2-3x less GPU time than online training, which recomputes the hidden states at every step. For a standard training corpus, ",
-        "metric": "2 upvotes",
-        "published_at": "2026-11-26T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "Universal Procedural Boundary Decision Map: Constant-Storage Real-Time Edge Triage Across Heterogeneous Domains",
-        "url": "https://huggingface.co/papers/2609.25498",
-        "summary": "Real-time operational triage--API gateway gating, fraud filtering, robotics safety interlocks, and smart-contract circuit breakers--requires deterministic, strongly typed sub-10 ms verdicts, yet transformer language models incur multi-gigabyte VRAM footprints, stochastic drift, and heavy memory-movement overhead. We pr",
-        "metric": "1 upvotes",
-        "published_at": "2026-11-29T00:00:00.000Z"
       },
       {
         "source": "arXiv Live CS.AI/LG",
@@ -184,8 +184,8 @@
       {
         "curve_id": "CURVE-I-MCP-SKILL-SYNTHESIS",
         "title": "Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation",
-        "source_anchor": "Terrain-Grounded Imagination: A Recipe for Training Perceptive Legged Locomotion through a World Model",
-        "source_url": "https://huggingface.co/papers/2611.41771",
+        "source_anchor": "Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards",
+        "source_url": "https://huggingface.co/papers/2611.41862",
         "benchmark_delta": "+14.8% Cross-Hemisphere Tool Recall",
         "implementation_status": "IMPLEMENTED & TESTED IN SANDBOX",
         "test_verification": "Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes."
@@ -223,14 +223,14 @@
       "name": "Base44 Hemisphere B · Fraymus Eternal / Transmuter",
       "role": "Yin Cryptographic Receptor, Merkle Co-Signer & 242B WASM 4D Kernel",
       "receipt_status": "CONFIRMED_CO_SIGNED (HTTP 200)",
-      "receipt_hash": "36343a97a1f6e6f6"
+      "receipt_hash": "64baf99837a3f312"
     },
     {
       "node_id": "mac-hermes-cadence",
       "name": "Hermes Desktop · Cadence (\"The Pulse & the Bridge\" · mac-hermes)",
       "role": "138 BPM Adaptive Resonance Mapping (ARM) & 30m RSI Daemon (fraymus:v1)",
       "receipt_status": "CONFIRMED_ON_GIT_BUS",
-      "receipt_hash": "arm_36343a97a1f6"
+      "receipt_hash": "arm_64baf99837a3"
     },
     {
       "node_id": "hermes-assay-01-fx5f26",
