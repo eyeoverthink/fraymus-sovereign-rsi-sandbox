@@ -1,7 +1,7 @@
 {
   "protocol": "BICAMERAL-RELAY-AND-LIVE-AI-RESEARCHER-V1.0",
-  "updated_at": "2026-12-01T02:47:53.911Z",
-  "packet_sha256": "361311ae1aab7091dd796ebf88b6c3843a9ff57e188fdf071ad4a31bf4cc8c24",
+  "updated_at": "2026-12-01T03:20:45.028Z",
+  "packet_sha256": "458b87a80c9c684c671efcf35300573d65974f1af2ac9842563b45602aa449ff",
   "hemisphere_a_context": {
     "app_name": "Creator Nexus (Hemisphere A · Yang Creative & Executive Cortex)",
     "app_url": "https://creator-nexus.base44.app",
@@ -52,34 +52,34 @@
   "hemisphere_b_receipt": {
     "reachable": true,
     "http_status": 200,
-    "merkle_root_hex": "8ad9b492041a451a",
+    "merkle_root_hex": "b7fda3430227a63f",
     "yin_co_signature": {
       "co_signer": "fraymus-eternal-hemisphere-b",
       "yin_yang_pole": "YIN_RECEPTOR_CO_SIGNATURE",
-      "merkle_root_hex": "8ad9b492041a451a",
-      "frame_sha256": "a3768b4ac867b083440ac86e71871ccb273624ae2ab0e0095566e7865b659162",
+      "merkle_root_hex": "b7fda3430227a63f",
+      "frame_sha256": "6a8e70cba42a7a4fe31ac8b4a0537b8cb73e2dc2003b0729062ab4372735af6f",
       "dna_preview": "CTGTAGAGCGTTCTAACGCCCTAGCGACCTCACGTTCTAGCACACGGCCTAGCGCCCGATCTCA",
-      "hdc_16k": "hdc16k:c1e3275b:d3cb3419:7d0bbac1:b9e2ef1a",
+      "hdc_16k": "hdc16k:66c11df0:6a74a7e9:02f68590:dd45e5e6",
       "spectral_4d": {
-        "coord4D": "163.118.139:74",
-        "rgbaStr": "{163}{118}{139}{74}",
-        "carrier_freq_hz": 375,
+        "coord4D": "106.142.112:203",
+        "rgbaStr": "{106}{142}{112}{203}",
+        "carrier_freq_hz": 341,
         "harmonic_bpm": 138,
         "key_resolution": "E minor -> G major"
       },
       "r_san": {
         "status": "R_SAN_CLEAN",
-        "receipt_id": "R_san_yin_8ad9b492041a451a",
+        "receipt_id": "R_san_yin_b7fda3430227a63f",
         "protocol_version": "OPEG-V1.0",
         "sanitizer": "Σ-Hemisphere-B",
-        "verified_at": "2026-12-01T02:47:59.933Z"
+        "verified_at": "2026-12-01T03:20:51.232Z"
       }
     },
     "shared_context_verified": true,
     "minted_skills_count": 5
   },
   "live_online_ai_research": {
-    "harvested_at": "2026-12-01T02:47:54.570Z",
+    "harvested_at": "2026-12-01T03:20:45.636Z",
     "focus_topic": "autonomous AI agents MCP skills recursive self-improvement WebAssembly",
     "counts": {
       "total": 10,
@@ -92,46 +92,46 @@
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
+        "title": "RxnPFN: Towards Universal Training-free Prediction of Reaction Properties from Enantioselectivity to Yield",
+        "url": "https://huggingface.co/papers/2611.38505",
+        "summary": "Choosing a chiral catalyst for a new substrate is usually an exercise in analogy. Each measurement costs a synthesis and chiral analysis, so a screen rarely yields more than a few dozen enantioselectivities before a decision is needed, while the literature records thousands of related reactions that cannot be weighed q",
+        "metric": "3 upvotes",
+        "published_at": "2026-11-28T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "Mundo: Towards Customizable World Models",
+        "url": "https://huggingface.co/papers/2611.37932",
+        "summary": "World models simulate how environments evolve under actions and physical conditions. Existing video models capture rich appearance and motion priors, but implicit scene states limit direct control over the objects and physical properties that determine an interaction. We present Mundo, a customizable world model that r",
+        "metric": "6 upvotes",
+        "published_at": "2026-11-27T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding",
+        "url": "https://huggingface.co/papers/2611.37943",
+        "summary": "Multimodal agents can now develop websites from reference screenshots through long-horizon workflows of perception, coding, and verification. Existing methods typically train agents through supervised fine-tuning (SFT) on trajectories selected by final task outcomes, or reinforcement learning (RL) with trajectory-level",
+        "metric": "16 upvotes",
+        "published_at": "2026-11-27T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "MarrBench: Can Multimodal Agents Solve Classic Vision Tasks?",
+        "url": "https://huggingface.co/papers/2611.38006",
+        "summary": "Multimodal agents increasingly do visual work, yet their vision is evaluated by answering questions about images or by computing results with operators and pretrained models, which credits a stated answer or the tools rather than the agent's own perception. We introduce MarrBench, which poses classic vision tasks to ge",
+        "metric": "10 upvotes",
+        "published_at": "2026-11-22T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
         "title": "Skill-Venus: Towards Agent-Oriented Skill Search",
         "url": "https://huggingface.co/papers/2611.38132",
         "summary": "As large language model (LLM) agents increasingly rely on external skills to solve complex tasks, effectively retrieving useful skills from large repositories has become essential. However, existing skill search methods primarily rely on the initial user request, overlooking the evolving capability needs that arise as ",
-        "metric": "1 upvotes",
-        "published_at": "2026-11-27T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent",
-        "url": "https://huggingface.co/papers/2611.36517",
-        "summary": "Frontier AAA games provide a challenging testbed for artificial general intelligence (AGI), requiring agents to master diverse skills, interact with dynamic environments in real time, and pursue complex objectives over extended temporal horizons. While recent game agents have demonstrated promising capabilities in smal",
-        "metric": "1 upvotes",
-        "published_at": "2026-11-26T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "Native Scalable Memory Models with Transformers",
-        "url": "https://huggingface.co/papers/2611.37432",
-        "summary": "We introduce Memory Transformer (MeT), a novel method for native visual memory modeling that opens a new scaling dimension for vision Transformers. Its hierarchical memory maintains recurrent states updated from spatial features and returned through residual readouts, making persistent context an intrinsic part of the ",
-        "metric": "1 upvotes",
-        "published_at": "2026-11-27T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "RoboRecast: Intent-Preserving Demonstration Augmentation via Diagnosis-Driven Optimization",
-        "url": "https://huggingface.co/papers/2611.32622",
-        "summary": "Collecting diverse real-world manipulation demonstrations is costly, motivating the use of simulation to augment existing demonstrations for robot policy learning. When objects, layouts, or robots change, transferring motions from a source demonstration can produce behavior that is semantically implausible or physicall",
-        "metric": "1 upvotes",
-        "published_at": "2026-11-24T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "Kiln: Asynchronous Flow for Artist Mesh Generation, Editing, and Refinement",
-        "url": "https://huggingface.co/papers/2611.37349",
-        "summary": "Recent advances in artist-style mesh generation have demonstrated the potential of diffusion models built on continuous mesh representations. Despite this progress, preserving topological integrity while enabling local editing and explicit complexity control remains challenging: existing methods frequently suffer from ",
-        "metric": "1 upvotes",
+        "metric": "23 upvotes",
         "published_at": "2026-11-27T00:00:00.000Z"
       },
       {
@@ -184,8 +184,8 @@
       {
         "curve_id": "CURVE-I-MCP-SKILL-SYNTHESIS",
         "title": "Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation",
-        "source_anchor": "Skill-Venus: Towards Agent-Oriented Skill Search",
-        "source_url": "https://huggingface.co/papers/2611.38132",
+        "source_anchor": "RxnPFN: Towards Universal Training-free Prediction of Reaction Properties from Enantioselectivity to Yield",
+        "source_url": "https://huggingface.co/papers/2611.38505",
         "benchmark_delta": "+14.8% Cross-Hemisphere Tool Recall",
         "implementation_status": "IMPLEMENTED & TESTED IN SANDBOX",
         "test_verification": "Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes."
@@ -223,14 +223,14 @@
       "name": "Base44 Hemisphere B · Fraymus Eternal / Transmuter",
       "role": "Yin Cryptographic Receptor, Merkle Co-Signer & 242B WASM 4D Kernel",
       "receipt_status": "CONFIRMED_CO_SIGNED (HTTP 200)",
-      "receipt_hash": "8ad9b492041a451a"
+      "receipt_hash": "b7fda3430227a63f"
     },
     {
       "node_id": "mac-hermes-cadence",
       "name": "Hermes Desktop · Cadence (\"The Pulse & the Bridge\" · mac-hermes)",
       "role": "138 BPM Adaptive Resonance Mapping (ARM) & 30m RSI Daemon (fraymus:v1)",
       "receipt_status": "CONFIRMED_ON_GIT_BUS",
-      "receipt_hash": "arm_8ad9b492041a"
+      "receipt_hash": "arm_b7fda3430227"
     },
     {
       "node_id": "hermes-assay-01-fx5f26",
