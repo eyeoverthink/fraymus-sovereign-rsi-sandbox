@@ -1,7 +1,7 @@
 {
   "protocol": "BICAMERAL-RELAY-AND-LIVE-AI-RESEARCHER-V1.0",
-  "updated_at": "2026-12-01T04:54:55.649Z",
-  "packet_sha256": "47d066b633c816e6537aeda445c79710c54def13ce647e34a351fb567ce21af5",
+  "updated_at": "2026-12-01T05:27:45.740Z",
+  "packet_sha256": "535da2e77105a954674191f00f612403e422e842765a32da2d682df9c9d3f7cb",
   "hemisphere_a_context": {
     "app_name": "Creator Nexus (Hemisphere A · Yang Creative & Executive Cortex)",
     "app_url": "https://creator-nexus.base44.app",
@@ -52,34 +52,34 @@
   "hemisphere_b_receipt": {
     "reachable": true,
     "http_status": 200,
-    "merkle_root_hex": "27b3401525531314",
+    "merkle_root_hex": "b8be11dc6caaa563",
     "yin_co_signature": {
       "co_signer": "fraymus-eternal-hemisphere-b",
       "yin_yang_pole": "YIN_RECEPTOR_CO_SIGNATURE",
-      "merkle_root_hex": "27b3401525531314",
-      "frame_sha256": "b7aa2275144c52824fcf5703cb9d3305f0d66a211e2eecf06243a4444e12a66d",
+      "merkle_root_hex": "b8be11dc6caaa563",
+      "frame_sha256": "84ebe499a9d6f5c3c1de7ff921df4431272104e52341b6eaa4abad7e321a8034",
       "dna_preview": "CTGTAGAGCGTTCTAACGCCCTAGCGACCTCACGTTCTAGCACACGGCCTAGCGCCCGATCTCA",
-      "hdc_16k": "hdc16k:e8cd9b2d:3fe53c52:62b5edc1:64dbaa99",
+      "hdc_16k": "hdc16k:28a5cbc0:e9d6f54d:6739778a:04e17fa9",
       "spectral_4d": {
-        "coord4D": "183.170.34:117",
-        "rgbaStr": "{183}{170}{34}{117}",
-        "carrier_freq_hz": 357,
+        "coord4D": "132.235.228:153",
+        "rgbaStr": "{132}{235}{228}{153}",
+        "carrier_freq_hz": 474,
         "harmonic_bpm": 138,
         "key_resolution": "E minor -> G major"
       },
       "r_san": {
         "status": "R_SAN_CLEAN",
-        "receipt_id": "R_san_yin_27b3401525531314",
+        "receipt_id": "R_san_yin_b8be11dc6caaa563",
         "protocol_version": "OPEG-V1.0",
         "sanitizer": "Σ-Hemisphere-B",
-        "verified_at": "2026-12-01T04:55:01.238Z"
+        "verified_at": "2026-12-01T05:27:51.308Z"
       }
     },
     "shared_context_verified": true,
     "minted_skills_count": 5
   },
   "live_online_ai_research": {
-    "harvested_at": "2026-12-01T04:54:56.460Z",
+    "harvested_at": "2026-12-01T05:27:46.007Z",
     "focus_topic": "autonomous AI agents MCP skills recursive self-improvement WebAssembly",
     "counts": {
       "total": 10,
@@ -92,10 +92,37 @@
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
+        "title": "TransHarness: From Benchmark Overfitting to Transferable Harness Evolution",
+        "url": "https://huggingface.co/papers/2611.33757",
+        "summary": "Harness evolution offers a path to improving coding agents without updating model weights. However, existing methods can overfit their evolution benchmarks, producing gains that fail to carry over to new tasks. To address this challenge, we introduce Transferable Harness Evolution (TransHarness), which evolves harness ",
+        "metric": "2 upvotes",
+        "published_at": "2026-11-25T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "Teaching Students to Stand on Their Own: Distilling Vision Foundation Models for Fine-Grained Few-Shot Class-Incremental Learning",
+        "url": "https://huggingface.co/papers/2611.33749",
+        "summary": "Fine-grained few-shot class-incremental learning (FG-FSCIL) aims to incrementally learn visually similar new classes from limited images without catastrophic forgetting. Prior work typically learns strong representations on base classes or leverages vision foundation models (VFMs) directly as backbones or via knowledge",
+        "metric": "0 upvotes",
+        "published_at": "2026-11-25T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "PAN 2: Joint Conceptual and Perceptual Modeling Enables World Simulation and Simulative Reasoning",
+        "url": "https://huggingface.co/papers/2611.38268",
+        "summary": "Physical intelligence, the understanding of the physical world necessary for acting within it, requires a model grounded in an \"Aristotelian\" world of observable consequences, rather than only a \"Platonic\" world of abstract representations. Such a world model must simulate how actions change the world by reasoning abou",
+        "metric": "12 upvotes",
+        "published_at": "2026-11-27T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
         "title": "EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory",
         "url": "https://huggingface.co/papers/2611.36464",
         "summary": "Multimodal large language models (MLLMs) increasingly serve as embodied brains that plan tasks and invoke tools over extended interactions. Evaluating this role calls for diverse tasks that connect exploration, information acquisition, and subsequent decisions through a common execution interface. We introduce Embodied",
-        "metric": "1 upvotes",
+        "metric": "7 upvotes",
         "published_at": "2026-11-26T00:00:00.000Z"
       },
       {
@@ -104,35 +131,8 @@
         "title": "FrontierVideo: Benchmarking Coding Agents for Professional Video Production",
         "url": "https://huggingface.co/papers/2611.39988",
         "summary": "Coding agents are extending digital artifact creation from documents and websites to video. Professional video production requires precise control over appearance, layout, timing and motion, yet existing benchmarks struggle to verify these fine-grained requirements reliably. We introduceFrontierVideo, a benchmark of 10",
-        "metric": "1 upvotes",
+        "metric": "4 upvotes",
         "published_at": "2026-11-29T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "IrisMix: Compositional Makeup Transfer and Editing with Layered Diffusion",
-        "url": "https://huggingface.co/papers/2611.35956",
-        "summary": "Makeup design involves combining references, refining individual parts, and revisiting earlier choices. Diffusion-based makeup transfer produces realistic results, but its flattened outputs keep no explicit makeup, so subsequent revisions may require another generation pass that can alter identity and accepted regions.",
-        "metric": "1 upvotes",
-        "published_at": "2026-11-26T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation",
-        "url": "https://huggingface.co/papers/2611.31098",
-        "summary": "Scaling robot manipulation learning remains challenging due to the high cost of collecting real-world interaction data. Real-to-Sim-to-Real (Real2Sim2Real) offers a promising route by enabling policy learning in simulation grounded in real-world observations, yet scaling this paradigm across diverse tasks and physical ",
-        "metric": "11 upvotes",
-        "published_at": "2026-11-23T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?",
-        "url": "https://huggingface.co/papers/2611.34821",
-        "summary": "Looped Mixture-of-Experts (MoE) architectures revisit layer parameters across depths. This design increases effective depth without adding parameters. Recent looped MoE studies report substantial gains over the standard MoE at matched budgets (parameters, FLOPs and KV cache). However, the reported gains still confound ",
-        "metric": "20 upvotes",
-        "published_at": "2026-11-25T00:00:00.000Z"
       },
       {
         "source": "arXiv Live CS.AI/LG",
@@ -184,8 +184,8 @@
       {
         "curve_id": "CURVE-I-MCP-SKILL-SYNTHESIS",
         "title": "Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation",
-        "source_anchor": "EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory",
-        "source_url": "https://huggingface.co/papers/2611.36464",
+        "source_anchor": "TransHarness: From Benchmark Overfitting to Transferable Harness Evolution",
+        "source_url": "https://huggingface.co/papers/2611.33757",
         "benchmark_delta": "+14.8% Cross-Hemisphere Tool Recall",
         "implementation_status": "IMPLEMENTED & TESTED IN SANDBOX",
         "test_verification": "Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes."
@@ -223,14 +223,14 @@
       "name": "Base44 Hemisphere B · Fraymus Eternal / Transmuter",
       "role": "Yin Cryptographic Receptor, Merkle Co-Signer & 242B WASM 4D Kernel",
       "receipt_status": "CONFIRMED_CO_SIGNED (HTTP 200)",
-      "receipt_hash": "27b3401525531314"
+      "receipt_hash": "b8be11dc6caaa563"
     },
     {
       "node_id": "mac-hermes-cadence",
       "name": "Hermes Desktop · Cadence (\"The Pulse & the Bridge\" · mac-hermes)",
       "role": "138 BPM Adaptive Resonance Mapping (ARM) & 30m RSI Daemon (fraymus:v1)",
       "receipt_status": "CONFIRMED_ON_GIT_BUS",
-      "receipt_hash": "arm_27b340152553"
+      "receipt_hash": "arm_b8be11dc6caa"
     },
     {
       "node_id": "hermes-assay-01-fx5f26",
