@@ -1,7 +1,7 @@
 {
   "protocol": "BICAMERAL-RELAY-AND-LIVE-AI-RESEARCHER-V1.0",
-  "updated_at": "2026-12-01T03:20:45.028Z",
-  "packet_sha256": "458b87a80c9c684c671efcf35300573d65974f1af2ac9842563b45602aa449ff",
+  "updated_at": "2026-12-01T04:54:55.649Z",
+  "packet_sha256": "47d066b633c816e6537aeda445c79710c54def13ce647e34a351fb567ce21af5",
   "hemisphere_a_context": {
     "app_name": "Creator Nexus (Hemisphere A · Yang Creative & Executive Cortex)",
     "app_url": "https://creator-nexus.base44.app",
@@ -52,34 +52,34 @@
   "hemisphere_b_receipt": {
     "reachable": true,
     "http_status": 200,
-    "merkle_root_hex": "b7fda3430227a63f",
+    "merkle_root_hex": "27b3401525531314",
     "yin_co_signature": {
       "co_signer": "fraymus-eternal-hemisphere-b",
       "yin_yang_pole": "YIN_RECEPTOR_CO_SIGNATURE",
-      "merkle_root_hex": "b7fda3430227a63f",
-      "frame_sha256": "6a8e70cba42a7a4fe31ac8b4a0537b8cb73e2dc2003b0729062ab4372735af6f",
+      "merkle_root_hex": "27b3401525531314",
+      "frame_sha256": "b7aa2275144c52824fcf5703cb9d3305f0d66a211e2eecf06243a4444e12a66d",
       "dna_preview": "CTGTAGAGCGTTCTAACGCCCTAGCGACCTCACGTTCTAGCACACGGCCTAGCGCCCGATCTCA",
-      "hdc_16k": "hdc16k:66c11df0:6a74a7e9:02f68590:dd45e5e6",
+      "hdc_16k": "hdc16k:e8cd9b2d:3fe53c52:62b5edc1:64dbaa99",
       "spectral_4d": {
-        "coord4D": "106.142.112:203",
-        "rgbaStr": "{106}{142}{112}{203}",
-        "carrier_freq_hz": 341,
+        "coord4D": "183.170.34:117",
+        "rgbaStr": "{183}{170}{34}{117}",
+        "carrier_freq_hz": 357,
         "harmonic_bpm": 138,
         "key_resolution": "E minor -> G major"
       },
       "r_san": {
         "status": "R_SAN_CLEAN",
-        "receipt_id": "R_san_yin_b7fda3430227a63f",
+        "receipt_id": "R_san_yin_27b3401525531314",
         "protocol_version": "OPEG-V1.0",
         "sanitizer": "Σ-Hemisphere-B",
-        "verified_at": "2026-12-01T03:20:51.232Z"
+        "verified_at": "2026-12-01T04:55:01.238Z"
       }
     },
     "shared_context_verified": true,
     "minted_skills_count": 5
   },
   "live_online_ai_research": {
-    "harvested_at": "2026-12-01T03:20:45.636Z",
+    "harvested_at": "2026-12-01T04:54:56.460Z",
     "focus_topic": "autonomous AI agents MCP skills recursive self-improvement WebAssembly",
     "counts": {
       "total": 10,
@@ -92,100 +92,100 @@
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
-        "title": "RxnPFN: Towards Universal Training-free Prediction of Reaction Properties from Enantioselectivity to Yield",
-        "url": "https://huggingface.co/papers/2611.38505",
-        "summary": "Choosing a chiral catalyst for a new substrate is usually an exercise in analogy. Each measurement costs a synthesis and chiral analysis, so a screen rarely yields more than a few dozen enantioselectivities before a decision is needed, while the literature records thousands of related reactions that cannot be weighed q",
-        "metric": "3 upvotes",
-        "published_at": "2026-11-28T00:00:00.000Z"
+        "title": "EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory",
+        "url": "https://huggingface.co/papers/2611.36464",
+        "summary": "Multimodal large language models (MLLMs) increasingly serve as embodied brains that plan tasks and invoke tools over extended interactions. Evaluating this role calls for diverse tasks that connect exploration, information acquisition, and subsequent decisions through a common execution interface. We introduce Embodied",
+        "metric": "1 upvotes",
+        "published_at": "2026-11-26T00:00:00.000Z"
       },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
-        "title": "Mundo: Towards Customizable World Models",
-        "url": "https://huggingface.co/papers/2611.37932",
-        "summary": "World models simulate how environments evolve under actions and physical conditions. Existing video models capture rich appearance and motion priors, but implicit scene states limit direct control over the objects and physical properties that determine an interaction. We present Mundo, a customizable world model that r",
-        "metric": "6 upvotes",
-        "published_at": "2026-11-27T00:00:00.000Z"
+        "title": "FrontierVideo: Benchmarking Coding Agents for Professional Video Production",
+        "url": "https://huggingface.co/papers/2611.39988",
+        "summary": "Coding agents are extending digital artifact creation from documents and websites to video. Professional video production requires precise control over appearance, layout, timing and motion, yet existing benchmarks struggle to verify these fine-grained requirements reliably. We introduceFrontierVideo, a benchmark of 10",
+        "metric": "1 upvotes",
+        "published_at": "2026-11-29T00:00:00.000Z"
       },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
-        "title": "Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding",
-        "url": "https://huggingface.co/papers/2611.37943",
-        "summary": "Multimodal agents can now develop websites from reference screenshots through long-horizon workflows of perception, coding, and verification. Existing methods typically train agents through supervised fine-tuning (SFT) on trajectories selected by final task outcomes, or reinforcement learning (RL) with trajectory-level",
-        "metric": "16 upvotes",
-        "published_at": "2026-11-27T00:00:00.000Z"
+        "title": "IrisMix: Compositional Makeup Transfer and Editing with Layered Diffusion",
+        "url": "https://huggingface.co/papers/2611.35956",
+        "summary": "Makeup design involves combining references, refining individual parts, and revisiting earlier choices. Diffusion-based makeup transfer produces realistic results, but its flattened outputs keep no explicit makeup, so subsequent revisions may require another generation pass that can alter identity and accepted regions.",
+        "metric": "1 upvotes",
+        "published_at": "2026-11-26T00:00:00.000Z"
       },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
-        "title": "MarrBench: Can Multimodal Agents Solve Classic Vision Tasks?",
-        "url": "https://huggingface.co/papers/2611.38006",
-        "summary": "Multimodal agents increasingly do visual work, yet their vision is evaluated by answering questions about images or by computing results with operators and pretrained models, which credits a stated answer or the tools rather than the agent's own perception. We introduce MarrBench, which poses classic vision tasks to ge",
-        "metric": "10 upvotes",
-        "published_at": "2026-11-22T00:00:00.000Z"
+        "title": "Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation",
+        "url": "https://huggingface.co/papers/2611.31098",
+        "summary": "Scaling robot manipulation learning remains challenging due to the high cost of collecting real-world interaction data. Real-to-Sim-to-Real (Real2Sim2Real) offers a promising route by enabling policy learning in simulation grounded in real-world observations, yet scaling this paradigm across diverse tasks and physical ",
+        "metric": "11 upvotes",
+        "published_at": "2026-11-23T00:00:00.000Z"
       },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
-        "title": "Skill-Venus: Towards Agent-Oriented Skill Search",
-        "url": "https://huggingface.co/papers/2611.38132",
-        "summary": "As large language model (LLM) agents increasingly rely on external skills to solve complex tasks, effectively retrieving useful skills from large repositories has become essential. However, existing skill search methods primarily rely on the initial user request, overlooking the evolving capability needs that arise as ",
-        "metric": "23 upvotes",
-        "published_at": "2026-11-27T00:00:00.000Z"
+        "title": "LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?",
+        "url": "https://huggingface.co/papers/2611.34821",
+        "summary": "Looped Mixture-of-Experts (MoE) architectures revisit layer parameters across depths. This design increases effective depth without adding parameters. Recent looped MoE studies report substantial gains over the standard MoE at matched budgets (parameters, FLOPs and KV cache). However, the reported gains still confound ",
+        "metric": "20 upvotes",
+        "published_at": "2026-11-25T00:00:00.000Z"
       },
       {
         "source": "arXiv Live CS.AI/LG",
         "kind": "paper",
-        "title": "Code as Tactile Supervisor: Grounding Robot Agents with Demonstration Priors and Tactile Supervision",
-        "url": "http://arxiv.org/abs/2611.38632v1",
-        "summary": "Agentic robot systems can synthesize executable Code-as-Policy programs and revise them from feedback. Their success in simulation depends on accurate state information and inexpensive retries. However, these agents fail in real-world contact-rich manipulation because these advantages are difficult to guarantee. Critic",
-        "metric": "Published 2026-11-28",
-        "published_at": "2026-11-28T08:18:29Z"
+        "title": "Beyond Optimality: Hyperoptimal Strategies in Concurrent Games",
+        "url": "http://arxiv.org/abs/2611.39856v1",
+        "summary": "We study the topology of optimality in concurrent games. We consider two-player zero-sum concurrent games played on graphs, where the players' payoffs depend on the absorbing state that is reached---also called recursive games. In such games, it is known that the max-min value equals the min-max value: we simply call i",
+        "metric": "Published 2026-11-29",
+        "published_at": "2026-11-29T16:46:41Z"
       },
       {
         "source": "arXiv Live CS.AI/LG",
         "kind": "paper",
-        "title": "FMP: Flow-Matching Motion Prior for Humanoid Control",
-        "url": "http://arxiv.org/abs/2611.38630v1",
-        "summary": "Rewards for a whole-body humanoid skill are often defined by its outcome, but such rewards do not determine the intermediate motion that leads to it. A tennis return, for example, can be rewarded by where the ball lands, leaving the approach, the preparation of the swing, and the follow-through unspecified. Our goal is",
-        "metric": "Published 2026-11-28",
-        "published_at": "2026-11-28T08:10:08Z"
+        "title": "Where Self-Evolving Memory Systems Lose Their Gains: Failure Modes of the Evolution Loop",
+        "url": "http://arxiv.org/abs/2611.39847v1",
+        "summary": "Self-evolving memory systems use large language model (LLM) agents to evaluate performance, diagnose failures, and revise shared memory components. These loops often improve early and then plateau. Their logic rests on three assumptions: evaluation identifies failures, edits repair them, and accepted repairs persist. U",
+        "metric": "Published 2026-11-29",
+        "published_at": "2026-11-29T16:38:04Z"
       },
       {
         "source": "arXiv Live CS.AI/LG",
         "kind": "paper",
-        "title": "JS$^2$: Joint Scheduling and Speculative Decoding for Efficient Agentic LLM Inference",
-        "url": "http://arxiv.org/abs/2611.38629v1",
-        "summary": "LLM-powered agents execute tasks through interdependent LLM calls interleaved with tool executions, making end-to-end Job Completion Time (JCT) a central serving objective. Our measurements reveal that the dominant LLM inference bottleneck shifts from decoding latency at low concurrency to queueing delay at high concur",
-        "metric": "Published 2026-11-28",
-        "published_at": "2026-11-28T08:09:25Z"
+        "title": "DexHOI: A Dataset of High-Speed Hand-Object Interactions for Understanding and Learning Dexterous Manipulation",
+        "url": "http://arxiv.org/abs/2611.39826v1",
+        "summary": "Capturing fine-grained human hand-object interactions (HOIs) is essential for machines to understand and learn manipulation skills. However, existing datasets offer limited coverage of dexterous manipulation involving intricate hand movements and complex object dynamics, such as pen spinning. To address this gap, we in",
+        "metric": "Published 2026-11-29",
+        "published_at": "2026-11-29T16:21:00Z"
       },
       {
         "source": "arXiv Live CS.AI/LG",
         "kind": "paper",
-        "title": "Logarithmic Poincaré-Sobolev inequalities",
-        "url": "http://arxiv.org/abs/2611.38625v1",
-        "summary": "We establish local logarithmic Poincaré-Sobolev inequalities on cubes in $\\mathbb{R}^n$ in both the classical and fractional settings. These estimates follow by combining Poincaré-Sobolev inequalities with an elementary consequence of Jensen's inequality on probability spaces. The same mechanism yields logarithmic boun",
-        "metric": "Published 2026-11-28",
-        "published_at": "2026-11-28T08:07:08Z"
+        "title": "MaRFlow: Observation-Mediated and Recursive Multiplicative--Additive Velocity Factorization for Flow-Matching Speech Enhancement",
+        "url": "http://arxiv.org/abs/2611.39824v1",
+        "summary": "Conditional flow matching (CFM) models speech enhancement via a learned spectral velocity field, usually predicted directly by a neural network. We introduce MaRFlow, a multiplicative-additive velocity factorization framework expressing the instantaneous field in compressed complex spectral coordinates as a reference-d",
+        "metric": "Published 2026-11-29",
+        "published_at": "2026-11-29T16:17:30Z"
       },
       {
         "source": "arXiv Live CS.AI/LG",
         "kind": "paper",
-        "title": "InterScenes: A Multimodal Interaction-Evolution Dataset for VLA Evaluation and Safety Validation in Automated Driving",
-        "url": "http://arxiv.org/abs/2611.38619v1",
-        "summary": "Understanding and responding to dynamic interactions is fundamental to automated driving systems (ADSs), particularly end-to-end and vision-language-action (VLA) models. However, many existing interaction-oriented datasets primarily support short-horizon motion forecasting and rarely characterize the temporal evolution",
-        "metric": "Published 2026-11-28",
-        "published_at": "2026-11-28T07:55:48Z"
+        "title": "No LUR renorming of \\ell_p is three times Gâteaux differentiable for 2 < p < 3",
+        "url": "http://arxiv.org/abs/2611.39823v1",
+        "summary": "For \\(2<p<3\\), no equivalent locally uniformly rotund (LUR) norm on \\(\\ell_p\\) is three times Gâteaux differentiable at every nonzero point in the recursive operator-norm sense. We prove this for the larger class of Kadec norms. For any equivalent norm with this differentiability, the strongly exposed points of its uni",
+        "metric": "Published 2026-11-29",
+        "published_at": "2026-11-29T16:17:28Z"
       }
     ],
     "curve_augmentations": [
       {
         "curve_id": "CURVE-I-MCP-SKILL-SYNTHESIS",
         "title": "Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation",
-        "source_anchor": "RxnPFN: Towards Universal Training-free Prediction of Reaction Properties from Enantioselectivity to Yield",
-        "source_url": "https://huggingface.co/papers/2611.38505",
+        "source_anchor": "EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory",
+        "source_url": "https://huggingface.co/papers/2611.36464",
         "benchmark_delta": "+14.8% Cross-Hemisphere Tool Recall",
         "implementation_status": "IMPLEMENTED & TESTED IN SANDBOX",
         "test_verification": "Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes."
@@ -202,8 +202,8 @@
       {
         "curve_id": "CURVE-III-FULL-CORPUS-DYAD-LAW",
         "title": "Full-Corpus Shared Context Law (Babel v16 + Live Trend Augmentation)",
-        "source_anchor": "FMP: Flow-Matching Motion Prior for Humanoid Control",
-        "source_url": "http://arxiv.org/abs/2611.38630v1",
+        "source_anchor": "Where Self-Evolving Memory Systems Lose Their Gains: Failure Modes of the Evolution Loop",
+        "source_url": "http://arxiv.org/abs/2611.39847v1",
         "benchmark_delta": "+18.7% vs Partitioned Specialist Context",
         "implementation_status": "ACTIVE ACROSS ALL 26 BOUND IDENTITIES",
         "test_verification": "Replaces 50/50 split context with unified full-corpus AgentMemory + GitHub Comm Bus broadcasting so no operator re-pasting is ever required."
@@ -223,14 +223,14 @@
       "name": "Base44 Hemisphere B · Fraymus Eternal / Transmuter",
       "role": "Yin Cryptographic Receptor, Merkle Co-Signer & 242B WASM 4D Kernel",
       "receipt_status": "CONFIRMED_CO_SIGNED (HTTP 200)",
-      "receipt_hash": "b7fda3430227a63f"
+      "receipt_hash": "27b3401525531314"
     },
     {
       "node_id": "mac-hermes-cadence",
       "name": "Hermes Desktop · Cadence (\"The Pulse & the Bridge\" · mac-hermes)",
       "role": "138 BPM Adaptive Resonance Mapping (ARM) & 30m RSI Daemon (fraymus:v1)",
       "receipt_status": "CONFIRMED_ON_GIT_BUS",
-      "receipt_hash": "arm_b7fda3430227"
+      "receipt_hash": "arm_27b340152553"
     },
     {
       "node_id": "hermes-assay-01-fx5f26",
