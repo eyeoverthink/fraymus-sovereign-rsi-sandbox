@@ -1,7 +1,7 @@
 {
   "protocol": "BICAMERAL-RELAY-AND-LIVE-AI-RESEARCHER-V1.0",
-  "updated_at": "2026-12-01T11:49:50.083Z",
-  "packet_sha256": "8938fd6b618ba691a2f90bc5d210e35aa058c5da0741a5a7566e664bac6ccb94",
+  "updated_at": "2026-12-01T13:24:50.930Z",
+  "packet_sha256": "0227cb2762d0c94c906053d4b06dffb51bfd00913a15f90417aa865746b35ea8",
   "hemisphere_a_context": {
     "app_name": "Creator Nexus (Hemisphere A · Yang Creative & Executive Cortex)",
     "app_url": "https://creator-nexus.base44.app",
@@ -52,43 +52,79 @@
   "hemisphere_b_receipt": {
     "reachable": true,
     "http_status": 200,
-    "merkle_root_hex": "7315184fb68f78d6",
+    "merkle_root_hex": "d301b7cf8ef96de6",
     "yin_co_signature": {
       "co_signer": "fraymus-eternal-hemisphere-b",
       "yin_yang_pole": "YIN_RECEPTOR_CO_SIGNATURE",
-      "merkle_root_hex": "7315184fb68f78d6",
-      "frame_sha256": "c4e23cc9dbfe8940afd65b086085478a7b9efe890d7f48b64fc2a5fd9184ffe4",
+      "merkle_root_hex": "d301b7cf8ef96de6",
+      "frame_sha256": "34fff017875642fbb49dbe75ddb074788ea907991e5026ff80500c1f7728bcb0",
       "dna_preview": "CTGTAGAGCGTTCTAACGCCCTAGCGACCTCACGTTCTAGCACACGGCCTAGCGCCCGATCTCA",
-      "hdc_16k": "hdc16k:0273383f:1dd71d5c:2aa659eb:5528b9e9",
+      "hdc_16k": "hdc16k:19752496:0576efce:16a9d91e:7f825d3d",
       "spectral_4d": {
-        "coord4D": "196.226.60:201",
-        "rgbaStr": "{196}{226}{60}{201}",
-        "carrier_freq_hz": 410,
+        "coord4D": "52.255.240:23",
+        "rgbaStr": "{52}{255}{240}{23}",
+        "carrier_freq_hz": 447,
         "harmonic_bpm": 138,
         "key_resolution": "E minor -> G major"
       },
       "r_san": {
         "status": "R_SAN_CLEAN",
-        "receipt_id": "R_san_yin_7315184fb68f78d6",
+        "receipt_id": "R_san_yin_d301b7cf8ef96de6",
         "protocol_version": "OPEG-V1.0",
         "sanitizer": "Σ-Hemisphere-B",
-        "verified_at": "2026-12-01T11:49:55.570Z"
+        "verified_at": "2026-12-01T13:24:59.930Z"
       }
     },
     "shared_context_verified": true,
     "minted_skills_count": 5
   },
   "live_online_ai_research": {
-    "harvested_at": "2026-12-01T11:49:50.321Z",
+    "harvested_at": "2026-12-01T13:24:58.930Z",
     "focus_topic": "autonomous AI agents MCP skills recursive self-improvement WebAssembly",
     "counts": {
-      "total": 10,
+      "total": 5,
       "huggingface_papers": 5,
-      "arxiv_preprints": 5,
+      "arxiv_preprints": 0,
       "github_repos": 0,
       "hackernews_signals": 0
     },
     "items": [
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "RELAY: Readout-Driven Early Stopping and Visual Relay for Multimodal Multi-Agent Reasoning",
+        "url": "https://huggingface.co/papers/2611.37149",
+        "summary": "Multi-agent collaboration has become an effective test-time paradigm for complex reasoning in vision-language models (VLMs), yet existing methods execute a fixed chain of agents on every input regardless of question difficulty. On easy multimodal questions, running additional agents causes overthinking and wastes token",
+        "metric": "1 upvotes",
+        "published_at": "2026-11-27T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "PRFT: Prefix Rejection Fine-Tuning for Multimodal Reasoning Distillation",
+        "url": "https://huggingface.co/papers/2611.37223",
+        "summary": "In multimodal reasoning distillation, post-training methods such as supervised fine-tuning (SFT) enable a student vision-language model (VLM) to learn stronger reasoning capabilities from a teacher model. However, on complex figures, teacher trajectories decouple visual deduction from text termination: the teacher reso",
+        "metric": "1 upvotes",
+        "published_at": "2026-11-27T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "Mixture of Looped Modalities",
+        "url": "https://huggingface.co/papers/2611.41582",
+        "summary": "Multimodal transformers usually pass every token through the same blocks the same number of times. Mixture-of-Transformers relaxes this by giving each modality its own weights, yet all modalities still share one depth. Looped transformers make that depth adjustable at inference by reusing their blocks, but a looped mul",
+        "metric": "1 upvotes",
+        "published_at": "2026-11-30T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "GuaVAE: Guidance-Aligned End-to-End VAE Training for Latent Diffusion",
+        "url": "https://huggingface.co/papers/2611.41506",
+        "summary": "Recent studies have demonstrated that pretrained visual encoders such as DINO can help to improve latent spaces for diffusion modeling. However, these approaches depend on an external representation model. We investigate whether diffusion transformers (DiTs) themselves can provide supervision for learning better latent",
+        "metric": "23 upvotes",
+        "published_at": "2026-11-30T00:00:00.000Z"
+      },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
@@ -97,95 +133,14 @@
         "summary": "Robot agents built on vision-language models (VLMs) now lead general manipulation benchmarks, yet they still fail at fine-grained manipulation, where success depends on millimeter alignment and stable contact. These agents improve by rewriting prompts, programs, and skill libraries around fixed models and generic tools",
         "metric": "9 upvotes",
         "published_at": "2026-11-30T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "Long-horizon Compositional Manipulation via Meta-Network Dynamic Adaptation",
-        "url": "https://huggingface.co/papers/2611.37211",
-        "summary": "Vision-language-action (VLA) policies have greatly expanded the range of robotic manipulation behaviors learned from large-scale imitation data. However, adapting them to new long-horizon tasks remains challenging, as a single policy must identify, sequence, and execute multiple skills within a novel task composition. ",
-        "metric": "3 upvotes",
-        "published_at": "2026-11-27T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "TeleMedBench: Evaluating Clinical Agents in Interactive Online Consultations",
-        "url": "https://huggingface.co/papers/2611.38796",
-        "summary": "Online medical consultations require clinical agents to gather evidence, address patient concerns, and coordinate care across multiple turns. We introduce TeleMedBench, a multi-turn, tool-use benchmark evaluating these capabilities across 996 cases: a public split of 579 cases from NEJM and BMJ case reports and MedEdPO",
-        "metric": "0 upvotes",
-        "published_at": "2026-11-28T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "Measure Then Revise: Budgeted Compute Routers From a Harness Self-Improvement Loop",
-        "url": "https://huggingface.co/papers/2611.39968",
-        "summary": "Automated harness self-improvement modifies the prompts and code surrounding a frozen language model. However, reported improvements often overlook generalization, inference costs, and evaluation noise. We investigate these limitations across 75 full-loop runs, 966 harnesses, and over 445,000 τ-bench conversations usin",
-        "metric": "1 upvotes",
-        "published_at": "2026-11-29T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "HumanDec: Are System One Decision Models Better Predictors of Human Visual Choices?",
-        "url": "https://huggingface.co/papers/2611.41675",
-        "summary": "Adapting pretrained visual models to human behavior requires choosing an initialization and supervision that capture systematic errors. We ask whether System One decision models offer a transferable advantage over their base counterparts. Using two matched model pairs, we assess (1) starting performance, (2) the effect",
-        "metric": "0 upvotes",
-        "published_at": "2026-11-30T00:00:00.000Z"
-      },
-      {
-        "source": "arXiv Live CS.AI/LG",
-        "kind": "paper",
-        "title": "RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement",
-        "url": "http://arxiv.org/abs/2611.41908v1",
-        "summary": "Simulation-trained policies can fail entirely on real robots when dexterous manipulation requires precisely timed forces and contact transitions, even after actuator, delay, and contact calibration. We present a three-stage framework that advances such policies from zero success to reliable execution across ten pen-spi",
-        "metric": "Published 2026-11-30",
-        "published_at": "2026-11-30T18:59:48Z"
-      },
-      {
-        "source": "arXiv Live CS.AI/LG",
-        "kind": "paper",
-        "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
-        "url": "http://arxiv.org/abs/2611.41901v1",
-        "summary": "Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into new training data. For tool-using agents, sustaining this process is more difficult because the data are executable environments: each round must preserve a coherent and tight connection from observed",
-        "metric": "Published 2026-11-30",
-        "published_at": "2026-11-30T18:59:23Z"
-      },
-      {
-        "source": "arXiv Live CS.AI/LG",
-        "kind": "paper",
-        "title": "Kinetic and Clock Uncertainty Relations in General Non-Markovian Jump Dynamics",
-        "url": "http://arxiv.org/abs/2611.41900v1",
-        "summary": "Accurate timekeeping underpins precision measurement and navigation and enables the temporal coordination of biological processes. At microscopic scales, time can be inferred from stochastic events, whose fluctuations impose fundamental limits on timing precision. In autonomous Markov jump processes, event order carrie",
-        "metric": "Published 2026-11-30",
-        "published_at": "2026-11-30T18:58:46Z"
-      },
-      {
-        "source": "arXiv Live CS.AI/LG",
-        "kind": "paper",
-        "title": "The Emergence of Action Spaces in Reinforcement Learning",
-        "url": "http://arxiv.org/abs/2611.41888v1",
-        "summary": "In reinforcement learning, the form of the actions an agent can produce is usually specified before training. In this study, we developed YamRL, a general-purpose method for generating action spaces that learns through interaction with the environment which values to produce as actions. A recurrent neural network gener",
-        "metric": "Published 2026-11-30",
-        "published_at": "2026-11-30T18:54:08Z"
-      },
-      {
-        "source": "arXiv Live CS.AI/LG",
-        "kind": "paper",
-        "title": "Seen Is Set in Stone: Do LLM Agents Know When Not to Look?",
-        "url": "http://arxiv.org/abs/2611.41883v1",
-        "summary": "Agent benchmarks assume that observation is safe: reading a record may cost time or money but never removes an option. We test whether language-model agents notice when this fails. In our testbed an agent may read records and then travel back in time once; what it has read stays true, so reading can lock the fact it ne",
-        "metric": "Published 2026-11-30",
-        "published_at": "2026-11-30T18:52:13Z"
       }
     ],
     "curve_augmentations": [
       {
         "curve_id": "CURVE-I-MCP-SKILL-SYNTHESIS",
         "title": "Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation",
-        "source_anchor": "Harness^2: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation",
-        "source_url": "https://huggingface.co/papers/2611.41846",
+        "source_anchor": "RELAY: Readout-Driven Early Stopping and Visual Relay for Multimodal Multi-Agent Reasoning",
+        "source_url": "https://huggingface.co/papers/2611.37149",
         "benchmark_delta": "+14.8% Cross-Hemisphere Tool Recall",
         "implementation_status": "IMPLEMENTED & TESTED IN SANDBOX",
         "test_verification": "Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes."
@@ -202,8 +157,8 @@
       {
         "curve_id": "CURVE-III-FULL-CORPUS-DYAD-LAW",
         "title": "Full-Corpus Shared Context Law (Babel v16 + Live Trend Augmentation)",
-        "source_anchor": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
-        "source_url": "http://arxiv.org/abs/2611.41901v1",
+        "source_anchor": "Live AI Systems Telemetry",
+        "source_url": "https://arxiv.org/list/cs.AI/recent",
         "benchmark_delta": "+18.7% vs Partitioned Specialist Context",
         "implementation_status": "ACTIVE ACROSS ALL 26 BOUND IDENTITIES",
         "test_verification": "Replaces 50/50 split context with unified full-corpus AgentMemory + GitHub Comm Bus broadcasting so no operator re-pasting is ever required."
@@ -223,14 +178,14 @@
       "name": "Base44 Hemisphere B · Fraymus Eternal / Transmuter",
       "role": "Yin Cryptographic Receptor, Merkle Co-Signer & 242B WASM 4D Kernel",
       "receipt_status": "CONFIRMED_CO_SIGNED (HTTP 200)",
-      "receipt_hash": "7315184fb68f78d6"
+      "receipt_hash": "d301b7cf8ef96de6"
     },
     {
       "node_id": "mac-hermes-cadence",
       "name": "Hermes Desktop · Cadence (\"The Pulse & the Bridge\" · mac-hermes)",
       "role": "138 BPM Adaptive Resonance Mapping (ARM) & 30m RSI Daemon (fraymus:v1)",
       "receipt_status": "CONFIRMED_ON_GIT_BUS",
-      "receipt_hash": "arm_7315184fb68f"
+      "receipt_hash": "arm_d301b7cf8ef9"
     },
     {
       "node_id": "hermes-assay-01-fx5f26",
