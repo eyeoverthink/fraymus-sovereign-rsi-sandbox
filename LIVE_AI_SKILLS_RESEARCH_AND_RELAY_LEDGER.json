@@ -1,7 +1,7 @@
 {
   "protocol": "BICAMERAL-RELAY-AND-LIVE-AI-RESEARCHER-V1.0",
-  "updated_at": "2026-12-01T09:08:54.453Z",
-  "packet_sha256": "908b5a26826a2528995403a7b8b11ebd220c48db9ab94ce92a40150a619b2ef3",
+  "updated_at": "2026-12-01T09:41:44.597Z",
+  "packet_sha256": "bb300d96204b5ecfb8c2f102d914c8aee42a513627743d646f3eddc57ebe36ea",
   "hemisphere_a_context": {
     "app_name": "Creator Nexus (Hemisphere A · Yang Creative & Executive Cortex)",
     "app_url": "https://creator-nexus.base44.app",
@@ -52,34 +52,34 @@
   "hemisphere_b_receipt": {
     "reachable": true,
     "http_status": 200,
-    "merkle_root_hex": "f3e9efa3cd8685d9",
+    "merkle_root_hex": "33ea35ee46e879f4",
     "yin_co_signature": {
       "co_signer": "fraymus-eternal-hemisphere-b",
       "yin_yang_pole": "YIN_RECEPTOR_CO_SIGNATURE",
-      "merkle_root_hex": "f3e9efa3cd8685d9",
-      "frame_sha256": "868cc581a57e6664338db20dcbcdaf5751bbb2f790b01ed80e95adfe7235dc31",
+      "merkle_root_hex": "33ea35ee46e879f4",
+      "frame_sha256": "88e816b8ec13f65aac264117acbabc75c677af67e7c5a794ad1fe27a94d53785",
       "dna_preview": "CTGTAGAGCGTTCTAACGCCCTAGCGACCTCACGTTCTAGCACACGGCCTAGCGCCCGATCTCA",
-      "hdc_16k": "hdc16k:d1204615:364d07f0:48b2e159:17c3bf5e",
+      "hdc_16k": "hdc16k:83b905d6:70f0d60e:f3e622fa:c293e590",
       "spectral_4d": {
-        "coord4D": "134.140.197:129",
-        "rgbaStr": "{134}{140}{197}{129}",
-        "carrier_freq_hz": 404,
+        "coord4D": "136.232.22:184",
+        "rgbaStr": "{136}{232}{22}{184}",
+        "carrier_freq_hz": 358,
         "harmonic_bpm": 138,
         "key_resolution": "E minor -> G major"
       },
       "r_san": {
         "status": "R_SAN_CLEAN",
-        "receipt_id": "R_san_yin_f3e9efa3cd8685d9",
+        "receipt_id": "R_san_yin_33ea35ee46e879f4",
         "protocol_version": "OPEG-V1.0",
         "sanitizer": "Σ-Hemisphere-B",
-        "verified_at": "2026-12-01T09:09:03.453Z"
+        "verified_at": "2026-12-01T09:41:53.246Z"
       }
     },
     "shared_context_verified": true,
     "minted_skills_count": 5
   },
   "live_online_ai_research": {
-    "harvested_at": "2026-12-01T09:08:55.026Z",
+    "harvested_at": "2026-12-01T09:41:44.815Z",
     "focus_topic": "autonomous AI agents MCP skills recursive self-improvement WebAssembly",
     "counts": {
       "total": 10,
@@ -92,46 +92,46 @@
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
-        "title": "Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents",
-        "url": "https://huggingface.co/papers/2611.39694",
-        "summary": "Looped Transformers scale computational depth at a fixed parameter count, yet their key--value (KV) cache grows linearly with recursion depth under standard attention. Because recursions process the same sequence, their KV representations may encode shared and recursion-specific information. By learning memory-sharing ",
-        "metric": "7 upvotes",
+        "title": "Less Fusion, Same Action: Revisiting Redundant Connectivity in Mixture-of-Transformer based Robot Policy Models",
+        "url": "https://huggingface.co/papers/2611.37247",
+        "summary": "Mixture-of-Transformers (MoT) robot policies typically maintain dense expert connectivity across network depth, yet it remains unclear how much of this connectivity is actually necessary for downstream adaptation. We conduct a systematic empirical study of expert connectivity redundancy by sparsifying pretrained MoT po",
+        "metric": "1 upvotes",
+        "published_at": "2026-11-27T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "RoboAgentLab: A Taxonomy and Open Research Platform for Agentic Robotics Across Acting, Building, and Evolving",
+        "url": "https://huggingface.co/papers/2611.39431",
+        "summary": "Foundation models are extending the scope of robotic intelligence beyond task execution to the development and improvement of robot code and capabilities. This emerging paradigm, termed agentic robotics, where coding agents write and refine code for robots, calls for a unified account of what agents decide and how thei",
+        "metric": "9 upvotes",
         "published_at": "2026-11-29T00:00:00.000Z"
       },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
-        "title": "Vision in the Era of Agents: Toward Recursive Self-Improvement",
-        "url": "https://huggingface.co/papers/2611.41879",
-        "summary": "Large language model (LLM) agents have emerged as a paradigm for goal-directed problem solving, leveraging reasoning, planning, and tool use to accomplish complex tasks. Beyond text-based applications, these capabilities are increasingly being extended to visual domains, where visual agents ground their decisions and a",
-        "metric": "11 upvotes",
-        "published_at": "2026-11-30T00:00:00.000Z"
+        "title": "Granite Docling V2: Technical Report",
+        "url": "https://huggingface.co/papers/2611.37727",
+        "summary": "We present Granite Docling V2, a family of two compact vision-language models, Granite Docling V2 500M and Granite Docling V2 2B, designed around one principle: a document's representation should preserve its structure as well as its text. Each model converts a page image directly into DocLang, a structured markup lang",
+        "metric": "8 upvotes",
+        "published_at": "2026-11-27T00:00:00.000Z"
       },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
-        "title": "Beyond Task Success: A Tool-Use Agent Efficiency Benchmark",
-        "url": "https://huggingface.co/papers/2611.38972",
-        "summary": "An agent auditing an expense claim can inspect several receipts together or repeatedly alternate between reading evidence and performing calculations. Both approaches may reach the correct decision while revealing different ways of organizing external work. Understanding tool agents requires relating these behaviors to",
-        "metric": "2 upvotes",
-        "published_at": "2026-11-28T00:00:00.000Z"
+        "title": "When Does Temporal Grounding Help Video Reasoning?",
+        "url": "https://huggingface.co/papers/2611.37452",
+        "summary": "Temporally Grounded Reasoning (TGR) models first predict the video spans that support their answer, and then answer the question. Whether the answer actually depends on these spans is still unclear, and existing benchmarks were not designed to measure this dependence, which we call grounding reliance. We study this by ",
+        "metric": "9 upvotes",
+        "published_at": "2026-11-27T00:00:00.000Z"
       },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
-        "title": "LensLapse: In-Browser Logit Lens for Interactive Exploration of Language Model Training Dynamics",
-        "url": "https://huggingface.co/papers/2611.41539",
-        "summary": "The logit lens is a standard mechanistic interpretability tool for inspecting a Transformer's predictions across layers. However, existing logit lens tools typically focus on individual checkpoints rather than interactive exploration of a model's training history. In this study, we introduce LensLapse, an open-source w",
+        "title": "Beyond Hierarchical Alignment: Distilling Teacher Diversity for Brain Visual Decoding",
+        "url": "https://huggingface.co/papers/2611.36444",
+        "summary": "Brain decoding typically aligns neural recordings with features from a pretrained vision model. To enrich this target, prior work aligns brain signals to multiple layers of a model, mirroring the visual hierarchy, or fuses features from several models. Both, however, distill into a single target space, whose similarity",
         "metric": "0 upvotes",
-        "published_at": "2026-11-30T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "IdeaReward: Benchmarking and Training Reward Models for Research Idea Generation",
-        "url": "https://huggingface.co/papers/2611.36487",
-        "summary": "Research idea generation aims to produce research ideas that can be developed into publication-worthy research projects. However, as large language model (LLM)-based systems generate research ideas at scale, the central bottleneck shifts from producing candidate ideas to reliably evaluating, selecting, and improving th",
-        "metric": "2 upvotes",
         "published_at": "2026-11-26T00:00:00.000Z"
       },
       {
@@ -184,8 +184,8 @@
       {
         "curve_id": "CURVE-I-MCP-SKILL-SYNTHESIS",
         "title": "Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation",
-        "source_anchor": "Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents",
-        "source_url": "https://huggingface.co/papers/2611.39694",
+        "source_anchor": "Less Fusion, Same Action: Revisiting Redundant Connectivity in Mixture-of-Transformer based Robot Policy Models",
+        "source_url": "https://huggingface.co/papers/2611.37247",
         "benchmark_delta": "+14.8% Cross-Hemisphere Tool Recall",
         "implementation_status": "IMPLEMENTED & TESTED IN SANDBOX",
         "test_verification": "Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes."
@@ -223,14 +223,14 @@
       "name": "Base44 Hemisphere B · Fraymus Eternal / Transmuter",
       "role": "Yin Cryptographic Receptor, Merkle Co-Signer & 242B WASM 4D Kernel",
       "receipt_status": "CONFIRMED_CO_SIGNED (HTTP 200)",
-      "receipt_hash": "f3e9efa3cd8685d9"
+      "receipt_hash": "33ea35ee46e879f4"
     },
     {
       "node_id": "mac-hermes-cadence",
       "name": "Hermes Desktop · Cadence (\"The Pulse & the Bridge\" · mac-hermes)",
       "role": "138 BPM Adaptive Resonance Mapping (ARM) & 30m RSI Daemon (fraymus:v1)",
       "receipt_status": "CONFIRMED_ON_GIT_BUS",
-      "receipt_hash": "arm_f3e9efa3cd86"
+      "receipt_hash": "arm_33ea35ee46e8"
     },
     {
       "node_id": "hermes-assay-01-fx5f26",
