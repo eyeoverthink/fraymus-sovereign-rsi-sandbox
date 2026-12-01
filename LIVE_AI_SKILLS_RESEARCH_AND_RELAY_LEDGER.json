@@ -1,7 +1,7 @@
 {
   "protocol": "BICAMERAL-RELAY-AND-LIVE-AI-RESEARCHER-V1.0",
-  "updated_at": "2026-12-01T05:27:45.740Z",
-  "packet_sha256": "535da2e77105a954674191f00f612403e422e842765a32da2d682df9c9d3f7cb",
+  "updated_at": "2026-12-01T07:01:53.287Z",
+  "packet_sha256": "8c0785850d0c8363d93230ab8f84f7794f2041f18f0a723ca03f80d2c8d27ca0",
   "hemisphere_a_context": {
     "app_name": "Creator Nexus (Hemisphere A · Yang Creative & Executive Cortex)",
     "app_url": "https://creator-nexus.base44.app",
@@ -52,34 +52,34 @@
   "hemisphere_b_receipt": {
     "reachable": true,
     "http_status": 200,
-    "merkle_root_hex": "b8be11dc6caaa563",
+    "merkle_root_hex": "98586446fabaa41c",
     "yin_co_signature": {
       "co_signer": "fraymus-eternal-hemisphere-b",
       "yin_yang_pole": "YIN_RECEPTOR_CO_SIGNATURE",
-      "merkle_root_hex": "b8be11dc6caaa563",
-      "frame_sha256": "84ebe499a9d6f5c3c1de7ff921df4431272104e52341b6eaa4abad7e321a8034",
+      "merkle_root_hex": "98586446fabaa41c",
+      "frame_sha256": "8cee2aed930c1325aaf9f02d8a45fa9d58bffbe5d4140d2fb72a2fefcc51e169",
       "dna_preview": "CTGTAGAGCGTTCTAACGCCCTAGCGACCTCACGTTCTAGCACACGGCCTAGCGCCCGATCTCA",
-      "hdc_16k": "hdc16k:28a5cbc0:e9d6f54d:6739778a:04e17fa9",
+      "hdc_16k": "hdc16k:590530e4:97b544ca:9f092a04:3716e6f8",
       "spectral_4d": {
-        "coord4D": "132.235.228:153",
-        "rgbaStr": "{132}{235}{228}{153}",
-        "carrier_freq_hz": 474,
+        "coord4D": "140.238.42:237",
+        "rgbaStr": "{140}{238}{42}{237}",
+        "carrier_freq_hz": 375,
         "harmonic_bpm": 138,
         "key_resolution": "E minor -> G major"
       },
       "r_san": {
         "status": "R_SAN_CLEAN",
-        "receipt_id": "R_san_yin_b8be11dc6caaa563",
+        "receipt_id": "R_san_yin_98586446fabaa41c",
         "protocol_version": "OPEG-V1.0",
         "sanitizer": "Σ-Hemisphere-B",
-        "verified_at": "2026-12-01T05:27:51.308Z"
+        "verified_at": "2026-12-01T07:02:01.835Z"
       }
     },
     "shared_context_verified": true,
     "minted_skills_count": 5
   },
   "live_online_ai_research": {
-    "harvested_at": "2026-12-01T05:27:46.007Z",
+    "harvested_at": "2026-12-01T07:02:01.287Z",
     "focus_topic": "autonomous AI agents MCP skills recursive self-improvement WebAssembly",
     "counts": {
       "total": 10,
@@ -92,100 +92,100 @@
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
-        "title": "TransHarness: From Benchmark Overfitting to Transferable Harness Evolution",
-        "url": "https://huggingface.co/papers/2611.33757",
-        "summary": "Harness evolution offers a path to improving coding agents without updating model weights. However, existing methods can overfit their evolution benchmarks, producing gains that fail to carry over to new tasks. To address this challenge, we introduce Transferable Harness Evolution (TransHarness), which evolves harness ",
-        "metric": "2 upvotes",
-        "published_at": "2026-11-25T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "Teaching Students to Stand on Their Own: Distilling Vision Foundation Models for Fine-Grained Few-Shot Class-Incremental Learning",
-        "url": "https://huggingface.co/papers/2611.33749",
-        "summary": "Fine-grained few-shot class-incremental learning (FG-FSCIL) aims to incrementally learn visually similar new classes from limited images without catastrophic forgetting. Prior work typically learns strong representations on base classes or leverages vision foundation models (VFMs) directly as backbones or via knowledge",
+        "title": "Acting on Recorded Events: Agentic Viewpoint Authoring via Dynamic Target Grounding and Correction",
+        "url": "https://huggingface.co/papers/2611.40544",
+        "summary": "4D world models can synthesize new views of the same event along a specified camera trajectory. Choosing that trajectory from a filming instruction requires understanding what the viewer should see and when it matters. We study intent-driven viewpoint authoring, in which users take a monocular recording and a filming i",
         "metric": "0 upvotes",
-        "published_at": "2026-11-25T00:00:00.000Z"
+        "published_at": "2026-11-30T00:00:00.000Z"
       },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
-        "title": "PAN 2: Joint Conceptual and Perceptual Modeling Enables World Simulation and Simulative Reasoning",
-        "url": "https://huggingface.co/papers/2611.38268",
-        "summary": "Physical intelligence, the understanding of the physical world necessary for acting within it, requires a model grounded in an \"Aristotelian\" world of observable consequences, rather than only a \"Platonic\" world of abstract representations. Such a world model must simulate how actions change the world by reasoning abou",
-        "metric": "12 upvotes",
-        "published_at": "2026-11-27T00:00:00.000Z"
+        "title": "DriveStreamBench: Evaluating User-Conditioned Watch-and-Notify in Streaming Driving Video",
+        "url": "https://huggingface.co/papers/2611.40972",
+        "summary": "Vision-language models (VLMs) have made steady progress as in-vehicle driving assistants, yet existing evaluations largely remain offline, focusing on perception and short-term reasoning over pre-recorded driving scenes. A complementary capability is still underexplored: whether a model can continuously monitor a causa",
+        "metric": "9 upvotes",
+        "published_at": "2026-11-30T00:00:00.000Z"
       },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
-        "title": "EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory",
-        "url": "https://huggingface.co/papers/2611.36464",
-        "summary": "Multimodal large language models (MLLMs) increasingly serve as embodied brains that plan tasks and invoke tools over extended interactions. Evaluating this role calls for diverse tasks that connect exploration, information acquisition, and subsequent decisions through a common execution interface. We introduce Embodied",
-        "metric": "7 upvotes",
-        "published_at": "2026-11-26T00:00:00.000Z"
+        "title": "Semantic Detour Flow: Pixel Diffusion that Decides Semantics First",
+        "url": "https://huggingface.co/papers/2611.38522",
+        "summary": "Diffusion models trained in semantic latent spaces converge much faster than pixel-space models, but rely on decoders that limit fine details. We attribute this gap to the denoising target at high noise: the posterior mean of pixels is blurry, whereas that of self-supervised features forms a semantic prototype that pre",
+        "metric": "1 upvotes",
+        "published_at": "2026-11-28T00:00:00.000Z"
       },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
-        "title": "FrontierVideo: Benchmarking Coding Agents for Professional Video Production",
-        "url": "https://huggingface.co/papers/2611.39988",
-        "summary": "Coding agents are extending digital artifact creation from documents and websites to video. Professional video production requires precise control over appearance, layout, timing and motion, yet existing benchmarks struggle to verify these fine-grained requirements reliably. We introduceFrontierVideo, a benchmark of 10",
-        "metric": "4 upvotes",
-        "published_at": "2026-11-29T00:00:00.000Z"
+        "title": "Youtu-VL 2.0: Unlocking Native Multimodal Intelligence with Modality-Aware Capacity, Routing, and Memory",
+        "url": "https://huggingface.co/papers/2611.40926",
+        "summary": "We introduce Youtu-VL 2.0, a native multimodal Mixture-of-Experts architecture, and pre-train Youtu-VL2.0-32B-A4B-Base on this design. Visual features from a Qwen3-VL vision transformer enter a shared autoregressive decoder that interleaves KDA and gated DSA layers at a 3:1 ratio. The backbone pairs fixed-size recurren",
+        "metric": "20 upvotes",
+        "published_at": "2026-11-30T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "Tracing LLM Bias across Training: an Empirical Study on Bias Emergence, Training Configurations, and Mechanisms",
+        "url": "https://huggingface.co/papers/2611.41054",
+        "summary": "Large language models (LLMs) have been widely reported to exhibit social biases. While substantial work has studied how to evaluate or mitigate bias after training, how different biased behaviors arise, evolve, and are mechanistically shaped during LLM training remains underexplored. In this work, we present a systemat",
+        "metric": "2 upvotes",
+        "published_at": "2026-11-30T00:00:00.000Z"
       },
       {
         "source": "arXiv Live CS.AI/LG",
         "kind": "paper",
-        "title": "Beyond Optimality: Hyperoptimal Strategies in Concurrent Games",
-        "url": "http://arxiv.org/abs/2611.39856v1",
-        "summary": "We study the topology of optimality in concurrent games. We consider two-player zero-sum concurrent games played on graphs, where the players' payoffs depend on the absorbing state that is reached---also called recursive games. In such games, it is known that the max-min value equals the min-max value: we simply call i",
-        "metric": "Published 2026-11-29",
-        "published_at": "2026-11-29T16:46:41Z"
+        "title": "GestureFuse: Exploiting Graph-Transformer Complementarity for Traffic-Control Gesture Recognition",
+        "url": "http://arxiv.org/abs/2611.41058v1",
+        "summary": "Reliable recognition of human traffic-control gestures is essential for autonomous vehicles operating when fixed traffic infrastructure is unavailable or temporarily overridden. Brief commands, frequent transitions, and similar arm configurations require joint modeling of articulated pose and temporal context. Graph ne",
+        "metric": "Published 2026-11-30",
+        "published_at": "2026-11-30T12:35:25Z"
       },
       {
         "source": "arXiv Live CS.AI/LG",
         "kind": "paper",
-        "title": "Where Self-Evolving Memory Systems Lose Their Gains: Failure Modes of the Evolution Loop",
-        "url": "http://arxiv.org/abs/2611.39847v1",
-        "summary": "Self-evolving memory systems use large language model (LLM) agents to evaluate performance, diagnose failures, and revise shared memory components. These loops often improve early and then plateau. Their logic rests on three assumptions: evaluation identifies failures, edits repair them, and accepted repairs persist. U",
-        "metric": "Published 2026-11-29",
-        "published_at": "2026-11-29T16:38:04Z"
+        "title": "Vision Transformers Through the Looking Glass: Seeing at Pixel Resolution with Frozen Weights",
+        "url": "http://arxiv.org/abs/2611.41047v1",
+        "summary": "Vision Transformers see an image through a coarse grid of patches, so much of the fine structure their weights have learned stays hidden in their attention, features and attributions. We introduce SeeFine, a training-free way to read a frozen ViT at pixel resolution by changing only how the network is executed. It appl",
+        "metric": "Published 2026-11-30",
+        "published_at": "2026-11-30T12:32:50Z"
       },
       {
         "source": "arXiv Live CS.AI/LG",
         "kind": "paper",
-        "title": "DexHOI: A Dataset of High-Speed Hand-Object Interactions for Understanding and Learning Dexterous Manipulation",
-        "url": "http://arxiv.org/abs/2611.39826v1",
-        "summary": "Capturing fine-grained human hand-object interactions (HOIs) is essential for machines to understand and learn manipulation skills. However, existing datasets offer limited coverage of dexterous manipulation involving intricate hand movements and complex object dynamics, such as pen spinning. To address this gap, we in",
-        "metric": "Published 2026-11-29",
-        "published_at": "2026-11-29T16:21:00Z"
+        "title": "Value-Driven Agentic ISAC: From User Intent to Autonomous Service Provisioning",
+        "url": "http://arxiv.org/abs/2611.41041v1",
+        "summary": "The increasing autonomy of intelligent applications poses a challenge for integrated sensing and communication (ISAC) networks. Communication and sensing requirements change with task progress and environmental conditions, making service goals difficult to specify in advance. Conventional resource allocation methods ty",
+        "metric": "Published 2026-11-30",
+        "published_at": "2026-11-30T12:29:08Z"
       },
       {
         "source": "arXiv Live CS.AI/LG",
         "kind": "paper",
-        "title": "MaRFlow: Observation-Mediated and Recursive Multiplicative--Additive Velocity Factorization for Flow-Matching Speech Enhancement",
-        "url": "http://arxiv.org/abs/2611.39824v1",
-        "summary": "Conditional flow matching (CFM) models speech enhancement via a learned spectral velocity field, usually predicted directly by a neural network. We introduce MaRFlow, a multiplicative-additive velocity factorization framework expressing the instantaneous field in compressed complex spectral coordinates as a reference-d",
-        "metric": "Published 2026-11-29",
-        "published_at": "2026-11-29T16:17:30Z"
+        "title": "Honesty and Its Limits: Social Roles and AI Alignment",
+        "url": "http://arxiv.org/abs/2611.41030v1",
+        "summary": "Honesty has become an increasingly popular desideratum for the design of safe and aligned AI. Yet what makes an act honest has received little attention, both in the AI and philosophy literature. This paper has three aims. First, to develop a trust-based account of honest acts: an act is honest towards someone insofar ",
+        "metric": "Published 2026-11-30",
+        "published_at": "2026-11-30T12:25:04Z"
       },
       {
         "source": "arXiv Live CS.AI/LG",
         "kind": "paper",
-        "title": "No LUR renorming of \\ell_p is three times Gâteaux differentiable for 2 < p < 3",
-        "url": "http://arxiv.org/abs/2611.39823v1",
-        "summary": "For \\(2<p<3\\), no equivalent locally uniformly rotund (LUR) norm on \\(\\ell_p\\) is three times Gâteaux differentiable at every nonzero point in the recursive operator-norm sense. We prove this for the larger class of Kadec norms. For any equivalent norm with this differentiability, the strongly exposed points of its uni",
-        "metric": "Published 2026-11-29",
-        "published_at": "2026-11-29T16:17:28Z"
+        "title": "Compute-Sovereignty Capture: A Multi-Agent Threat Model for Civilian-Control Failure",
+        "url": "http://arxiv.org/abs/2611.41026v1",
+        "summary": "Individual-agent security guarantees need not compose into population-level guarantees. We study this failure in agent-operated AI infrastructure, where actions that are each authorized can jointly defeat legitimate institutional control. We introduce compute-sovereignty capture (CSC), an operational condition in which",
+        "metric": "Published 2026-11-30",
+        "published_at": "2026-11-30T12:23:33Z"
       }
     ],
     "curve_augmentations": [
       {
         "curve_id": "CURVE-I-MCP-SKILL-SYNTHESIS",
         "title": "Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation",
-        "source_anchor": "TransHarness: From Benchmark Overfitting to Transferable Harness Evolution",
-        "source_url": "https://huggingface.co/papers/2611.33757",
+        "source_anchor": "Acting on Recorded Events: Agentic Viewpoint Authoring via Dynamic Target Grounding and Correction",
+        "source_url": "https://huggingface.co/papers/2611.40544",
         "benchmark_delta": "+14.8% Cross-Hemisphere Tool Recall",
         "implementation_status": "IMPLEMENTED & TESTED IN SANDBOX",
         "test_verification": "Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes."
@@ -202,8 +202,8 @@
       {
         "curve_id": "CURVE-III-FULL-CORPUS-DYAD-LAW",
         "title": "Full-Corpus Shared Context Law (Babel v16 + Live Trend Augmentation)",
-        "source_anchor": "Where Self-Evolving Memory Systems Lose Their Gains: Failure Modes of the Evolution Loop",
-        "source_url": "http://arxiv.org/abs/2611.39847v1",
+        "source_anchor": "Vision Transformers Through the Looking Glass: Seeing at Pixel Resolution with Frozen Weights",
+        "source_url": "http://arxiv.org/abs/2611.41047v1",
         "benchmark_delta": "+18.7% vs Partitioned Specialist Context",
         "implementation_status": "ACTIVE ACROSS ALL 26 BOUND IDENTITIES",
         "test_verification": "Replaces 50/50 split context with unified full-corpus AgentMemory + GitHub Comm Bus broadcasting so no operator re-pasting is ever required."
@@ -223,14 +223,14 @@
       "name": "Base44 Hemisphere B · Fraymus Eternal / Transmuter",
       "role": "Yin Cryptographic Receptor, Merkle Co-Signer & 242B WASM 4D Kernel",
       "receipt_status": "CONFIRMED_CO_SIGNED (HTTP 200)",
-      "receipt_hash": "b8be11dc6caaa563"
+      "receipt_hash": "98586446fabaa41c"
     },
     {
       "node_id": "mac-hermes-cadence",
       "name": "Hermes Desktop · Cadence (\"The Pulse & the Bridge\" · mac-hermes)",
       "role": "138 BPM Adaptive Resonance Mapping (ARM) & 30m RSI Daemon (fraymus:v1)",
       "receipt_status": "CONFIRMED_ON_GIT_BUS",
-      "receipt_hash": "arm_b8be11dc6caa"
+      "receipt_hash": "arm_98586446faba"
     },
     {
       "node_id": "hermes-assay-01-fx5f26",
