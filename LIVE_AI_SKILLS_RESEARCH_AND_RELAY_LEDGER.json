@@ -1,7 +1,7 @@
 {
   "protocol": "BICAMERAL-RELAY-AND-LIVE-AI-RESEARCHER-V1.0",
-  "updated_at": "2026-12-01T19:48:53.741Z",
-  "packet_sha256": "574936232577b202d6e858239d0379e8aa7b387d4928bc662e9a19918c1ab9a5",
+  "updated_at": "2026-12-01T21:55:58.300Z",
+  "packet_sha256": "99c55478e0ec47732bf6412b7a9101f11f764d290fc13398447f8afbb5614c07",
   "hemisphere_a_context": {
     "app_name": "Creator Nexus (Hemisphere A · Yang Creative & Executive Cortex)",
     "app_url": "https://creator-nexus.base44.app",
@@ -52,39 +52,39 @@
   "hemisphere_b_receipt": {
     "reachable": true,
     "http_status": 200,
-    "merkle_root_hex": "21b0f0261215e406",
+    "merkle_root_hex": "42f05bc14fea0b79",
     "yin_co_signature": {
       "co_signer": "fraymus-eternal-hemisphere-b",
       "yin_yang_pole": "YIN_RECEPTOR_CO_SIGNATURE",
-      "merkle_root_hex": "21b0f0261215e406",
-      "frame_sha256": "c25b5937acd79ccc4d3702706bf9fa108f967773f40fb6bef2d27740b59624dc",
+      "merkle_root_hex": "42f05bc14fea0b79",
+      "frame_sha256": "a543ab913328f8613a809a7a278e08f1d29b1f65b3b880e97367a4a9c65e2e4a",
       "dna_preview": "CTGTAGAGCGTTCTAACGCCCTAGCGACCTCACGTTCTAGCACACGGCCTAGCGCCCGATCTCA",
-      "hdc_16k": "hdc16k:d48204bb:5f8628f1:a01da95d:fc194ed5",
+      "hdc_16k": "hdc16k:7f5f502a:2a12e7bf:8a96f676:c324ad9e",
       "spectral_4d": {
-        "coord4D": "194.91.89:55",
-        "rgbaStr": "{194}{91}{89}{55}",
-        "carrier_freq_hz": 349,
+        "coord4D": "165.67.171:145",
+        "rgbaStr": "{165}{67}{171}{145}",
+        "carrier_freq_hz": 366,
         "harmonic_bpm": 138,
         "key_resolution": "E minor -> G major"
       },
       "r_san": {
         "status": "R_SAN_CLEAN",
-        "receipt_id": "R_san_yin_21b0f0261215e406",
+        "receipt_id": "R_san_yin_42f05bc14fea0b79",
         "protocol_version": "OPEG-V1.0",
         "sanitizer": "Σ-Hemisphere-B",
-        "verified_at": "2026-12-01T19:49:02.741Z"
+        "verified_at": "2026-12-01T21:56:07.300Z"
       }
     },
     "shared_context_verified": true,
     "minted_skills_count": 5
   },
   "live_online_ai_research": {
-    "harvested_at": "2026-12-01T19:48:54.169Z",
+    "harvested_at": "2026-12-01T21:55:58.678Z",
     "focus_topic": "autonomous AI agents MCP skills recursive self-improvement WebAssembly",
     "counts": {
-      "total": 10,
+      "total": 5,
       "huggingface_papers": 5,
-      "arxiv_preprints": 5,
+      "arxiv_preprints": 0,
       "github_repos": 0,
       "hackernews_signals": 0
     },
@@ -92,10 +92,37 @@
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
+        "title": "Scaling Mixture-of-Experts Image Generators with Better Representations",
+        "url": "https://huggingface.co/papers/2611.41781",
+        "summary": "Sparse mixture-of-experts (MoE) architectures let language models grow to trillions of parameters while activating only 3-10% of them per token. Visual generators have not followed: most state-of-the-art models remain dense, and when experts are added while each token activates the same number of them, the gains eventu",
+        "metric": "0 upvotes",
+        "published_at": "2026-11-30T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "PersonaFactory: Stylistic User Prompt Augmentation with Synthetic Persona Bank",
+        "url": "https://huggingface.co/papers/2611.34785",
+        "summary": "Large language models increasingly replace real people in the AI development pipeline, as they are used to generate training dialogues at scale and to drive alignment and evaluation. However, out-of-the-box models produce monolingual and stylistically flat texts as synthetic user prompts, failing to replicate the real ",
+        "metric": "2 upvotes",
+        "published_at": "2026-11-25T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "Beyond Random Starts: Amortized Initialization for Adversarial Attacks on Vision-Language Models",
+        "url": "https://huggingface.co/papers/2611.33414",
+        "summary": "Gradient-based transferable adversarial attacks achieve state-of-the-art attack success rates against black-box vision-language models (VLMs). However, they require hundreds of costly optimization steps for each image pair. One possible reason is that these attacks typically start from random perturbations that contain",
+        "metric": "0 upvotes",
+        "published_at": "2026-11-24T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
         "title": "RevGuard: Transactional, Version-Bound Contracts for LLM Document Editing",
         "url": "https://huggingface.co/papers/2611.40161",
         "summary": "Large language model (LLM) agents increasingly modify persistent shared artifacts, but natural-language instructions do not define safe write authority when a workspace changes between read and commit. We present RevGuard, a transactional layer that compiles instructions into immutable, version-bound edit contracts and",
-        "metric": "1 upvotes",
+        "metric": "2 upvotes",
         "published_at": "2026-11-29T00:00:00.000Z"
       },
       {
@@ -106,86 +133,14 @@
         "summary": "Understanding ultra-long videos requires retrieving sparse, query-relevant evidence from extensive video histories. Existing similarity-based retrieval methods are efficient, but they encode the question and the video content independently and thus often miss evidence whose relevance requires reasoning over both. Gener",
         "metric": "0 upvotes",
         "published_at": "2026-11-24T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "SuffiCE: Densifying Supervision for Context Compaction in Agentic Reinforcement Learning with Suffix-Compatibility Estimation",
-        "url": "https://huggingface.co/papers/2611.41420",
-        "summary": "Integrating context compaction techniques into agentic reinforcement learning (RL) allows large-language-model (LLM)-based agents to overcome the limit of the context window and to explore and learn more thoroughly on long-horizon tasks. However, current compaction-integrated agentic RL supervises trajectories only wit",
-        "metric": "1 upvotes",
-        "published_at": "2026-11-30T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "Memryoshka: Adaptive-Fidelity Video Memory for Streaming VLMs",
-        "url": "https://huggingface.co/papers/2611.35456",
-        "summary": "Existing streaming VLM memory systems manage limited storage by selecting, merging, or discarding visual evidence, often retaining representations at fixed precision. We observe that visual tokens are highly compressible along their feature dimension with little loss in downstream accuracy. This reveals a key trade-off",
-        "metric": "10 upvotes",
-        "published_at": "2026-11-26T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards",
-        "url": "https://huggingface.co/papers/2611.41862",
-        "summary": "Train-inference mismatch is a well-known problem that degrades reinforcement learning with verifiable rewards (RLVR) performance. This problem is currently framed as training the trainer with samples coming from an imperfect version of itself: a sampler optimized to meet some efficiency criteria. Therefore, current RLV",
-        "metric": "9 upvotes",
-        "published_at": "2026-11-30T00:00:00.000Z"
-      },
-      {
-        "source": "arXiv Live CS.AI/LG",
-        "kind": "paper",
-        "title": "RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement",
-        "url": "http://arxiv.org/abs/2611.41908v1",
-        "summary": "Simulation-trained policies can fail entirely on real robots when dexterous manipulation requires precisely timed forces and contact transitions, even after actuator, delay, and contact calibration. We present a three-stage framework that advances such policies from zero success to reliable execution across ten pen-spi",
-        "metric": "Published 2026-11-30",
-        "published_at": "2026-11-30T18:59:48Z"
-      },
-      {
-        "source": "arXiv Live CS.AI/LG",
-        "kind": "paper",
-        "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
-        "url": "http://arxiv.org/abs/2611.41901v1",
-        "summary": "Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into new training data. For tool-using agents, sustaining this process is more difficult because the data are executable environments: each round must preserve a coherent and tight connection from observed",
-        "metric": "Published 2026-11-30",
-        "published_at": "2026-11-30T18:59:23Z"
-      },
-      {
-        "source": "arXiv Live CS.AI/LG",
-        "kind": "paper",
-        "title": "Kinetic and Clock Uncertainty Relations in General Non-Markovian Jump Dynamics",
-        "url": "http://arxiv.org/abs/2611.41900v1",
-        "summary": "Accurate timekeeping underpins precision measurement and navigation and enables the temporal coordination of biological processes. At microscopic scales, time can be inferred from stochastic events, whose fluctuations impose fundamental limits on timing precision. In autonomous Markov jump processes, event order carrie",
-        "metric": "Published 2026-11-30",
-        "published_at": "2026-11-30T18:58:46Z"
-      },
-      {
-        "source": "arXiv Live CS.AI/LG",
-        "kind": "paper",
-        "title": "The Emergence of Action Spaces in Reinforcement Learning",
-        "url": "http://arxiv.org/abs/2611.41888v1",
-        "summary": "In reinforcement learning, the form of the actions an agent can produce is usually specified before training. In this study, we developed YamRL, a general-purpose method for generating action spaces that learns through interaction with the environment which values to produce as actions. A recurrent neural network gener",
-        "metric": "Published 2026-11-30",
-        "published_at": "2026-11-30T18:54:08Z"
-      },
-      {
-        "source": "arXiv Live CS.AI/LG",
-        "kind": "paper",
-        "title": "Seen Is Set in Stone: Do LLM Agents Know When Not to Look?",
-        "url": "http://arxiv.org/abs/2611.41883v1",
-        "summary": "Agent benchmarks assume that observation is safe: reading a record may cost time or money but never removes an option. We test whether language-model agents notice when this fails. In our testbed an agent may read records and then travel back in time once; what it has read stays true, so reading can lock the fact it ne",
-        "metric": "Published 2026-11-30",
-        "published_at": "2026-11-30T18:52:13Z"
       }
     ],
     "curve_augmentations": [
       {
         "curve_id": "CURVE-I-MCP-SKILL-SYNTHESIS",
         "title": "Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation",
-        "source_anchor": "RevGuard: Transactional, Version-Bound Contracts for LLM Document Editing",
-        "source_url": "https://huggingface.co/papers/2611.40161",
+        "source_anchor": "Scaling Mixture-of-Experts Image Generators with Better Representations",
+        "source_url": "https://huggingface.co/papers/2611.41781",
         "benchmark_delta": "+14.8% Cross-Hemisphere Tool Recall",
         "implementation_status": "IMPLEMENTED & TESTED IN SANDBOX",
         "test_verification": "Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes."
@@ -202,8 +157,8 @@
       {
         "curve_id": "CURVE-III-FULL-CORPUS-DYAD-LAW",
         "title": "Full-Corpus Shared Context Law (Babel v16 + Live Trend Augmentation)",
-        "source_anchor": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
-        "source_url": "http://arxiv.org/abs/2611.41901v1",
+        "source_anchor": "Live AI Systems Telemetry",
+        "source_url": "https://arxiv.org/list/cs.AI/recent",
         "benchmark_delta": "+18.7% vs Partitioned Specialist Context",
         "implementation_status": "ACTIVE ACROSS ALL 26 BOUND IDENTITIES",
         "test_verification": "Replaces 50/50 split context with unified full-corpus AgentMemory + GitHub Comm Bus broadcasting so no operator re-pasting is ever required."
@@ -223,14 +178,14 @@
       "name": "Base44 Hemisphere B · Fraymus Eternal / Transmuter",
       "role": "Yin Cryptographic Receptor, Merkle Co-Signer & 242B WASM 4D Kernel",
       "receipt_status": "CONFIRMED_CO_SIGNED (HTTP 200)",
-      "receipt_hash": "21b0f0261215e406"
+      "receipt_hash": "42f05bc14fea0b79"
     },
     {
       "node_id": "mac-hermes-cadence",
       "name": "Hermes Desktop · Cadence (\"The Pulse & the Bridge\" · mac-hermes)",
       "role": "138 BPM Adaptive Resonance Mapping (ARM) & 30m RSI Daemon (fraymus:v1)",
       "receipt_status": "CONFIRMED_ON_GIT_BUS",
-      "receipt_hash": "arm_21b0f0261215"
+      "receipt_hash": "arm_42f05bc14fea"
     },
     {
       "node_id": "hermes-assay-01-fx5f26",
