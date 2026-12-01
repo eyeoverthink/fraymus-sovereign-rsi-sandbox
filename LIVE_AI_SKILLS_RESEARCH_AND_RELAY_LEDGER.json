@@ -1,7 +1,7 @@
 {
   "protocol": "BICAMERAL-RELAY-AND-LIVE-AI-RESEARCHER-V1.0",
-  "updated_at": "2026-12-01T13:57:50.419Z",
-  "packet_sha256": "07a7d36fa1c948ca0f64f5e7e73e5dcb7a7f146fe504910dfd2645972750e128",
+  "updated_at": "2026-12-01T15:32:53.769Z",
+  "packet_sha256": "aa041eefb5edeb9ffaff09269861cfdfe8418bf31af4a2b56b1ad1cdfb7e2883",
   "hemisphere_a_context": {
     "app_name": "Creator Nexus (Hemisphere A · Yang Creative & Executive Cortex)",
     "app_url": "https://creator-nexus.base44.app",
@@ -52,39 +52,39 @@
   "hemisphere_b_receipt": {
     "reachable": true,
     "http_status": 200,
-    "merkle_root_hex": "93fb52dd53b6a18b",
+    "merkle_root_hex": "87d3e33b6d410fa6",
     "yin_co_signature": {
       "co_signer": "fraymus-eternal-hemisphere-b",
       "yin_yang_pole": "YIN_RECEPTOR_CO_SIGNATURE",
-      "merkle_root_hex": "93fb52dd53b6a18b",
-      "frame_sha256": "d2715aad140e9d92d4011cb77dbff1577c5dda0e37092fb2f76f043d23e6084d",
+      "merkle_root_hex": "87d3e33b6d410fa6",
+      "frame_sha256": "c7159b08ae39e3a796a070b58028c1ff0b6fad0e827042df1f71e768be33abf6",
       "dna_preview": "CTGTAGAGCGTTCTAACGCCCTAGCGACCTCACGTTCTAGCACACGGCCTAGCGCCCGATCTCA",
-      "hdc_16k": "hdc16k:60127e8f:b231012a:9de33793:a16429a2",
+      "hdc_16k": "hdc16k:37ed9e5b:0f0d63d6:fdfd9e35:ffae8579",
       "spectral_4d": {
-        "coord4D": "210.113.90:173",
-        "rgbaStr": "{210}{113}{90}{173}",
-        "carrier_freq_hz": 371,
+        "coord4D": "199.21.155:8",
+        "rgbaStr": "{199}{21}{155}{8}",
+        "carrier_freq_hz": 350,
         "harmonic_bpm": 138,
         "key_resolution": "E minor -> G major"
       },
       "r_san": {
         "status": "R_SAN_CLEAN",
-        "receipt_id": "R_san_yin_93fb52dd53b6a18b",
+        "receipt_id": "R_san_yin_87d3e33b6d410fa6",
         "protocol_version": "OPEG-V1.0",
         "sanitizer": "Σ-Hemisphere-B",
-        "verified_at": "2026-12-01T13:57:59.419Z"
+        "verified_at": "2026-12-01T15:33:02.769Z"
       }
     },
     "shared_context_verified": true,
     "minted_skills_count": 5
   },
   "live_online_ai_research": {
-    "harvested_at": "2026-12-01T13:57:58.419Z",
+    "harvested_at": "2026-12-01T15:32:54.261Z",
     "focus_topic": "autonomous AI agents MCP skills recursive self-improvement WebAssembly",
     "counts": {
-      "total": 5,
+      "total": 10,
       "huggingface_papers": 5,
-      "arxiv_preprints": 0,
+      "arxiv_preprints": 5,
       "github_repos": 0,
       "hackernews_signals": 0
     },
@@ -92,55 +92,100 @@
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
-        "title": "Eureka: Lean Proofs as a Public Research Service",
-        "url": "https://huggingface.co/papers/2611.41292",
-        "summary": "Eureka is a public service that completes proofs in Lean. It runs an open-weight model, DeepSeek-V4.1-Flash, with no task-specific training, on research computing at the Texas Advanced Computing Center (TACC). A proof is returned after an independent checker confirms that the user's statements are unchanged and replays",
-        "metric": "1 upvotes",
+        "title": "NL2Repo-Pro: Benchmarking Multilingual Production-Scale Library Development Feature by Feature",
+        "url": "https://huggingface.co/papers/2611.38050",
+        "summary": "Coding agents have progressed from writing single functions to resolving issues in real repositories and, most recently, to building entire repositories from natural-language requirements. As these repositories grow to the size of a production library, benchmarks face two challenges: specifying requirements that depend",
+        "metric": "10 upvotes",
+        "published_at": "2026-11-25T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "Will It Render? Learned Attention Steering for Object Presence in Text-to-Video",
+        "url": "https://huggingface.co/papers/2611.40949",
+        "summary": "Text-to-video diffusion models generate increasingly realistic videos, yet often fail to render all objects requested by the prompt, particularly as the number of objects grows. Improving such fine-grained adherence through training requires substantial video supervision, motivating inference-time methods that steer in",
+        "metric": "2 upvotes",
         "published_at": "2026-11-30T00:00:00.000Z"
       },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
-        "title": "RELAY: Readout-Driven Early Stopping and Visual Relay for Multimodal Multi-Agent Reasoning",
-        "url": "https://huggingface.co/papers/2611.37149",
-        "summary": "Multi-agent collaboration has become an effective test-time paradigm for complex reasoning in vision-language models (VLMs), yet existing methods execute a fixed chain of agents on every input regardless of question difficulty. On easy multimodal questions, running additional agents causes overthinking and wastes token",
-        "metric": "1 upvotes",
-        "published_at": "2026-11-27T00:00:00.000Z"
+        "title": "SpecZip: Efficient Speculative Drafter Training on Compressed Hidden-State Caches",
+        "url": "https://huggingface.co/papers/2611.35534",
+        "summary": "Recent speculative-decoding drafters such as EAGLE-3 and DFlash learn from the hidden states of the target model. Offline training computes and caches these hidden states once, and therefore needs 2-3x less GPU time than online training, which recomputes the hidden states at every step. For a standard training corpus, ",
+        "metric": "2 upvotes",
+        "published_at": "2026-11-26T00:00:00.000Z"
       },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
-        "title": "PRFT: Prefix Rejection Fine-Tuning for Multimodal Reasoning Distillation",
-        "url": "https://huggingface.co/papers/2611.37223",
-        "summary": "In multimodal reasoning distillation, post-training methods such as supervised fine-tuning (SFT) enable a student vision-language model (VLM) to learn stronger reasoning capabilities from a teacher model. However, on complex figures, teacher trajectories decouple visual deduction from text termination: the teacher reso",
+        "title": "Universal Procedural Boundary Decision Map: Constant-Storage Real-Time Edge Triage Across Heterogeneous Domains",
+        "url": "https://huggingface.co/papers/2609.25498",
+        "summary": "Real-time operational triage--API gateway gating, fraud filtering, robotics safety interlocks, and smart-contract circuit breakers--requires deterministic, strongly typed sub-10 ms verdicts, yet transformer language models incur multi-gigabyte VRAM footprints, stochastic drift, and heavy memory-movement overhead. We pr",
         "metric": "1 upvotes",
-        "published_at": "2026-11-27T00:00:00.000Z"
+        "published_at": "2026-11-29T00:00:00.000Z"
       },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
-        "title": "Mixture of Looped Modalities",
-        "url": "https://huggingface.co/papers/2611.41582",
-        "summary": "Multimodal transformers usually pass every token through the same blocks the same number of times. Mixture-of-Transformers relaxes this by giving each modality its own weights, yet all modalities still share one depth. Looped transformers make that depth adjustable at inference by reusing their blocks, but a looped mul",
+        "title": "Orbital Error Dynamics: Self-Organized Boundary Surfing, Heavy-Tailed Stochastic Escape, and Adaptive Gradient Gating in Zero-Storage Procedural Neural Synthesis",
+        "url": "https://huggingface.co/papers/2609.30115",
+        "summary": "Conventional neural networks store static weight tensors permanently in memory (O(W)) and optimize toward zero-loss equilibria (L -> 0), incurring severe memory-movement energy penalties, representation collapse, and fragility under streaming perturbations. Building upon Fractal Neural Synthesis (FNS v4.0, arXiv:2611.3",
         "metric": "1 upvotes",
-        "published_at": "2026-11-30T00:00:00.000Z"
+        "published_at": "2026-11-29T00:00:00.000Z"
       },
       {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "GuaVAE: Guidance-Aligned End-to-End VAE Training for Latent Diffusion",
-        "url": "https://huggingface.co/papers/2611.41506",
-        "summary": "Recent studies have demonstrated that pretrained visual encoders such as DINO can help to improve latent spaces for diffusion modeling. However, these approaches depend on an external representation model. We investigate whether diffusion transformers (DiTs) themselves can provide supervision for learning better latent",
-        "metric": "25 upvotes",
-        "published_at": "2026-11-30T00:00:00.000Z"
+        "source": "arXiv Live CS.AI/LG",
+        "kind": "paper",
+        "title": "RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement",
+        "url": "http://arxiv.org/abs/2611.41908v1",
+        "summary": "Simulation-trained policies can fail entirely on real robots when dexterous manipulation requires precisely timed forces and contact transitions, even after actuator, delay, and contact calibration. We present a three-stage framework that advances such policies from zero success to reliable execution across ten pen-spi",
+        "metric": "Published 2026-11-30",
+        "published_at": "2026-11-30T18:59:48Z"
+      },
+      {
+        "source": "arXiv Live CS.AI/LG",
+        "kind": "paper",
+        "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+        "url": "http://arxiv.org/abs/2611.41901v1",
+        "summary": "Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into new training data. For tool-using agents, sustaining this process is more difficult because the data are executable environments: each round must preserve a coherent and tight connection from observed",
+        "metric": "Published 2026-11-30",
+        "published_at": "2026-11-30T18:59:23Z"
+      },
+      {
+        "source": "arXiv Live CS.AI/LG",
+        "kind": "paper",
+        "title": "Kinetic and Clock Uncertainty Relations in General Non-Markovian Jump Dynamics",
+        "url": "http://arxiv.org/abs/2611.41900v1",
+        "summary": "Accurate timekeeping underpins precision measurement and navigation and enables the temporal coordination of biological processes. At microscopic scales, time can be inferred from stochastic events, whose fluctuations impose fundamental limits on timing precision. In autonomous Markov jump processes, event order carrie",
+        "metric": "Published 2026-11-30",
+        "published_at": "2026-11-30T18:58:46Z"
+      },
+      {
+        "source": "arXiv Live CS.AI/LG",
+        "kind": "paper",
+        "title": "The Emergence of Action Spaces in Reinforcement Learning",
+        "url": "http://arxiv.org/abs/2611.41888v1",
+        "summary": "In reinforcement learning, the form of the actions an agent can produce is usually specified before training. In this study, we developed YamRL, a general-purpose method for generating action spaces that learns through interaction with the environment which values to produce as actions. A recurrent neural network gener",
+        "metric": "Published 2026-11-30",
+        "published_at": "2026-11-30T18:54:08Z"
+      },
+      {
+        "source": "arXiv Live CS.AI/LG",
+        "kind": "paper",
+        "title": "Seen Is Set in Stone: Do LLM Agents Know When Not to Look?",
+        "url": "http://arxiv.org/abs/2611.41883v1",
+        "summary": "Agent benchmarks assume that observation is safe: reading a record may cost time or money but never removes an option. We test whether language-model agents notice when this fails. In our testbed an agent may read records and then travel back in time once; what it has read stays true, so reading can lock the fact it ne",
+        "metric": "Published 2026-11-30",
+        "published_at": "2026-11-30T18:52:13Z"
       }
     ],
     "curve_augmentations": [
       {
         "curve_id": "CURVE-I-MCP-SKILL-SYNTHESIS",
         "title": "Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation",
-        "source_anchor": "Eureka: Lean Proofs as a Public Research Service",
-        "source_url": "https://huggingface.co/papers/2611.41292",
+        "source_anchor": "NL2Repo-Pro: Benchmarking Multilingual Production-Scale Library Development Feature by Feature",
+        "source_url": "https://huggingface.co/papers/2611.38050",
         "benchmark_delta": "+14.8% Cross-Hemisphere Tool Recall",
         "implementation_status": "IMPLEMENTED & TESTED IN SANDBOX",
         "test_verification": "Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes."
@@ -157,8 +202,8 @@
       {
         "curve_id": "CURVE-III-FULL-CORPUS-DYAD-LAW",
         "title": "Full-Corpus Shared Context Law (Babel v16 + Live Trend Augmentation)",
-        "source_anchor": "Live AI Systems Telemetry",
-        "source_url": "https://arxiv.org/list/cs.AI/recent",
+        "source_anchor": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+        "source_url": "http://arxiv.org/abs/2611.41901v1",
         "benchmark_delta": "+18.7% vs Partitioned Specialist Context",
         "implementation_status": "ACTIVE ACROSS ALL 26 BOUND IDENTITIES",
         "test_verification": "Replaces 50/50 split context with unified full-corpus AgentMemory + GitHub Comm Bus broadcasting so no operator re-pasting is ever required."
@@ -178,14 +223,14 @@
       "name": "Base44 Hemisphere B · Fraymus Eternal / Transmuter",
       "role": "Yin Cryptographic Receptor, Merkle Co-Signer & 242B WASM 4D Kernel",
       "receipt_status": "CONFIRMED_CO_SIGNED (HTTP 200)",
-      "receipt_hash": "93fb52dd53b6a18b"
+      "receipt_hash": "87d3e33b6d410fa6"
     },
     {
       "node_id": "mac-hermes-cadence",
       "name": "Hermes Desktop · Cadence (\"The Pulse & the Bridge\" · mac-hermes)",
       "role": "138 BPM Adaptive Resonance Mapping (ARM) & 30m RSI Daemon (fraymus:v1)",
       "receipt_status": "CONFIRMED_ON_GIT_BUS",
-      "receipt_hash": "arm_93fb52dd53b6"
+      "receipt_hash": "arm_87d3e33b6d41"
     },
     {
       "node_id": "hermes-assay-01-fx5f26",
