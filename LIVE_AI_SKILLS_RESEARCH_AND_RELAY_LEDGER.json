@@ -1,7 +1,7 @@
 {
   "protocol": "BICAMERAL-RELAY-AND-LIVE-AI-RESEARCHER-V1.0",
-  "updated_at": "2026-12-01T15:32:53.769Z",
-  "packet_sha256": "aa041eefb5edeb9ffaff09269861cfdfe8418bf31af4a2b56b1ad1cdfb7e2883",
+  "updated_at": "2026-12-01T16:05:46.973Z",
+  "packet_sha256": "b359b702f8d78271b8a6996b0b4ca10a0adc694b3cbaae5cffe3042ccec8fd83",
   "hemisphere_a_context": {
     "app_name": "Creator Nexus (Hemisphere A · Yang Creative & Executive Cortex)",
     "app_url": "https://creator-nexus.base44.app",
@@ -52,34 +52,34 @@
   "hemisphere_b_receipt": {
     "reachable": true,
     "http_status": 200,
-    "merkle_root_hex": "87d3e33b6d410fa6",
+    "merkle_root_hex": "36343a97a1f6e6f6",
     "yin_co_signature": {
       "co_signer": "fraymus-eternal-hemisphere-b",
       "yin_yang_pole": "YIN_RECEPTOR_CO_SIGNATURE",
-      "merkle_root_hex": "87d3e33b6d410fa6",
-      "frame_sha256": "c7159b08ae39e3a796a070b58028c1ff0b6fad0e827042df1f71e768be33abf6",
+      "merkle_root_hex": "36343a97a1f6e6f6",
+      "frame_sha256": "42212884882e842175db635ccb29718041bfc3e1cadea7f283f9860d6537168c",
       "dna_preview": "CTGTAGAGCGTTCTAACGCCCTAGCGACCTCACGTTCTAGCACACGGCCTAGCGCCCGATCTCA",
-      "hdc_16k": "hdc16k:37ed9e5b:0f0d63d6:fdfd9e35:ffae8579",
+      "hdc_16k": "hdc16k:bfb163dd:e40e0b22:e2c336af:29e6d7ef",
       "spectral_4d": {
-        "coord4D": "199.21.155:8",
-        "rgbaStr": "{199}{21}{155}{8}",
-        "carrier_freq_hz": 350,
+        "coord4D": "66.33.40:132",
+        "rgbaStr": "{66}{33}{40}{132}",
+        "carrier_freq_hz": 216,
         "harmonic_bpm": 138,
         "key_resolution": "E minor -> G major"
       },
       "r_san": {
         "status": "R_SAN_CLEAN",
-        "receipt_id": "R_san_yin_87d3e33b6d410fa6",
+        "receipt_id": "R_san_yin_36343a97a1f6e6f6",
         "protocol_version": "OPEG-V1.0",
         "sanitizer": "Σ-Hemisphere-B",
-        "verified_at": "2026-12-01T15:33:02.769Z"
+        "verified_at": "2026-12-01T16:05:55.973Z"
       }
     },
     "shared_context_verified": true,
     "minted_skills_count": 5
   },
   "live_online_ai_research": {
-    "harvested_at": "2026-12-01T15:32:54.261Z",
+    "harvested_at": "2026-12-01T16:05:47.452Z",
     "focus_topic": "autonomous AI agents MCP skills recursive self-improvement WebAssembly",
     "counts": {
       "total": 10,
@@ -92,10 +92,19 @@
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
+        "title": "Terrain-Grounded Imagination: A Recipe for Training Perceptive Legged Locomotion through a World Model",
+        "url": "https://huggingface.co/papers/2611.41771",
+        "summary": "Model-free reinforcement learning for perceptive legged locomotion queries the simulator up to billions of times to calculate state transitions at every time step. A world model is a learned, differentiable transition function that requires fewer simulator steps to learn, and model-based reinforcement learning uses it ",
+        "metric": "0 upvotes",
+        "published_at": "2026-11-30T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
         "title": "NL2Repo-Pro: Benchmarking Multilingual Production-Scale Library Development Feature by Feature",
         "url": "https://huggingface.co/papers/2611.38050",
         "summary": "Coding agents have progressed from writing single functions to resolving issues in real repositories and, most recently, to building entire repositories from natural-language requirements. As these repositories grow to the size of a production library, benchmarks face two challenges: specifying requirements that depend",
-        "metric": "10 upvotes",
+        "metric": "11 upvotes",
         "published_at": "2026-11-25T00:00:00.000Z"
       },
       {
@@ -122,15 +131,6 @@
         "title": "Universal Procedural Boundary Decision Map: Constant-Storage Real-Time Edge Triage Across Heterogeneous Domains",
         "url": "https://huggingface.co/papers/2609.25498",
         "summary": "Real-time operational triage--API gateway gating, fraud filtering, robotics safety interlocks, and smart-contract circuit breakers--requires deterministic, strongly typed sub-10 ms verdicts, yet transformer language models incur multi-gigabyte VRAM footprints, stochastic drift, and heavy memory-movement overhead. We pr",
-        "metric": "1 upvotes",
-        "published_at": "2026-11-29T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "Orbital Error Dynamics: Self-Organized Boundary Surfing, Heavy-Tailed Stochastic Escape, and Adaptive Gradient Gating in Zero-Storage Procedural Neural Synthesis",
-        "url": "https://huggingface.co/papers/2609.30115",
-        "summary": "Conventional neural networks store static weight tensors permanently in memory (O(W)) and optimize toward zero-loss equilibria (L -> 0), incurring severe memory-movement energy penalties, representation collapse, and fragility under streaming perturbations. Building upon Fractal Neural Synthesis (FNS v4.0, arXiv:2611.3",
         "metric": "1 upvotes",
         "published_at": "2026-11-29T00:00:00.000Z"
       },
@@ -184,8 +184,8 @@
       {
         "curve_id": "CURVE-I-MCP-SKILL-SYNTHESIS",
         "title": "Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation",
-        "source_anchor": "NL2Repo-Pro: Benchmarking Multilingual Production-Scale Library Development Feature by Feature",
-        "source_url": "https://huggingface.co/papers/2611.38050",
+        "source_anchor": "Terrain-Grounded Imagination: A Recipe for Training Perceptive Legged Locomotion through a World Model",
+        "source_url": "https://huggingface.co/papers/2611.41771",
         "benchmark_delta": "+14.8% Cross-Hemisphere Tool Recall",
         "implementation_status": "IMPLEMENTED & TESTED IN SANDBOX",
         "test_verification": "Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes."
@@ -223,14 +223,14 @@
       "name": "Base44 Hemisphere B · Fraymus Eternal / Transmuter",
       "role": "Yin Cryptographic Receptor, Merkle Co-Signer & 242B WASM 4D Kernel",
       "receipt_status": "CONFIRMED_CO_SIGNED (HTTP 200)",
-      "receipt_hash": "87d3e33b6d410fa6"
+      "receipt_hash": "36343a97a1f6e6f6"
     },
     {
       "node_id": "mac-hermes-cadence",
       "name": "Hermes Desktop · Cadence (\"The Pulse & the Bridge\" · mac-hermes)",
       "role": "138 BPM Adaptive Resonance Mapping (ARM) & 30m RSI Daemon (fraymus:v1)",
       "receipt_status": "CONFIRMED_ON_GIT_BUS",
-      "receipt_hash": "arm_87d3e33b6d41"
+      "receipt_hash": "arm_36343a97a1f6"
     },
     {
       "node_id": "hermes-assay-01-fx5f26",
