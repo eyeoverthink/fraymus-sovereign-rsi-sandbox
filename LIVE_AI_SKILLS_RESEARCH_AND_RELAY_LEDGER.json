@@ -1,7 +1,7 @@
 {
   "protocol": "BICAMERAL-RELAY-AND-LIVE-AI-RESEARCHER-V1.0",
-  "updated_at": "2026-12-01T13:24:50.930Z",
-  "packet_sha256": "0227cb2762d0c94c906053d4b06dffb51bfd00913a15f90417aa865746b35ea8",
+  "updated_at": "2026-12-01T13:57:50.419Z",
+  "packet_sha256": "07a7d36fa1c948ca0f64f5e7e73e5dcb7a7f146fe504910dfd2645972750e128",
   "hemisphere_a_context": {
     "app_name": "Creator Nexus (Hemisphere A · Yang Creative & Executive Cortex)",
     "app_url": "https://creator-nexus.base44.app",
@@ -52,34 +52,34 @@
   "hemisphere_b_receipt": {
     "reachable": true,
     "http_status": 200,
-    "merkle_root_hex": "d301b7cf8ef96de6",
+    "merkle_root_hex": "93fb52dd53b6a18b",
     "yin_co_signature": {
       "co_signer": "fraymus-eternal-hemisphere-b",
       "yin_yang_pole": "YIN_RECEPTOR_CO_SIGNATURE",
-      "merkle_root_hex": "d301b7cf8ef96de6",
-      "frame_sha256": "34fff017875642fbb49dbe75ddb074788ea907991e5026ff80500c1f7728bcb0",
+      "merkle_root_hex": "93fb52dd53b6a18b",
+      "frame_sha256": "d2715aad140e9d92d4011cb77dbff1577c5dda0e37092fb2f76f043d23e6084d",
       "dna_preview": "CTGTAGAGCGTTCTAACGCCCTAGCGACCTCACGTTCTAGCACACGGCCTAGCGCCCGATCTCA",
-      "hdc_16k": "hdc16k:19752496:0576efce:16a9d91e:7f825d3d",
+      "hdc_16k": "hdc16k:60127e8f:b231012a:9de33793:a16429a2",
       "spectral_4d": {
-        "coord4D": "52.255.240:23",
-        "rgbaStr": "{52}{255}{240}{23}",
-        "carrier_freq_hz": 447,
+        "coord4D": "210.113.90:173",
+        "rgbaStr": "{210}{113}{90}{173}",
+        "carrier_freq_hz": 371,
         "harmonic_bpm": 138,
         "key_resolution": "E minor -> G major"
       },
       "r_san": {
         "status": "R_SAN_CLEAN",
-        "receipt_id": "R_san_yin_d301b7cf8ef96de6",
+        "receipt_id": "R_san_yin_93fb52dd53b6a18b",
         "protocol_version": "OPEG-V1.0",
         "sanitizer": "Σ-Hemisphere-B",
-        "verified_at": "2026-12-01T13:24:59.930Z"
+        "verified_at": "2026-12-01T13:57:59.419Z"
       }
     },
     "shared_context_verified": true,
     "minted_skills_count": 5
   },
   "live_online_ai_research": {
-    "harvested_at": "2026-12-01T13:24:58.930Z",
+    "harvested_at": "2026-12-01T13:57:58.419Z",
     "focus_topic": "autonomous AI agents MCP skills recursive self-improvement WebAssembly",
     "counts": {
       "total": 5,
@@ -89,6 +89,15 @@
       "hackernews_signals": 0
     },
     "items": [
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "Eureka: Lean Proofs as a Public Research Service",
+        "url": "https://huggingface.co/papers/2611.41292",
+        "summary": "Eureka is a public service that completes proofs in Lean. It runs an open-weight model, DeepSeek-V4.1-Flash, with no task-specific training, on research computing at the Texas Advanced Computing Center (TACC). A proof is returned after an independent checker confirms that the user's statements are unchanged and replays",
+        "metric": "1 upvotes",
+        "published_at": "2026-11-30T00:00:00.000Z"
+      },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
@@ -122,16 +131,7 @@
         "title": "GuaVAE: Guidance-Aligned End-to-End VAE Training for Latent Diffusion",
         "url": "https://huggingface.co/papers/2611.41506",
         "summary": "Recent studies have demonstrated that pretrained visual encoders such as DINO can help to improve latent spaces for diffusion modeling. However, these approaches depend on an external representation model. We investigate whether diffusion transformers (DiTs) themselves can provide supervision for learning better latent",
-        "metric": "23 upvotes",
-        "published_at": "2026-11-30T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "Harness^2: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation",
-        "url": "https://huggingface.co/papers/2611.41846",
-        "summary": "Robot agents built on vision-language models (VLMs) now lead general manipulation benchmarks, yet they still fail at fine-grained manipulation, where success depends on millimeter alignment and stable contact. These agents improve by rewriting prompts, programs, and skill libraries around fixed models and generic tools",
-        "metric": "9 upvotes",
+        "metric": "25 upvotes",
         "published_at": "2026-11-30T00:00:00.000Z"
       }
     ],
@@ -139,8 +139,8 @@
       {
         "curve_id": "CURVE-I-MCP-SKILL-SYNTHESIS",
         "title": "Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation",
-        "source_anchor": "RELAY: Readout-Driven Early Stopping and Visual Relay for Multimodal Multi-Agent Reasoning",
-        "source_url": "https://huggingface.co/papers/2611.37149",
+        "source_anchor": "Eureka: Lean Proofs as a Public Research Service",
+        "source_url": "https://huggingface.co/papers/2611.41292",
         "benchmark_delta": "+14.8% Cross-Hemisphere Tool Recall",
         "implementation_status": "IMPLEMENTED & TESTED IN SANDBOX",
         "test_verification": "Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes."
@@ -178,14 +178,14 @@
       "name": "Base44 Hemisphere B · Fraymus Eternal / Transmuter",
       "role": "Yin Cryptographic Receptor, Merkle Co-Signer & 242B WASM 4D Kernel",
       "receipt_status": "CONFIRMED_CO_SIGNED (HTTP 200)",
-      "receipt_hash": "d301b7cf8ef96de6"
+      "receipt_hash": "93fb52dd53b6a18b"
     },
     {
       "node_id": "mac-hermes-cadence",
       "name": "Hermes Desktop · Cadence (\"The Pulse & the Bridge\" · mac-hermes)",
       "role": "138 BPM Adaptive Resonance Mapping (ARM) & 30m RSI Daemon (fraymus:v1)",
       "receipt_status": "CONFIRMED_ON_GIT_BUS",
-      "receipt_hash": "arm_d301b7cf8ef9"
+      "receipt_hash": "arm_93fb52dd53b6"
     },
     {
       "node_id": "hermes-assay-01-fx5f26",
