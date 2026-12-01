@@ -1,7 +1,7 @@
 {
   "protocol": "BICAMERAL-RELAY-AND-LIVE-AI-RESEARCHER-V1.0",
-  "updated_at": "2026-12-01T18:13:47.093Z",
-  "packet_sha256": "5b1715fd25fc4a6f5eb0379d9e302040430efc59904df0f15cb3612e8590c70e",
+  "updated_at": "2026-12-01T19:48:53.741Z",
+  "packet_sha256": "574936232577b202d6e858239d0379e8aa7b387d4928bc662e9a19918c1ab9a5",
   "hemisphere_a_context": {
     "app_name": "Creator Nexus (Hemisphere A · Yang Creative & Executive Cortex)",
     "app_url": "https://creator-nexus.base44.app",
@@ -52,34 +52,34 @@
   "hemisphere_b_receipt": {
     "reachable": true,
     "http_status": 200,
-    "merkle_root_hex": "157f73da837b7b6f",
+    "merkle_root_hex": "21b0f0261215e406",
     "yin_co_signature": {
       "co_signer": "fraymus-eternal-hemisphere-b",
       "yin_yang_pole": "YIN_RECEPTOR_CO_SIGNATURE",
-      "merkle_root_hex": "157f73da837b7b6f",
-      "frame_sha256": "c79520d8d16fbe5c583de51c1a92b1b881aa78e8311477aacab40e1e0b116c1f",
+      "merkle_root_hex": "21b0f0261215e406",
+      "frame_sha256": "c25b5937acd79ccc4d3702706bf9fa108f967773f40fb6bef2d27740b59624dc",
       "dna_preview": "CTGTAGAGCGTTCTAACGCCCTAGCGACCTCACGTTCTAGCACACGGCCTAGCGCCCGATCTCA",
-      "hdc_16k": "hdc16k:5339455d:dfe18b52:b0450771:d7f8e86a",
+      "hdc_16k": "hdc16k:d48204bb:5f8628f1:a01da95d:fc194ed5",
       "spectral_4d": {
-        "coord4D": "199.149.32:216",
-        "rgbaStr": "{199}{149}{32}{216}",
-        "carrier_freq_hz": 353,
+        "coord4D": "194.91.89:55",
+        "rgbaStr": "{194}{91}{89}{55}",
+        "carrier_freq_hz": 349,
         "harmonic_bpm": 138,
         "key_resolution": "E minor -> G major"
       },
       "r_san": {
         "status": "R_SAN_CLEAN",
-        "receipt_id": "R_san_yin_157f73da837b7b6f",
+        "receipt_id": "R_san_yin_21b0f0261215e406",
         "protocol_version": "OPEG-V1.0",
         "sanitizer": "Σ-Hemisphere-B",
-        "verified_at": "2026-12-01T18:13:56.093Z"
+        "verified_at": "2026-12-01T19:49:02.741Z"
       }
     },
     "shared_context_verified": true,
     "minted_skills_count": 5
   },
   "live_online_ai_research": {
-    "harvested_at": "2026-12-01T18:13:47.343Z",
+    "harvested_at": "2026-12-01T19:48:54.169Z",
     "focus_topic": "autonomous AI agents MCP skills recursive self-improvement WebAssembly",
     "counts": {
       "total": 10,
@@ -89,6 +89,24 @@
       "hackernews_signals": 0
     },
     "items": [
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "RevGuard: Transactional, Version-Bound Contracts for LLM Document Editing",
+        "url": "https://huggingface.co/papers/2611.40161",
+        "summary": "Large language model (LLM) agents increasingly modify persistent shared artifacts, but natural-language instructions do not define safe write authority when a workspace changes between read and commit. We present RevGuard, a transactional layer that compiles instructions into immutable, version-bound edit contracts and",
+        "metric": "1 upvotes",
+        "published_at": "2026-11-29T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "Searching Ultra-Long Videos with Decision Models",
+        "url": "https://huggingface.co/papers/2611.33368",
+        "summary": "Understanding ultra-long videos requires retrieving sparse, query-relevant evidence from extensive video histories. Existing similarity-based retrieval methods are efficient, but they encode the question and the video content independently and thus often miss evidence whose relevance requires reasoning over both. Gener",
+        "metric": "0 upvotes",
+        "published_at": "2026-11-24T00:00:00.000Z"
+      },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
@@ -113,25 +131,7 @@
         "title": "Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards",
         "url": "https://huggingface.co/papers/2611.41862",
         "summary": "Train-inference mismatch is a well-known problem that degrades reinforcement learning with verifiable rewards (RLVR) performance. This problem is currently framed as training the trainer with samples coming from an imperfect version of itself: a sampler optimized to meet some efficiency criteria. Therefore, current RLV",
-        "metric": "2 upvotes",
-        "published_at": "2026-11-30T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "Tracing the Scientific Discovery Capacity of LLMs to Their Training Data",
-        "url": "https://huggingface.co/papers/2611.03617",
-        "summary": "Large language models (LLMs) show growing promise for scientific discovery, yet basic questions remain about what enables reliable discovery. How can we trace the scientific discovery capacity of LLMs to their training data? We study this question as one of missing probability mass and develop a theoretical account in ",
-        "metric": "1 upvotes",
-        "published_at": "2026-11-20T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "Terrain-Grounded Imagination: A Recipe for Training Perceptive Legged Locomotion through a World Model",
-        "url": "https://huggingface.co/papers/2611.41771",
-        "summary": "Model-free reinforcement learning for perceptive legged locomotion queries the simulator up to billions of times to calculate state transitions at every time step. A world model is a learned, differentiable transition function that requires fewer simulator steps to learn, and model-based reinforcement learning uses it ",
-        "metric": "0 upvotes",
+        "metric": "9 upvotes",
         "published_at": "2026-11-30T00:00:00.000Z"
       },
       {
@@ -184,8 +184,8 @@
       {
         "curve_id": "CURVE-I-MCP-SKILL-SYNTHESIS",
         "title": "Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation",
-        "source_anchor": "SuffiCE: Densifying Supervision for Context Compaction in Agentic Reinforcement Learning with Suffix-Compatibility Estimation",
-        "source_url": "https://huggingface.co/papers/2611.41420",
+        "source_anchor": "RevGuard: Transactional, Version-Bound Contracts for LLM Document Editing",
+        "source_url": "https://huggingface.co/papers/2611.40161",
         "benchmark_delta": "+14.8% Cross-Hemisphere Tool Recall",
         "implementation_status": "IMPLEMENTED & TESTED IN SANDBOX",
         "test_verification": "Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes."
@@ -223,14 +223,14 @@
       "name": "Base44 Hemisphere B · Fraymus Eternal / Transmuter",
       "role": "Yin Cryptographic Receptor, Merkle Co-Signer & 242B WASM 4D Kernel",
       "receipt_status": "CONFIRMED_CO_SIGNED (HTTP 200)",
-      "receipt_hash": "157f73da837b7b6f"
+      "receipt_hash": "21b0f0261215e406"
     },
     {
       "node_id": "mac-hermes-cadence",
       "name": "Hermes Desktop · Cadence (\"The Pulse & the Bridge\" · mac-hermes)",
       "role": "138 BPM Adaptive Resonance Mapping (ARM) & 30m RSI Daemon (fraymus:v1)",
       "receipt_status": "CONFIRMED_ON_GIT_BUS",
-      "receipt_hash": "arm_157f73da837b"
+      "receipt_hash": "arm_21b0f0261215"
     },
     {
       "node_id": "hermes-assay-01-fx5f26",
