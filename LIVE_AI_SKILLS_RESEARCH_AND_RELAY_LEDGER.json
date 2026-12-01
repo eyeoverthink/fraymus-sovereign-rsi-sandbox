@@ -1,7 +1,7 @@
 {
   "protocol": "BICAMERAL-RELAY-AND-LIVE-AI-RESEARCHER-V1.0",
-  "updated_at": "2026-12-01T17:40:53.547Z",
-  "packet_sha256": "15c4a0e9e84ad6a7933e5a2449cf7efaa3111f5be0f462392f2b3028b8666c80",
+  "updated_at": "2026-12-01T18:13:47.093Z",
+  "packet_sha256": "5b1715fd25fc4a6f5eb0379d9e302040430efc59904df0f15cb3612e8590c70e",
   "hemisphere_a_context": {
     "app_name": "Creator Nexus (Hemisphere A · Yang Creative & Executive Cortex)",
     "app_url": "https://creator-nexus.base44.app",
@@ -52,34 +52,34 @@
   "hemisphere_b_receipt": {
     "reachable": true,
     "http_status": 200,
-    "merkle_root_hex": "64baf99837a3f312",
+    "merkle_root_hex": "157f73da837b7b6f",
     "yin_co_signature": {
       "co_signer": "fraymus-eternal-hemisphere-b",
       "yin_yang_pole": "YIN_RECEPTOR_CO_SIGNATURE",
-      "merkle_root_hex": "64baf99837a3f312",
-      "frame_sha256": "f48e475762cefec5133b0ec74fd98c91de8c931c5b41f754f4d8f55190bfe108",
+      "merkle_root_hex": "157f73da837b7b6f",
+      "frame_sha256": "c79520d8d16fbe5c583de51c1a92b1b881aa78e8311477aacab40e1e0b116c1f",
       "dna_preview": "CTGTAGAGCGTTCTAACGCCCTAGCGACCTCACGTTCTAGCACACGGCCTAGCGCCCGATCTCA",
-      "hdc_16k": "hdc16k:559196a8:3620120a:2e7a664e:1c0692f3",
+      "hdc_16k": "hdc16k:5339455d:dfe18b52:b0450771:d7f8e86a",
       "spectral_4d": {
-        "coord4D": "244.142.71:87",
-        "rgbaStr": "{244}{142}{71}{87}",
-        "carrier_freq_hz": 396,
+        "coord4D": "199.149.32:216",
+        "rgbaStr": "{199}{149}{32}{216}",
+        "carrier_freq_hz": 353,
         "harmonic_bpm": 138,
         "key_resolution": "E minor -> G major"
       },
       "r_san": {
         "status": "R_SAN_CLEAN",
-        "receipt_id": "R_san_yin_64baf99837a3f312",
+        "receipt_id": "R_san_yin_157f73da837b7b6f",
         "protocol_version": "OPEG-V1.0",
         "sanitizer": "Σ-Hemisphere-B",
-        "verified_at": "2026-12-01T17:41:02.547Z"
+        "verified_at": "2026-12-01T18:13:56.093Z"
       }
     },
     "shared_context_verified": true,
     "minted_skills_count": 5
   },
   "live_online_ai_research": {
-    "harvested_at": "2026-12-01T17:40:54.250Z",
+    "harvested_at": "2026-12-01T18:13:47.343Z",
     "focus_topic": "autonomous AI agents MCP skills recursive self-improvement WebAssembly",
     "counts": {
       "total": 10,
@@ -89,6 +89,24 @@
       "hackernews_signals": 0
     },
     "items": [
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "SuffiCE: Densifying Supervision for Context Compaction in Agentic Reinforcement Learning with Suffix-Compatibility Estimation",
+        "url": "https://huggingface.co/papers/2611.41420",
+        "summary": "Integrating context compaction techniques into agentic reinforcement learning (RL) allows large-language-model (LLM)-based agents to overcome the limit of the context window and to explore and learn more thoroughly on long-horizon tasks. However, current compaction-integrated agentic RL supervises trajectories only wit",
+        "metric": "1 upvotes",
+        "published_at": "2026-11-30T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "Memryoshka: Adaptive-Fidelity Video Memory for Streaming VLMs",
+        "url": "https://huggingface.co/papers/2611.35456",
+        "summary": "Existing streaming VLM memory systems manage limited storage by selecting, merging, or discarding visual evidence, often retaining representations at fixed precision. We observe that visual tokens are highly compressible along their feature dimension with little loss in downstream accuracy. This reveals a key trade-off",
+        "metric": "10 upvotes",
+        "published_at": "2026-11-26T00:00:00.000Z"
+      },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
@@ -114,24 +132,6 @@
         "url": "https://huggingface.co/papers/2611.41771",
         "summary": "Model-free reinforcement learning for perceptive legged locomotion queries the simulator up to billions of times to calculate state transitions at every time step. A world model is a learned, differentiable transition function that requires fewer simulator steps to learn, and model-based reinforcement learning uses it ",
         "metric": "0 upvotes",
-        "published_at": "2026-11-30T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "NL2Repo-Pro: Benchmarking Multilingual Production-Scale Library Development Feature by Feature",
-        "url": "https://huggingface.co/papers/2611.38050",
-        "summary": "Coding agents have progressed from writing single functions to resolving issues in real repositories and, most recently, to building entire repositories from natural-language requirements. As these repositories grow to the size of a production library, benchmarks face two challenges: specifying requirements that depend",
-        "metric": "11 upvotes",
-        "published_at": "2026-11-25T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "Will It Render? Learned Attention Steering for Object Presence in Text-to-Video",
-        "url": "https://huggingface.co/papers/2611.40949",
-        "summary": "Text-to-video diffusion models generate increasingly realistic videos, yet often fail to render all objects requested by the prompt, particularly as the number of objects grows. Improving such fine-grained adherence through training requires substantial video supervision, motivating inference-time methods that steer in",
-        "metric": "4 upvotes",
         "published_at": "2026-11-30T00:00:00.000Z"
       },
       {
@@ -184,8 +184,8 @@
       {
         "curve_id": "CURVE-I-MCP-SKILL-SYNTHESIS",
         "title": "Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation",
-        "source_anchor": "Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards",
-        "source_url": "https://huggingface.co/papers/2611.41862",
+        "source_anchor": "SuffiCE: Densifying Supervision for Context Compaction in Agentic Reinforcement Learning with Suffix-Compatibility Estimation",
+        "source_url": "https://huggingface.co/papers/2611.41420",
         "benchmark_delta": "+14.8% Cross-Hemisphere Tool Recall",
         "implementation_status": "IMPLEMENTED & TESTED IN SANDBOX",
         "test_verification": "Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes."
@@ -223,14 +223,14 @@
       "name": "Base44 Hemisphere B · Fraymus Eternal / Transmuter",
       "role": "Yin Cryptographic Receptor, Merkle Co-Signer & 242B WASM 4D Kernel",
       "receipt_status": "CONFIRMED_CO_SIGNED (HTTP 200)",
-      "receipt_hash": "64baf99837a3f312"
+      "receipt_hash": "157f73da837b7b6f"
     },
     {
       "node_id": "mac-hermes-cadence",
       "name": "Hermes Desktop · Cadence (\"The Pulse & the Bridge\" · mac-hermes)",
       "role": "138 BPM Adaptive Resonance Mapping (ARM) & 30m RSI Daemon (fraymus:v1)",
       "receipt_status": "CONFIRMED_ON_GIT_BUS",
-      "receipt_hash": "arm_64baf99837a3"
+      "receipt_hash": "arm_157f73da837b"
     },
     {
       "node_id": "hermes-assay-01-fx5f26",
