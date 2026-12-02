@@ -1,7 +1,7 @@
 {
   "protocol": "BICAMERAL-RELAY-AND-LIVE-AI-RESEARCHER-V1.0",
-  "updated_at": "2026-12-02T21:22:08.878Z",
-  "packet_sha256": "cf1a3529f1d8596a664e31c2df8befbde76caad9a9c6e4003c3b3334ca6e7d62",
+  "updated_at": "2026-12-02T21:55:01.613Z",
+  "packet_sha256": "e8c036404bec14fb0516c10d9432588fac2411c4e5205a8815901a67f489291d",
   "hemisphere_a_context": {
     "app_name": "Creator Nexus (Hemisphere A · Yang Creative & Executive Cortex)",
     "app_url": "https://creator-nexus.base44.app",
@@ -52,34 +52,34 @@
   "hemisphere_b_receipt": {
     "reachable": true,
     "http_status": 200,
-    "merkle_root_hex": "8abdab99b33038af",
+    "merkle_root_hex": "a88232531b438b97",
     "yin_co_signature": {
       "co_signer": "fraymus-eternal-hemisphere-b",
       "yin_yang_pole": "YIN_RECEPTOR_CO_SIGNATURE",
-      "merkle_root_hex": "8abdab99b33038af",
-      "frame_sha256": "42cd0aecb6098ec553363f3c2329a53611a364eb0ad7bf53a6940a7a51bb5627",
+      "merkle_root_hex": "a88232531b438b97",
+      "frame_sha256": "16dff0f7976f45205bc981aa31196b77ed2ab570a2f2554bba91dfa0c62a87a1",
       "dna_preview": "CTGTAGAGCGTTCTAACGCCCTAGCGACCTCACGTTCTAGCACACGGCCTAGCGCCCGATCTCA",
-      "hdc_16k": "hdc16k:dcf4bba7:2db7d065:2ef6e80b:f5973489",
+      "hdc_16k": "hdc16k:010b73d3:5e4ab25f:a41a9cc3:6fcf1331",
       "spectral_4d": {
-        "coord4D": "66.205.10:236",
-        "rgbaStr": "{66}{205}{10}{236}",
-        "carrier_freq_hz": 297,
+        "coord4D": "22.223.240:247",
+        "rgbaStr": "{22}{223}{240}{247}",
+        "carrier_freq_hz": 412,
         "harmonic_bpm": 138,
         "key_resolution": "E minor -> G major"
       },
       "r_san": {
         "status": "R_SAN_CLEAN",
-        "receipt_id": "R_san_yin_8abdab99b33038af",
+        "receipt_id": "R_san_yin_a88232531b438b97",
         "protocol_version": "OPEG-V1.0",
         "sanitizer": "Σ-Hemisphere-B",
-        "verified_at": "2026-12-02T21:22:17.878Z"
+        "verified_at": "2026-12-02T21:55:10.613Z"
       }
     },
     "shared_context_verified": true,
     "minted_skills_count": 5
   },
   "live_online_ai_research": {
-    "harvested_at": "2026-12-02T21:22:09.481Z",
+    "harvested_at": "2026-12-02T21:55:02.066Z",
     "focus_topic": "autonomous AI agents MCP skills recursive self-improvement WebAssembly",
     "counts": {
       "total": 10,
@@ -113,7 +113,7 @@
         "title": "Self-Improving Long-Horizon Reasoning by Learning Summaries from Local Continuations",
         "url": "https://huggingface.co/papers/2611.31621",
         "summary": "Reasoning models degrade as their context grows, so longer reasoning traces do not by themselves give longer effective horizons. One way to extend the horizon is to compress the reasoning history into a compact state from time to time and continue from the state. Existing methods train the state with the final-answer r",
-        "metric": "1 upvotes",
+        "metric": "2 upvotes",
         "published_at": "2026-11-23T00:00:00.000Z"
       },
       {
@@ -223,14 +223,14 @@
       "name": "Base44 Hemisphere B · Fraymus Eternal / Transmuter",
       "role": "Yin Cryptographic Receptor, Merkle Co-Signer & 242B WASM 4D Kernel",
       "receipt_status": "CONFIRMED_CO_SIGNED (HTTP 200)",
-      "receipt_hash": "8abdab99b33038af"
+      "receipt_hash": "a88232531b438b97"
     },
     {
       "node_id": "mac-hermes-cadence",
       "name": "Hermes Desktop · Cadence (\"The Pulse & the Bridge\" · mac-hermes)",
       "role": "138 BPM Adaptive Resonance Mapping (ARM) & 30m RSI Daemon (fraymus:v1)",
       "receipt_status": "CONFIRMED_ON_GIT_BUS",
-      "receipt_hash": "arm_8abdab99b330"
+      "receipt_hash": "arm_a88232531b43"
     },
     {
       "node_id": "hermes-assay-01-fx5f26",
