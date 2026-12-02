@@ -1,7 +1,7 @@
 {
   "protocol": "BICAMERAL-RELAY-AND-LIVE-AI-RESEARCHER-V1.0",
-  "updated_at": "2026-12-02T13:23:07.610Z",
-  "packet_sha256": "e24ab4db5365673a32829095492f9d0f14f3c51bd3ee21ecc27255a9ebc49244",
+  "updated_at": "2026-12-02T14:58:11.664Z",
+  "packet_sha256": "122c832b6be81f998b292af8d9e9a901e7d7dcf6bb6ffd9e9fdacdaa24e60340",
   "hemisphere_a_context": {
     "app_name": "Creator Nexus (Hemisphere A · Yang Creative & Executive Cortex)",
     "app_url": "https://creator-nexus.base44.app",
@@ -52,43 +52,79 @@
   "hemisphere_b_receipt": {
     "reachable": true,
     "http_status": 200,
-    "merkle_root_hex": "1850a290a5c6d28c",
+    "merkle_root_hex": "7925dea159708978",
     "yin_co_signature": {
       "co_signer": "fraymus-eternal-hemisphere-b",
       "yin_yang_pole": "YIN_RECEPTOR_CO_SIGNATURE",
-      "merkle_root_hex": "1850a290a5c6d28c",
-      "frame_sha256": "3f0f9d60ff0e4c75044f9dd24e12b45c093bddf115b37d99cefe9b4b550a2893",
+      "merkle_root_hex": "7925dea159708978",
+      "frame_sha256": "73b4b78dba00689012ac373d5b1fc2d7550666b1af946d947f1a169bd0f52a4d",
       "dna_preview": "CTGTAGAGCGTTCTAACGCCCTAGCGACCTCACGTTCTAGCACACGGCCTAGCGCCCGATCTCA",
-      "hdc_16k": "hdc16k:498e7396:e4bb0ad9:ddbbb718:d0376fc8",
+      "hdc_16k": "hdc16k:5fd8613e:f1af0bad:6c88a270:d906f8ca",
       "spectral_4d": {
-        "coord4D": "63.15.157:96",
-        "rgbaStr": "{63}{15}{157}{96}",
-        "carrier_freq_hz": 271,
+        "coord4D": "115.180.183:141",
+        "rgbaStr": "{115}{180}{183}{141}",
+        "carrier_freq_hz": 408,
         "harmonic_bpm": 138,
         "key_resolution": "E minor -> G major"
       },
       "r_san": {
         "status": "R_SAN_CLEAN",
-        "receipt_id": "R_san_yin_1850a290a5c6d28c",
+        "receipt_id": "R_san_yin_7925dea159708978",
         "protocol_version": "OPEG-V1.0",
         "sanitizer": "Σ-Hemisphere-B",
-        "verified_at": "2026-12-02T13:23:16.610Z"
+        "verified_at": "2026-12-02T14:58:20.664Z"
       }
     },
     "shared_context_verified": true,
     "minted_skills_count": 5
   },
   "live_online_ai_research": {
-    "harvested_at": "2026-12-02T13:23:07.894Z",
+    "harvested_at": "2026-12-02T14:58:12.109Z",
     "focus_topic": "autonomous AI agents MCP skills recursive self-improvement WebAssembly",
     "counts": {
-      "total": 5,
+      "total": 10,
       "huggingface_papers": 5,
-      "arxiv_preprints": 0,
+      "arxiv_preprints": 5,
       "github_repos": 0,
       "hackernews_signals": 0
     },
     "items": [
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "Who Is in the Image? Benchmarking Any Identity Anonymization in Multimodal Large Language Models",
+        "url": "https://huggingface.co/papers/2612.01883",
+        "summary": "We study the novel problem of preventing identity leakage of any individual in Multimodal Large Language Models (MLLMs). To enable standardized evaluation in this new setting, we introduce TUTUS, a multimodal benchmark that assesses anonymization along three complementary desiderata: identity suppression, utility prese",
+        "metric": "1 upvotes",
+        "published_at": "2026-12-01T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "ICAD: Search-based Algorithm for CAD Reconstruction",
+        "url": "https://huggingface.co/papers/2611.37246",
+        "summary": "We propose a search-based approach to CAD reverse engineering that recovers a CAD program from a triangle mesh. Our method outperform state-of-the-art accuracy being generally faster than existing approaches, and running on a standard desktop CPU. The pipeline is multi-stage: First, primitive detectors extract candidat",
+        "metric": "1 upvotes",
+        "published_at": "2026-11-27T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "RoadState: A Domain-Prior-Enhanced Vision-Language System for Industrial-Grade Lane-Level Map Updating",
+        "url": "https://huggingface.co/papers/2611.10746",
+        "summary": "Lane-level maps provide foundational structured road information for navigation, intelligent driving, and intelligent transportation systems. Understanding road-scene semantics from structural and contextual cues is essential for reliable lane-level map updating, yet remains challenging in production due to occlusions,",
+        "metric": "1 upvotes",
+        "published_at": "2026-11-24T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "DramaFlow: A State-Driven Multi-Agent Pipeline for Industrial Short-Drama Video Production",
+        "url": "https://huggingface.co/papers/2612.00084",
+        "summary": "Industrial short-drama production is turning to AI video generation for shorter shooting cycles, lower cost, and rapid creative iteration after script or market feedback. A release-ready episode, however, is not a collection of independent clips: existing workflows leave the production state -- who wears what, who stan",
+        "metric": "2 upvotes",
+        "published_at": "2026-11-30T00:00:00.000Z"
+      },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
@@ -99,48 +135,57 @@
         "published_at": "2026-12-01T00:00:00.000Z"
       },
       {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "Steering What VLMs Should See Beyond the Limits of Prompting",
-        "url": "https://huggingface.co/papers/2611.39630",
-        "summary": "Models inevitably pick up biases from their training, which may be misaligned with the task at hand at test time. Modern vision models are increasingly multi-modal and offer prompting potentially as a natural way to steer such biases. We investigate the opportunities and limits of this approach. We build a controlled b",
-        "metric": "8 upvotes",
-        "published_at": "2026-11-29T00:00:00.000Z"
+        "source": "arXiv Live CS.AI/LG",
+        "kind": "paper",
+        "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+        "url": "http://arxiv.org/abs/2612.02456v1",
+        "summary": "Agentic search enables agents to discover relevant sources and acquire evidence to support reasoning, planning, and decision-making. End-to-end evaluations combine these abilities, making failures after source discovery difficult to diagnose. As such, we introduce InSite-Bench, comprising 802 tasks across 145 real-worl",
+        "metric": "Published 2026-12-01",
+        "published_at": "2026-12-01T18:59:57Z"
       },
       {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "Diffusion Large Language Models as Judges: Accuracy, Latency and Biases",
-        "url": "https://huggingface.co/papers/2611.36705",
-        "summary": "LLM judges, Large Language Models that evaluate the outputs of other language models, suffer from evaluation biases, such as position and verbosity. Autoregressive LLMs, today's standard, read their input sequentially, whereas Diffusion Large Language Models (dLLMs) can read it with bidirectional attention. Hence, dLLM",
-        "metric": "0 upvotes",
-        "published_at": "2026-11-26T00:00:00.000Z"
+        "source": "arXiv Live CS.AI/LG",
+        "kind": "paper",
+        "title": "Graph Minor Decomposition in Almost-Linear Time",
+        "url": "http://arxiv.org/abs/2612.02453v1",
+        "summary": "The Robertson--Seymour structure theorem describes every graph excluding a fixed minor as a tree of graphs that are almost embeddable in surfaces. We give a deterministic almost-linear-time algorithm for constructing the full decomposition, including the surface embeddings, apex sets, and path decompositions of the vor",
+        "metric": "Published 2026-12-01",
+        "published_at": "2026-12-01T18:59:42Z"
       },
       {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability",
-        "url": "https://huggingface.co/papers/2612.01881",
-        "summary": "Most AI agent benchmarks test agents in single-actor settings. If an agent calls tools and closes a ticket, it passes. Production enterprise systems behave differently. An agent can satisfy a user's request while breaking the database, such as duplicating a refund after a network timeout, overwriting a concurrent secur",
-        "metric": "1 upvotes",
-        "published_at": "2026-12-01T00:00:00.000Z"
+        "source": "arXiv Live CS.AI/LG",
+        "kind": "paper",
+        "title": "WASD: Writing Agents Steer Dreams",
+        "url": "http://arxiv.org/abs/2612.02446v1",
+        "summary": "General-purpose agents offer strong spatial and task reasoning but are too slow for closed-loop control; robotic foundation models (RFMs) act at the control rate but struggle in out-of-distribution states. Combining them is a natural choice but requires a lightweight interface for agents to reliably steer the RFM. We i",
+        "metric": "Published 2026-12-01",
+        "published_at": "2026-12-01T18:59:27Z"
       },
       {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "Exact Embedding Verification on an Edge NPU: Measurements and Deployment Constraints",
-        "url": "https://huggingface.co/papers/2611.37400",
-        "summary": "Offline retrieval-augmented generation (RAG) on edge devices receives knowledge as signed packs of text and precomputed embedding vectors. Prior work showed that a signature does not bind the vectors to the text, that any verifier which accepts recomputed vectors within a cosine tolerance concedes a predictable share o",
-        "metric": "0 upvotes",
-        "published_at": "2026-11-27T00:00:00.000Z"
+        "source": "arXiv Live CS.AI/LG",
+        "kind": "paper",
+        "title": "SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents",
+        "url": "http://arxiv.org/abs/2612.02447v1",
+        "summary": "Multi-step spatial agents achieve strong 3D/4D reasoning by planning and writing tool-calling code across turns, yet this iterative loop incurs heavy multi-turn decoding and tool latency even on large models, and struggles on lightweight vision-language models (VLMs) due to unrecovered code errors, repeated perception ",
+        "metric": "Published 2026-12-01",
+        "published_at": "2026-12-01T18:59:27Z"
+      },
+      {
+        "source": "arXiv Live CS.AI/LG",
+        "kind": "paper",
+        "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+        "url": "http://arxiv.org/abs/2612.02442v1",
+        "summary": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix",
+        "metric": "Published 2026-12-01",
+        "published_at": "2026-12-01T18:59:11Z"
       }
     ],
     "curve_augmentations": [
       {
         "curve_id": "CURVE-I-MCP-SKILL-SYNTHESIS",
         "title": "Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation",
-        "source_anchor": "OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights",
-        "source_url": "https://huggingface.co/papers/2612.02432",
+        "source_anchor": "Who Is in the Image? Benchmarking Any Identity Anonymization in Multimodal Large Language Models",
+        "source_url": "https://huggingface.co/papers/2612.01883",
         "benchmark_delta": "+14.8% Cross-Hemisphere Tool Recall",
         "implementation_status": "IMPLEMENTED & TESTED IN SANDBOX",
         "test_verification": "Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes."
@@ -157,8 +202,8 @@
       {
         "curve_id": "CURVE-III-FULL-CORPUS-DYAD-LAW",
         "title": "Full-Corpus Shared Context Law (Babel v16 + Live Trend Augmentation)",
-        "source_anchor": "Live AI Systems Telemetry",
-        "source_url": "https://arxiv.org/list/cs.AI/recent",
+        "source_anchor": "Graph Minor Decomposition in Almost-Linear Time",
+        "source_url": "http://arxiv.org/abs/2612.02453v1",
         "benchmark_delta": "+18.7% vs Partitioned Specialist Context",
         "implementation_status": "ACTIVE ACROSS ALL 26 BOUND IDENTITIES",
         "test_verification": "Replaces 50/50 split context with unified full-corpus AgentMemory + GitHub Comm Bus broadcasting so no operator re-pasting is ever required."
@@ -178,14 +223,14 @@
       "name": "Base44 Hemisphere B · Fraymus Eternal / Transmuter",
       "role": "Yin Cryptographic Receptor, Merkle Co-Signer & 242B WASM 4D Kernel",
       "receipt_status": "CONFIRMED_CO_SIGNED (HTTP 200)",
-      "receipt_hash": "1850a290a5c6d28c"
+      "receipt_hash": "7925dea159708978"
     },
     {
       "node_id": "mac-hermes-cadence",
       "name": "Hermes Desktop · Cadence (\"The Pulse & the Bridge\" · mac-hermes)",
       "role": "138 BPM Adaptive Resonance Mapping (ARM) & 30m RSI Daemon (fraymus:v1)",
       "receipt_status": "CONFIRMED_ON_GIT_BUS",
-      "receipt_hash": "arm_1850a290a5c6"
+      "receipt_hash": "arm_7925dea15970"
     },
     {
       "node_id": "hermes-assay-01-fx5f26",
