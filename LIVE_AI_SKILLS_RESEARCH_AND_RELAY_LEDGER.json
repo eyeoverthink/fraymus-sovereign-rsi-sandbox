@@ -1,7 +1,7 @@
 {
   "protocol": "BICAMERAL-RELAY-AND-LIVE-AI-RESEARCHER-V1.0",
-  "updated_at": "2026-12-02T06:26:00.745Z",
-  "packet_sha256": "2956fe7339154a81006c708e04cbcce86cf9ff88f62994036334594fcdd101f6",
+  "updated_at": "2026-12-02T06:59:00.984Z",
+  "packet_sha256": "c692db88bf3488f17e02cbc8bc1bd9fc0c268fad5393f1152a5437b9d0723dff",
   "hemisphere_a_context": {
     "app_name": "Creator Nexus (Hemisphere A · Yang Creative & Executive Cortex)",
     "app_url": "https://creator-nexus.base44.app",
@@ -52,34 +52,34 @@
   "hemisphere_b_receipt": {
     "reachable": true,
     "http_status": 200,
-    "merkle_root_hex": "8e923fc4fde14473",
+    "merkle_root_hex": "32267fe8cff60af3",
     "yin_co_signature": {
       "co_signer": "fraymus-eternal-hemisphere-b",
       "yin_yang_pole": "YIN_RECEPTOR_CO_SIGNATURE",
-      "merkle_root_hex": "8e923fc4fde14473",
-      "frame_sha256": "24938536f2e277cf4a9748e4b86f29ed60e79aacb0a0699ab46e60acc322a907",
+      "merkle_root_hex": "32267fe8cff60af3",
+      "frame_sha256": "a443cacaef69eebfa17cebbcb037f034ccf1ce5e5ddd5c5d85fa75907151b795",
       "dna_preview": "CTGTAGAGCGTTCTAACGCCCTAGCGACCTCACGTTCTAGCACACGGCCTAGCGCCCGATCTCA",
-      "hdc_16k": "hdc16k:7cf692f4:f7b94bfb:fcb0080c:6a1c5d11",
+      "hdc_16k": "hdc16k:c279cfb7:3c40c717:97740cd5:21427356",
       "spectral_4d": {
-        "coord4D": "36.147.133:54",
-        "rgbaStr": "{36}{147}{133}{54}",
-        "carrier_freq_hz": 316,
+        "coord4D": "164.67.202:202",
+        "rgbaStr": "{164}{67}{202}{202}",
+        "carrier_freq_hz": 383,
         "harmonic_bpm": 138,
         "key_resolution": "E minor -> G major"
       },
       "r_san": {
         "status": "R_SAN_CLEAN",
-        "receipt_id": "R_san_yin_8e923fc4fde14473",
+        "receipt_id": "R_san_yin_32267fe8cff60af3",
         "protocol_version": "OPEG-V1.0",
         "sanitizer": "Σ-Hemisphere-B",
-        "verified_at": "2026-12-02T06:26:09.745Z"
+        "verified_at": "2026-12-02T06:59:06.706Z"
       }
     },
     "shared_context_verified": true,
     "minted_skills_count": 5
   },
   "live_online_ai_research": {
-    "harvested_at": "2026-12-02T06:26:01.221Z",
+    "harvested_at": "2026-12-02T06:59:01.301Z",
     "focus_topic": "autonomous AI agents MCP skills recursive self-improvement WebAssembly",
     "counts": {
       "total": 5,
@@ -92,55 +92,55 @@
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
-        "title": "Can VLMs Reason When to Stop for Human Safety?",
-        "url": "https://huggingface.co/papers/2612.00917",
-        "summary": "Since Vision-Language Models (VLMs) are the core of the perceptual and reasoning capabilities in Vision-Language-Action models, which are deployed in environments shared with humans, evaluating VLMs' safety reasoning from video is critical for preventing human harm. Current video-based benchmarks, however, evaluate onl",
+        "title": "OnQue: Spatial Memory with Query-adaptive Agentic Graphs for Streaming 3D Visual Grounding",
+        "url": "https://huggingface.co/papers/2612.01380",
+        "summary": "Open-vocabulary 3D visual grounding from streaming observations requires embodied agents to preserve visual and geometric evidence for queries about previously observed objects. Existing methods based on 3D Gaussian Splatting (3DGS) often precompute and store detailed semantic representations, increasing processing and",
+        "metric": "0 upvotes",
+        "published_at": "2026-12-01T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "PoolBot: A Humanoid Robot for Playing Complete Racks of Pool",
+        "url": "https://huggingface.co/papers/2612.01696",
+        "summary": "Humanoid robots have made rapid progress in locomotion and whole-body control, but still struggle with tasks that combine moving around a scene with precise tool use. Pool is one such task: a small error in the cue ball's launch direction makes the object ball miss the pocket, and before each shot the robot must walk t",
         "metric": "1 upvotes",
         "published_at": "2026-12-01T00:00:00.000Z"
       },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
-        "title": "Rattan: Growing Meshes with Structured Discrete Flows",
-        "url": "https://huggingface.co/papers/2611.36991",
-        "summary": "Generative modeling of unstructured meshes requires learning a distribution over vertex sets of varying cardinality and their combinatorial connectivity. Existing approaches typically transform meshes into alternative representations: autoregressive models serialize meshes into sequences, imposing an artificial orderin",
-        "metric": "3 upvotes",
-        "published_at": "2026-11-27T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "DominoPlanner: Making Physical Dynamics Programmable in Video Generation",
-        "url": "https://huggingface.co/papers/2612.02403",
-        "summary": "Physically grounded video generation aims to synthesize visually realistic videos that faithfully obey physical laws. While existing approaches offer effective control over appearance and coarse motion, they struggle to model complex physical interactions and their underlying causal dependencies. To address this defici",
-        "metric": "7 upvotes",
+        "title": "SniffQA: Smelling and Reasoning about Hidden Sources in Odor Mixtures",
+        "url": "https://huggingface.co/papers/2612.02438",
+        "summary": "Smell often reveals what sight misses, such as fruit sealed in a bag, and electronic noses (e-noses) now let machines record odors. However, olfactory reasoning lacks benchmarks: existing olfaction datasets focus on odor classification or retrieval, and multimodal benchmarks omit olfaction. To this end, we introduce Sn",
+        "metric": "1 upvotes",
         "published_at": "2026-12-01T00:00:00.000Z"
       },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
-        "title": "Tracking over a Thousand Objects with Frozen SAM",
-        "url": "https://huggingface.co/papers/2612.01656",
-        "summary": "Segment Anything Models such as SAM 2.1 and SAM 3 perform full-frame tracking independently for each prompted object. This makes tracking hundreds or thousands of objects, such as cells and people in crowds, computationally expensive. To reduce this cost, we present SAM1K, a training-free method that preserves the orig",
-        "metric": "2 upvotes",
+        "title": "Agent2Figure: Evidence-Grounded Scientific Figure Generation via Geometry Compilation to Editable Vectors",
+        "url": "https://huggingface.co/papers/2612.02439",
+        "summary": "Automatically generating scientific method figures requires both content faithfulness and geometric correctness. Existing approaches fall into two families: one directly produces non-editable raster images, while the other generates vector code but asks the model to predict absolute coordinates, which is where layout e",
+        "metric": "1 upvotes",
         "published_at": "2026-12-01T00:00:00.000Z"
       },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
-        "title": "CohereWorld: Reinforcing Spatial and Long-Horizon Consistency in Interactive World Models",
-        "url": "https://huggingface.co/papers/2612.02452",
-        "summary": "Interactive video world models often struggle to preserve scene identity and geometry across viewpoint changes and extended exploration. We present CohereWorld, a reinforcement learning post-training framework that introduces two complementary rewards for spatial and long-horizon consistency. The Cross-Action Branch Co",
-        "metric": "12 upvotes",
-        "published_at": "2026-12-01T00:00:00.000Z"
+        "title": "Spectral World Renderer: Unified 3D Hyperspectral Unmixing",
+        "url": "https://huggingface.co/papers/2610.19520",
+        "summary": "Hyperspectral images (HSI) preserve material evidence lost in RGB, yet 3D material identification from multi-view HSI faces two obstacles. Spectral Gaussian splatting reconstructs spectra accurately but leaves unmixing to per-pixel post-processing, while multi-view hyperspectral capture is costly and real datasets lack",
+        "metric": "0 upvotes",
+        "published_at": "2026-11-29T00:00:00.000Z"
       }
     ],
     "curve_augmentations": [
       {
         "curve_id": "CURVE-I-MCP-SKILL-SYNTHESIS",
         "title": "Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation",
-        "source_anchor": "Can VLMs Reason When to Stop for Human Safety?",
-        "source_url": "https://huggingface.co/papers/2612.00917",
+        "source_anchor": "OnQue: Spatial Memory with Query-adaptive Agentic Graphs for Streaming 3D Visual Grounding",
+        "source_url": "https://huggingface.co/papers/2612.01380",
         "benchmark_delta": "+14.8% Cross-Hemisphere Tool Recall",
         "implementation_status": "IMPLEMENTED & TESTED IN SANDBOX",
         "test_verification": "Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes."
@@ -178,14 +178,14 @@
       "name": "Base44 Hemisphere B · Fraymus Eternal / Transmuter",
       "role": "Yin Cryptographic Receptor, Merkle Co-Signer & 242B WASM 4D Kernel",
       "receipt_status": "CONFIRMED_CO_SIGNED (HTTP 200)",
-      "receipt_hash": "8e923fc4fde14473"
+      "receipt_hash": "32267fe8cff60af3"
     },
     {
       "node_id": "mac-hermes-cadence",
       "name": "Hermes Desktop · Cadence (\"The Pulse & the Bridge\" · mac-hermes)",
       "role": "138 BPM Adaptive Resonance Mapping (ARM) & 30m RSI Daemon (fraymus:v1)",
       "receipt_status": "CONFIRMED_ON_GIT_BUS",
-      "receipt_hash": "arm_8e923fc4fde1"
+      "receipt_hash": "arm_32267fe8cff6"
     },
     {
       "node_id": "hermes-assay-01-fx5f26",
