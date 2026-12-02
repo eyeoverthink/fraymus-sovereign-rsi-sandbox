@@ -1,7 +1,7 @@
 {
   "protocol": "BICAMERAL-RELAY-AND-LIVE-AI-RESEARCHER-V1.0",
-  "updated_at": "2026-12-01T22:28:45.561Z",
-  "packet_sha256": "bfd4b349be3351d4ee1ec431fe40b628b6b229ab7acd1f449e62b6d327a1a1bd",
+  "updated_at": "2026-12-02T00:03:03.434Z",
+  "packet_sha256": "4772f8c0250dc00594ce42e0bd4a6b90a7950ff6646bf2b083ff7515b42f122f",
   "hemisphere_a_context": {
     "app_name": "Creator Nexus (Hemisphere A · Yang Creative & Executive Cortex)",
     "app_url": "https://creator-nexus.base44.app",
@@ -52,34 +52,34 @@
   "hemisphere_b_receipt": {
     "reachable": true,
     "http_status": 200,
-    "merkle_root_hex": "b69c9978e109b5b1",
+    "merkle_root_hex": "2d8d6d2042186cb8",
     "yin_co_signature": {
       "co_signer": "fraymus-eternal-hemisphere-b",
       "yin_yang_pole": "YIN_RECEPTOR_CO_SIGNATURE",
-      "merkle_root_hex": "b69c9978e109b5b1",
-      "frame_sha256": "696199f3c48a06eac053ac05ad3c1a2a925c57cb051193f1e524b97dc9c1cbe1",
+      "merkle_root_hex": "2d8d6d2042186cb8",
+      "frame_sha256": "7acabde016defb452287113d5544d62e66e6f188af5a2107acf8bbe968a9e80c",
       "dna_preview": "CTGTAGAGCGTTCTAACGCCCTAGCGACCTCACGTTCTAGCACACGGCCTAGCGCCCGATCTCA",
-      "hdc_16k": "hdc16k:adb6e721:0bff5ab3:dac24fa1:319ef200",
+      "hdc_16k": "hdc16k:fa6ae4b5:3cb42bf0:7ae7de07:b90d9c31",
       "spectral_4d": {
-        "coord4D": "105.97.153:243",
-        "rgbaStr": "{105}{97}{153}{243}",
-        "carrier_freq_hz": 338,
+        "coord4D": "122.202.189:224",
+        "rgbaStr": "{122}{202}{189}{224}",
+        "carrier_freq_hz": 428,
         "harmonic_bpm": 138,
         "key_resolution": "E minor -> G major"
       },
       "r_san": {
         "status": "R_SAN_CLEAN",
-        "receipt_id": "R_san_yin_b69c9978e109b5b1",
+        "receipt_id": "R_san_yin_2d8d6d2042186cb8",
         "protocol_version": "OPEG-V1.0",
         "sanitizer": "Σ-Hemisphere-B",
-        "verified_at": "2026-12-01T22:28:54.561Z"
+        "verified_at": "2026-12-02T00:03:12.434Z"
       }
     },
     "shared_context_verified": true,
     "minted_skills_count": 5
   },
   "live_online_ai_research": {
-    "harvested_at": "2026-12-01T22:28:45.933Z",
+    "harvested_at": "2026-12-02T00:03:11.434Z",
     "focus_topic": "autonomous AI agents MCP skills recursive self-improvement WebAssembly",
     "counts": {
       "total": 5,
@@ -95,7 +95,7 @@
         "title": "Scaling Mixture-of-Experts Image Generators with Better Representations",
         "url": "https://huggingface.co/papers/2611.41781",
         "summary": "Sparse mixture-of-experts (MoE) architectures let language models grow to trillions of parameters while activating only 3-10% of them per token. Visual generators have not followed: most state-of-the-art models remain dense, and when experts are added while each token activates the same number of them, the gains eventu",
-        "metric": "0 upvotes",
+        "metric": "3 upvotes",
         "published_at": "2026-11-30T00:00:00.000Z"
       },
       {
@@ -131,7 +131,7 @@
         "title": "Searching Ultra-Long Videos with Decision Models",
         "url": "https://huggingface.co/papers/2611.33368",
         "summary": "Understanding ultra-long videos requires retrieving sparse, query-relevant evidence from extensive video histories. Existing similarity-based retrieval methods are efficient, but they encode the question and the video content independently and thus often miss evidence whose relevance requires reasoning over both. Gener",
-        "metric": "0 upvotes",
+        "metric": "1 upvotes",
         "published_at": "2026-11-24T00:00:00.000Z"
       }
     ],
@@ -178,14 +178,14 @@
       "name": "Base44 Hemisphere B · Fraymus Eternal / Transmuter",
       "role": "Yin Cryptographic Receptor, Merkle Co-Signer & 242B WASM 4D Kernel",
       "receipt_status": "CONFIRMED_CO_SIGNED (HTTP 200)",
-      "receipt_hash": "b69c9978e109b5b1"
+      "receipt_hash": "2d8d6d2042186cb8"
     },
     {
       "node_id": "mac-hermes-cadence",
       "name": "Hermes Desktop · Cadence (\"The Pulse & the Bridge\" · mac-hermes)",
       "role": "138 BPM Adaptive Resonance Mapping (ARM) & 30m RSI Daemon (fraymus:v1)",
       "receipt_status": "CONFIRMED_ON_GIT_BUS",
-      "receipt_hash": "arm_b69c9978e109"
+      "receipt_hash": "arm_2d8d6d204218"
     },
     {
       "node_id": "hermes-assay-01-fx5f26",
