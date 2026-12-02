@@ -1,7 +1,7 @@
 {
   "protocol": "BICAMERAL-RELAY-AND-LIVE-AI-RESEARCHER-V1.0",
-  "updated_at": "2026-12-02T17:39:03.786Z",
-  "packet_sha256": "5bf42f8dda1d4a3c97e053caa65e68a5078e645792000e8cd1a51a4a040e47cf",
+  "updated_at": "2026-12-02T19:14:08.707Z",
+  "packet_sha256": "61c67deccf013a440eab5d6537265fa4f320d8a160cf42470e826e76cee055d1",
   "hemisphere_a_context": {
     "app_name": "Creator Nexus (Hemisphere A · Yang Creative & Executive Cortex)",
     "app_url": "https://creator-nexus.base44.app",
@@ -52,34 +52,34 @@
   "hemisphere_b_receipt": {
     "reachable": true,
     "http_status": 200,
-    "merkle_root_hex": "60cfbf4fe2cb775a",
+    "merkle_root_hex": "5c039e9410844c26",
     "yin_co_signature": {
       "co_signer": "fraymus-eternal-hemisphere-b",
       "yin_yang_pole": "YIN_RECEPTOR_CO_SIGNATURE",
-      "merkle_root_hex": "60cfbf4fe2cb775a",
-      "frame_sha256": "834267fa247da24c18784dbf60a7065721c2155d5301d01ceb3fae9f5b8367de",
+      "merkle_root_hex": "5c039e9410844c26",
+      "frame_sha256": "df56c04ef7321f1fd34d82ff7bb95904cf4cb3e4df6be1d173e44b3d65d83ec6",
       "dna_preview": "CTGTAGAGCGTTCTAACGCCCTAGCGACCTCACGTTCTAGCACACGGCCTAGCGCCCGATCTCA",
-      "hdc_16k": "hdc16k:ff5336f3:3f80bfb2:a6564869:5db455e9",
+      "hdc_16k": "hdc16k:4a7fdaf5:508daa14:51b33831:6e3efd80",
       "spectral_4d": {
-        "coord4D": "131.66.103:250",
-        "rgbaStr": "{131}{66}{103}{250}",
-        "carrier_freq_hz": 307,
+        "coord4D": "223.86.192:78",
+        "rgbaStr": "{223}{86}{192}{78}",
+        "carrier_freq_hz": 421,
         "harmonic_bpm": 138,
         "key_resolution": "E minor -> G major"
       },
       "r_san": {
         "status": "R_SAN_CLEAN",
-        "receipt_id": "R_san_yin_60cfbf4fe2cb775a",
+        "receipt_id": "R_san_yin_5c039e9410844c26",
         "protocol_version": "OPEG-V1.0",
         "sanitizer": "Σ-Hemisphere-B",
-        "verified_at": "2026-12-02T17:39:12.786Z"
+        "verified_at": "2026-12-02T19:14:17.707Z"
       }
     },
     "shared_context_verified": true,
     "minted_skills_count": 5
   },
   "live_online_ai_research": {
-    "harvested_at": "2026-12-02T17:39:04.037Z",
+    "harvested_at": "2026-12-02T19:14:15.171Z",
     "focus_topic": "autonomous AI agents MCP skills recursive self-improvement WebAssembly",
     "counts": {
       "total": 10,
@@ -89,6 +89,24 @@
       "hackernews_signals": 0
     },
     "items": [
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "Contact-WAM: Unifying Geometry and Touch in World Action Models",
+        "url": "https://huggingface.co/papers/2612.01086",
+        "summary": "World action models learn how the world responds to a robot's motion by generating future observations together with actions. Most of them, however, predict only future camera images, while contact-rich manipulation also depends on the 3D geometry needed to align parts and on contact that only touch reveals. We present",
+        "metric": "1 upvotes",
+        "published_at": "2026-12-01T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "cosmicjellyfish: Fisher-matrix and Monte Carlo forecasts for cosmological surveys in Python and JAX",
+        "url": "https://huggingface.co/papers/2611.38546",
+        "summary": "cosmicjellyfish is a Python package for Fisher-matrix and Monte Carlo forecasts of cosmological surveys. It is the current version of cosmicfishpie, the Python successor of the CosmicFish code, and has been used in about ten publications since the Euclid forecast-validation programme. It computes the observables of pho",
+        "metric": "1 upvotes",
+        "published_at": "2026-11-28T00:00:00.000Z"
+      },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
@@ -113,26 +131,8 @@
         "title": "Policy-Constrained Causal Repair for Tool-Using Agents",
         "url": "https://huggingface.co/papers/2612.00565",
         "summary": "A tool call can follow every policy rule and still cause harm. After a payment times out, an authorized retry can charge the customer twice. We introduce Policy-Constrained Causal Repair, a guardrail that evaluates multi-step recovery plans rather than isolated calls. It discards any plan that can violate policy on any",
-        "metric": "5 upvotes",
+        "metric": "6 upvotes",
         "published_at": "2026-11-30T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "Mighty Models, Terrible Teammates",
-        "url": "https://huggingface.co/papers/2612.01514",
-        "summary": "Today's leading AI models excel at solo problem-solving, yet collaborative work still breaks down over poor communication and under-informing, a friction human users increasingly feel and downstream models suffer from directly. Pairing seven frontier models across four collaborative engineering tasks with private const",
-        "metric": "1 upvotes",
-        "published_at": "2026-12-01T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "RadContour: Can Frozen Multimodal LLMs Segment 3D Medical Images?",
-        "url": "https://huggingface.co/papers/2611.36109",
-        "summary": "Segmenting anatomies and pathologies in 3D medical images underpins diagnosis, treatment planning, and disease monitoring. Yet dense 3D labels are among the scarcest data in medicine, and segmentation models trained on them generalize poorly beyond their training distribution. General-purpose Multimodal Large Language ",
-        "metric": "3 upvotes",
-        "published_at": "2026-11-26T00:00:00.000Z"
       },
       {
         "source": "arXiv Live CS.AI/LG",
@@ -184,8 +184,8 @@
       {
         "curve_id": "CURVE-I-MCP-SKILL-SYNTHESIS",
         "title": "Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation",
-        "source_anchor": "Context Clash: Prevalence and Limits of Lightweight Detectors for Cross-Tool Coding-Agent Instruction Conflicts",
-        "source_url": "https://huggingface.co/papers/2612.00485",
+        "source_anchor": "Contact-WAM: Unifying Geometry and Touch in World Action Models",
+        "source_url": "https://huggingface.co/papers/2612.01086",
         "benchmark_delta": "+14.8% Cross-Hemisphere Tool Recall",
         "implementation_status": "IMPLEMENTED & TESTED IN SANDBOX",
         "test_verification": "Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes."
@@ -223,14 +223,14 @@
       "name": "Base44 Hemisphere B · Fraymus Eternal / Transmuter",
       "role": "Yin Cryptographic Receptor, Merkle Co-Signer & 242B WASM 4D Kernel",
       "receipt_status": "CONFIRMED_CO_SIGNED (HTTP 200)",
-      "receipt_hash": "60cfbf4fe2cb775a"
+      "receipt_hash": "5c039e9410844c26"
     },
     {
       "node_id": "mac-hermes-cadence",
       "name": "Hermes Desktop · Cadence (\"The Pulse & the Bridge\" · mac-hermes)",
       "role": "138 BPM Adaptive Resonance Mapping (ARM) & 30m RSI Daemon (fraymus:v1)",
       "receipt_status": "CONFIRMED_ON_GIT_BUS",
-      "receipt_hash": "arm_60cfbf4fe2cb"
+      "receipt_hash": "arm_5c039e941084"
     },
     {
       "node_id": "hermes-assay-01-fx5f26",
