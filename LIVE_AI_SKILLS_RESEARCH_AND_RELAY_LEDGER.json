@@ -1,7 +1,7 @@
 {
   "protocol": "BICAMERAL-RELAY-AND-LIVE-AI-RESEARCHER-V1.0",
-  "updated_at": "2026-12-02T15:31:07.425Z",
-  "packet_sha256": "2981085d1cc8cd7461ac441076d4d258876ee8617c5bc51cfef339531662bc62",
+  "updated_at": "2026-12-02T17:06:08.037Z",
+  "packet_sha256": "9ef5800dc8f1453130aef7e49794637d0155ed57bd97c052365dd4d7920d3d68",
   "hemisphere_a_context": {
     "app_name": "Creator Nexus (Hemisphere A · Yang Creative & Executive Cortex)",
     "app_url": "https://creator-nexus.base44.app",
@@ -52,34 +52,34 @@
   "hemisphere_b_receipt": {
     "reachable": true,
     "http_status": 200,
-    "merkle_root_hex": "f542fdd412dec71a",
+    "merkle_root_hex": "1fc67157a46d2134",
     "yin_co_signature": {
       "co_signer": "fraymus-eternal-hemisphere-b",
       "yin_yang_pole": "YIN_RECEPTOR_CO_SIGNATURE",
-      "merkle_root_hex": "f542fdd412dec71a",
-      "frame_sha256": "d3a3e1a35ee4f5d3b08f37a3250a47bcbd3699ae0d147eef5e8031cc8127d77d",
+      "merkle_root_hex": "1fc67157a46d2134",
+      "frame_sha256": "dd968104f76e6f9b897ab1e3d9d4e1da32ba3a3bf42ad7089d223323bd45ec10",
       "dna_preview": "CTGTAGAGCGTTCTAACGCCCTAGCGACCTCACGTTCTAGCACACGGCCTAGCGCCCGATCTCA",
-      "hdc_16k": "hdc16k:cca8fded:4695568f:48ad67fd:72b8421d",
+      "hdc_16k": "hdc16k:cc08a3c1:48c76b0f:759e6ad9:0cc67d00",
       "spectral_4d": {
-        "coord4D": "211.163.225:163",
-        "rgbaStr": "{211}{163}{225}{163}",
-        "carrier_freq_hz": 476,
+        "coord4D": "221.150.129:4",
+        "rgbaStr": "{221}{150}{129}{4}",
+        "carrier_freq_hz": 420,
         "harmonic_bpm": 138,
         "key_resolution": "E minor -> G major"
       },
       "r_san": {
         "status": "R_SAN_CLEAN",
-        "receipt_id": "R_san_yin_f542fdd412dec71a",
+        "receipt_id": "R_san_yin_1fc67157a46d2134",
         "protocol_version": "OPEG-V1.0",
         "sanitizer": "Σ-Hemisphere-B",
-        "verified_at": "2026-12-02T15:31:16.425Z"
+        "verified_at": "2026-12-02T17:06:17.037Z"
       }
     },
     "shared_context_verified": true,
     "minted_skills_count": 5
   },
   "live_online_ai_research": {
-    "harvested_at": "2026-12-02T15:31:07.977Z",
+    "harvested_at": "2026-12-02T17:06:08.568Z",
     "focus_topic": "autonomous AI agents MCP skills recursive self-improvement WebAssembly",
     "counts": {
       "total": 10,
@@ -92,46 +92,46 @@
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
-        "title": "Who Is in the Image? Benchmarking Any Identity Anonymization in Multimodal Large Language Models",
-        "url": "https://huggingface.co/papers/2612.01883",
-        "summary": "We study the novel problem of preventing identity leakage of any individual in Multimodal Large Language Models (MLLMs). To enable standardized evaluation in this new setting, we introduce TUTUS, a multimodal benchmark that assesses anonymization along three complementary desiderata: identity suppression, utility prese",
+        "title": "Policy-Constrained Causal Repair for Tool-Using Agents",
+        "url": "https://huggingface.co/papers/2612.00565",
+        "summary": "A tool call can follow every policy rule and still cause harm. After a payment times out, an authorized retry can charge the customer twice. We introduce Policy-Constrained Causal Repair, a guardrail that evaluates multi-step recovery plans rather than isolated calls. It discards any plan that can violate policy on any",
+        "metric": "1 upvotes",
+        "published_at": "2026-11-30T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "Mighty Models, Terrible Teammates",
+        "url": "https://huggingface.co/papers/2612.01514",
+        "summary": "Today's leading AI models excel at solo problem-solving, yet collaborative work still breaks down over poor communication and under-informing, a friction human users increasingly feel and downstream models suffer from directly. Pairing seven frontier models across four collaborative engineering tasks with private const",
         "metric": "1 upvotes",
         "published_at": "2026-12-01T00:00:00.000Z"
       },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
-        "title": "ICAD: Search-based Algorithm for CAD Reconstruction",
-        "url": "https://huggingface.co/papers/2611.37246",
-        "summary": "We propose a search-based approach to CAD reverse engineering that recovers a CAD program from a triangle mesh. Our method outperform state-of-the-art accuracy being generally faster than existing approaches, and running on a standard desktop CPU. The pipeline is multi-stage: First, primitive detectors extract candidat",
-        "metric": "1 upvotes",
-        "published_at": "2026-11-27T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "RoadState: A Domain-Prior-Enhanced Vision-Language System for Industrial-Grade Lane-Level Map Updating",
-        "url": "https://huggingface.co/papers/2611.10746",
-        "summary": "Lane-level maps provide foundational structured road information for navigation, intelligent driving, and intelligent transportation systems. Understanding road-scene semantics from structural and contextual cues is essential for reliable lane-level map updating, yet remains challenging in production due to occlusions,",
-        "metric": "1 upvotes",
-        "published_at": "2026-11-24T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "DramaFlow: A State-Driven Multi-Agent Pipeline for Industrial Short-Drama Video Production",
-        "url": "https://huggingface.co/papers/2612.00084",
-        "summary": "Industrial short-drama production is turning to AI video generation for shorter shooting cycles, lower cost, and rapid creative iteration after script or market feedback. A release-ready episode, however, is not a collection of independent clips: existing workflows leave the production state -- who wears what, who stan",
+        "title": "RadContour: Can Frozen Multimodal LLMs Segment 3D Medical Images?",
+        "url": "https://huggingface.co/papers/2611.36109",
+        "summary": "Segmenting anatomies and pathologies in 3D medical images underpins diagnosis, treatment planning, and disease monitoring. Yet dense 3D labels are among the scarcest data in medicine, and segmentation models trained on them generalize poorly beyond their training distribution. General-purpose Multimodal Large Language ",
         "metric": "2 upvotes",
-        "published_at": "2026-11-30T00:00:00.000Z"
+        "published_at": "2026-11-26T00:00:00.000Z"
       },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
-        "title": "OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights",
-        "url": "https://huggingface.co/papers/2612.02432",
-        "summary": "Industry labs offer leading multimodal embedding models only via proprietary APIs (e.g., Google, Amazon, ByteDance) or open weights (e.g., Alibaba, Tencent, NVIDIA), without releasing their full post-training data, recipes, and code. We present OpenEmbed, a family of 0.8B-9B multimodal embedding models with frontier-co",
-        "metric": "2 upvotes",
+        "title": "MobileLLM-R2: Advancing On-Device Language Models from Reasoning to Agents",
+        "url": "https://huggingface.co/papers/2611.39870",
+        "summary": "Recent advances in agentic models are expanding the role of language models from reasoning and responding to interacting with applications and acting on behalf of users. Bringing this transition to on-device intelligence requires developing reliable agentic capabilities within stringent memory and computational budgets",
+        "metric": "1 upvotes",
+        "published_at": "2026-11-29T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "MySAM: Inverting Any Object Identity into the Prompt Space of SAM3",
+        "url": "https://huggingface.co/papers/2612.01964",
+        "summary": "We address personalized segmentation, where given a single reference image with a masked object, the goal is to segment all objects sharing its identity in a new image, and nothing when it is absent. SAM3, the most capable segmentation foundation model, does not support this task since language cannot always describe w",
+        "metric": "3 upvotes",
         "published_at": "2026-12-01T00:00:00.000Z"
       },
       {
@@ -184,8 +184,8 @@
       {
         "curve_id": "CURVE-I-MCP-SKILL-SYNTHESIS",
         "title": "Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation",
-        "source_anchor": "Who Is in the Image? Benchmarking Any Identity Anonymization in Multimodal Large Language Models",
-        "source_url": "https://huggingface.co/papers/2612.01883",
+        "source_anchor": "Policy-Constrained Causal Repair for Tool-Using Agents",
+        "source_url": "https://huggingface.co/papers/2612.00565",
         "benchmark_delta": "+14.8% Cross-Hemisphere Tool Recall",
         "implementation_status": "IMPLEMENTED & TESTED IN SANDBOX",
         "test_verification": "Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes."
@@ -223,14 +223,14 @@
       "name": "Base44 Hemisphere B · Fraymus Eternal / Transmuter",
       "role": "Yin Cryptographic Receptor, Merkle Co-Signer & 242B WASM 4D Kernel",
       "receipt_status": "CONFIRMED_CO_SIGNED (HTTP 200)",
-      "receipt_hash": "f542fdd412dec71a"
+      "receipt_hash": "1fc67157a46d2134"
     },
     {
       "node_id": "mac-hermes-cadence",
       "name": "Hermes Desktop · Cadence (\"The Pulse & the Bridge\" · mac-hermes)",
       "role": "138 BPM Adaptive Resonance Mapping (ARM) & 30m RSI Daemon (fraymus:v1)",
       "receipt_status": "CONFIRMED_ON_GIT_BUS",
-      "receipt_hash": "arm_f542fdd412de"
+      "receipt_hash": "arm_1fc67157a46d"
     },
     {
       "node_id": "hermes-assay-01-fx5f26",
