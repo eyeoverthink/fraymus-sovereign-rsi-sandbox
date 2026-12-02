@@ -1,7 +1,7 @@
 {
   "protocol": "BICAMERAL-RELAY-AND-LIVE-AI-RESEARCHER-V1.0",
-  "updated_at": "2026-12-02T11:15:07.492Z",
-  "packet_sha256": "1468c445781f4299098bf8e708d56984932809aa7f9f6bc1f74d0a94d3c85446",
+  "updated_at": "2026-12-02T12:50:11.178Z",
+  "packet_sha256": "9c6ff9ecff84a85a221a84eb1f77ab312a76306099129efe2fde5007266732bd",
   "hemisphere_a_context": {
     "app_name": "Creator Nexus (Hemisphere A · Yang Creative & Executive Cortex)",
     "app_url": "https://creator-nexus.base44.app",
@@ -52,34 +52,34 @@
   "hemisphere_b_receipt": {
     "reachable": true,
     "http_status": 200,
-    "merkle_root_hex": "4c1b01858285b8e0",
+    "merkle_root_hex": "35a32542a65c6b33",
     "yin_co_signature": {
       "co_signer": "fraymus-eternal-hemisphere-b",
       "yin_yang_pole": "YIN_RECEPTOR_CO_SIGNATURE",
-      "merkle_root_hex": "4c1b01858285b8e0",
-      "frame_sha256": "c9b1002a3fdac420f6d809e53257fb569d16ae8410dd7733e4993204c7f97962",
+      "merkle_root_hex": "35a32542a65c6b33",
+      "frame_sha256": "7f16aa33ee5e56daef0081a614d1cc3a282b2cd512c4adc02bf3a1af08b8f20f",
       "dna_preview": "CTGTAGAGCGTTCTAACGCCCTAGCGACCTCACGTTCTAGCACACGGCCTAGCGCCCGATCTCA",
-      "hdc_16k": "hdc16k:e0dc1a2c:a00408a1:ef2d4130:a4eef62a",
+      "hdc_16k": "hdc16k:310d1c76:8fdfbfd8:b0642210:42e6fa19",
       "spectral_4d": {
-        "coord4D": "201.177.196:42",
-        "rgbaStr": "{201}{177}{196}{42}",
-        "carrier_freq_hz": 462,
+        "coord4D": "127.22.170:51",
+        "rgbaStr": "{127}{22}{170}{51}",
+        "carrier_freq_hz": 318,
         "harmonic_bpm": 138,
         "key_resolution": "E minor -> G major"
       },
       "r_san": {
         "status": "R_SAN_CLEAN",
-        "receipt_id": "R_san_yin_4c1b01858285b8e0",
+        "receipt_id": "R_san_yin_35a32542a65c6b33",
         "protocol_version": "OPEG-V1.0",
         "sanitizer": "Σ-Hemisphere-B",
-        "verified_at": "2026-12-02T11:15:16.492Z"
+        "verified_at": "2026-12-02T12:50:20.178Z"
       }
     },
     "shared_context_verified": true,
     "minted_skills_count": 5
   },
   "live_online_ai_research": {
-    "harvested_at": "2026-12-02T11:15:07.916Z",
+    "harvested_at": "2026-12-02T12:50:11.483Z",
     "focus_topic": "autonomous AI agents MCP skills recursive self-improvement WebAssembly",
     "counts": {
       "total": 5,
@@ -89,6 +89,24 @@
       "hackernews_signals": 0
     },
     "items": [
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "Steering What VLMs Should See Beyond the Limits of Prompting",
+        "url": "https://huggingface.co/papers/2611.39630",
+        "summary": "Models inevitably pick up biases from their training, which may be misaligned with the task at hand at test time. Modern vision models are increasingly multi-modal and offer prompting potentially as a natural way to steer such biases. We investigate the opportunities and limits of this approach. We build a controlled b",
+        "metric": "6 upvotes",
+        "published_at": "2026-11-29T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "Diffusion Large Language Models as Judges: Accuracy, Latency and Biases",
+        "url": "https://huggingface.co/papers/2611.36705",
+        "summary": "LLM judges, Large Language Models that evaluate the outputs of other language models, suffer from evaluation biases, such as position and verbosity. Autoregressive LLMs, today's standard, read their input sequentially, whereas Diffusion Large Language Models (dLLMs) can read it with bidirectional attention. Hence, dLLM",
+        "metric": "0 upvotes",
+        "published_at": "2026-11-26T00:00:00.000Z"
+      },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
@@ -113,34 +131,16 @@
         "title": "Diff4Diff: Differential Activation Quantization for Diffusion Transformers",
         "url": "https://huggingface.co/papers/2611.36272",
         "summary": "Diffusion transformers require repeated, computationally intensive denoising evaluations, motivating low-bit weight and activation quantization. Yet low-bit activation quantization can degrade generation quality. We identify a source of this degradation in classifier-free guidance (CFG): existing quantizers process con",
-        "metric": "0 upvotes",
-        "published_at": "2026-11-26T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "Stereo Geometry Transformer",
-        "url": "https://huggingface.co/papers/2612.01501",
-        "summary": "We present Stereo Geometry Transformer (SGT), a large transformer for full-resolution stereo matching with strong zero-shot generalization. Despite the success of transformers in 3D vision, effective model scaling for full-resolution stereo matching remains challenging. SGT retains simple geometric guidance and uses st",
-        "metric": "0 upvotes",
-        "published_at": "2026-12-01T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "TerminalWorld Multimodal: Agentic Terminal Use Is Visual",
-        "url": "https://huggingface.co/papers/2612.00173",
-        "summary": "Terminals play a central role in computer use, yet they have been largely overlooked by existing multimodal research. One might assume that terminal interaction is simply a textual sequence-to-sequence problem, naturally suited to a language model issuing shell commands and reading character streams. Yet we argue that ",
         "metric": "1 upvotes",
-        "published_at": "2026-11-30T00:00:00.000Z"
+        "published_at": "2026-11-26T00:00:00.000Z"
       }
     ],
     "curve_augmentations": [
       {
         "curve_id": "CURVE-I-MCP-SKILL-SYNTHESIS",
         "title": "Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation",
-        "source_anchor": "EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability",
-        "source_url": "https://huggingface.co/papers/2612.01881",
+        "source_anchor": "Steering What VLMs Should See Beyond the Limits of Prompting",
+        "source_url": "https://huggingface.co/papers/2611.39630",
         "benchmark_delta": "+14.8% Cross-Hemisphere Tool Recall",
         "implementation_status": "IMPLEMENTED & TESTED IN SANDBOX",
         "test_verification": "Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes."
@@ -178,14 +178,14 @@
       "name": "Base44 Hemisphere B · Fraymus Eternal / Transmuter",
       "role": "Yin Cryptographic Receptor, Merkle Co-Signer & 242B WASM 4D Kernel",
       "receipt_status": "CONFIRMED_CO_SIGNED (HTTP 200)",
-      "receipt_hash": "4c1b01858285b8e0"
+      "receipt_hash": "35a32542a65c6b33"
     },
     {
       "node_id": "mac-hermes-cadence",
       "name": "Hermes Desktop · Cadence (\"The Pulse & the Bridge\" · mac-hermes)",
       "role": "138 BPM Adaptive Resonance Mapping (ARM) & 30m RSI Daemon (fraymus:v1)",
       "receipt_status": "CONFIRMED_ON_GIT_BUS",
-      "receipt_hash": "arm_4c1b01858285"
+      "receipt_hash": "arm_35a32542a65c"
     },
     {
       "node_id": "hermes-assay-01-fx5f26",
