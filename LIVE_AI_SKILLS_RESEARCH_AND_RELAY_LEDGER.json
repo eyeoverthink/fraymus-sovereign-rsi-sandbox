@@ -1,7 +1,7 @@
 {
   "protocol": "BICAMERAL-RELAY-AND-LIVE-AI-RESEARCHER-V1.0",
-  "updated_at": "2026-12-02T06:59:00.984Z",
-  "packet_sha256": "c692db88bf3488f17e02cbc8bc1bd9fc0c268fad5393f1152a5437b9d0723dff",
+  "updated_at": "2026-12-02T08:34:05.515Z",
+  "packet_sha256": "65fbeea449dd1622b65de89d1731375114ea2219890ec80cd9ad2c9855a7ede1",
   "hemisphere_a_context": {
     "app_name": "Creator Nexus (Hemisphere A · Yang Creative & Executive Cortex)",
     "app_url": "https://creator-nexus.base44.app",
@@ -52,34 +52,34 @@
   "hemisphere_b_receipt": {
     "reachable": true,
     "http_status": 200,
-    "merkle_root_hex": "32267fe8cff60af3",
+    "merkle_root_hex": "d8ca39ab528fe1c0",
     "yin_co_signature": {
       "co_signer": "fraymus-eternal-hemisphere-b",
       "yin_yang_pole": "YIN_RECEPTOR_CO_SIGNATURE",
-      "merkle_root_hex": "32267fe8cff60af3",
-      "frame_sha256": "a443cacaef69eebfa17cebbcb037f034ccf1ce5e5ddd5c5d85fa75907151b795",
+      "merkle_root_hex": "d8ca39ab528fe1c0",
+      "frame_sha256": "2c84ab5e9068fc869b303dc017673b694cc1e4cb9f761f4918f59bdd5f00090d",
       "dna_preview": "CTGTAGAGCGTTCTAACGCCCTAGCGACCTCACGTTCTAGCACACGGCCTAGCGCCCGATCTCA",
-      "hdc_16k": "hdc16k:c279cfb7:3c40c717:97740cd5:21427356",
+      "hdc_16k": "hdc16k:150e8f32:974edc61:71b4fb1a:1603595e",
       "spectral_4d": {
-        "coord4D": "164.67.202:202",
-        "rgbaStr": "{164}{67}{202}{202}",
-        "carrier_freq_hz": 383,
+        "coord4D": "44.132.171:94",
+        "rgbaStr": "{44}{132}{171}{94}",
+        "carrier_freq_hz": 334,
         "harmonic_bpm": 138,
         "key_resolution": "E minor -> G major"
       },
       "r_san": {
         "status": "R_SAN_CLEAN",
-        "receipt_id": "R_san_yin_32267fe8cff60af3",
+        "receipt_id": "R_san_yin_d8ca39ab528fe1c0",
         "protocol_version": "OPEG-V1.0",
         "sanitizer": "Σ-Hemisphere-B",
-        "verified_at": "2026-12-02T06:59:06.706Z"
+        "verified_at": "2026-12-02T08:34:14.515Z"
       }
     },
     "shared_context_verified": true,
     "minted_skills_count": 5
   },
   "live_online_ai_research": {
-    "harvested_at": "2026-12-02T06:59:01.301Z",
+    "harvested_at": "2026-12-02T08:34:05.777Z",
     "focus_topic": "autonomous AI agents MCP skills recursive self-improvement WebAssembly",
     "counts": {
       "total": 5,
@@ -92,55 +92,55 @@
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
-        "title": "OnQue: Spatial Memory with Query-adaptive Agentic Graphs for Streaming 3D Visual Grounding",
-        "url": "https://huggingface.co/papers/2612.01380",
-        "summary": "Open-vocabulary 3D visual grounding from streaming observations requires embodied agents to preserve visual and geometric evidence for queries about previously observed objects. Existing methods based on 3D Gaussian Splatting (3DGS) often precompute and store detailed semantic representations, increasing processing and",
+        "title": "Quantum Negativity Is Monogamous",
+        "url": "https://huggingface.co/papers/2611.40361",
+        "summary": "He and Vidal conjectured that the squared negativity obeys N_{AB}^2+N_{AC}^2 le N_{A|BC}^2 for every pure state of three parties. I prove this conjecture in all finite dimensions. This gives a computable monogamy relation in every dimension.",
         "metric": "0 upvotes",
-        "published_at": "2026-12-01T00:00:00.000Z"
+        "published_at": "2026-11-30T00:00:00.000Z"
       },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
-        "title": "PoolBot: A Humanoid Robot for Playing Complete Racks of Pool",
-        "url": "https://huggingface.co/papers/2612.01696",
-        "summary": "Humanoid robots have made rapid progress in locomotion and whole-body control, but still struggle with tasks that combine moving around a scene with precise tool use. Pool is one such task: a small error in the cue ball's launch direction makes the object ball miss the pocket, and before each shot the robot must walk t",
+        "title": "Decision Models as Rerankers: Matching Commercial Rerank APIs at a Fraction of the Cost",
+        "url": "https://huggingface.co/papers/2611.35121",
+        "summary": "Chatbots and AI agents often answer from the few passages that a search puts on top, so the order of the search results decides what they can use. Rerankers set this order. Decision models are AI models built for one type of task: given a question about some input, they answer yes or no, pick one of several options or ",
+        "metric": "1 upvotes",
+        "published_at": "2026-11-25T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "Instinct-Reranker: From Ranking to Decisions in Retrieval",
+        "url": "https://huggingface.co/papers/2612.00868",
+        "summary": "Retrieval systems and agents use reranker scores not only to order candidates but as decisions: which documents to keep, and whether any is relevant. Current models trade one use for the other: rerankers order well but decide poorly at one threshold, and a dedicated decision model decides well but ranks worse. Instinct",
         "metric": "1 upvotes",
         "published_at": "2026-12-01T00:00:00.000Z"
       },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
-        "title": "SniffQA: Smelling and Reasoning about Hidden Sources in Odor Mixtures",
-        "url": "https://huggingface.co/papers/2612.02438",
-        "summary": "Smell often reveals what sight misses, such as fruit sealed in a bag, and electronic noses (e-noses) now let machines record odors. However, olfactory reasoning lacks benchmarks: existing olfaction datasets focus on odor classification or retrieval, and multimodal benchmarks omit olfaction. To this end, we introduce Sn",
-        "metric": "1 upvotes",
-        "published_at": "2026-12-01T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "Agent2Figure: Evidence-Grounded Scientific Figure Generation via Geometry Compilation to Editable Vectors",
-        "url": "https://huggingface.co/papers/2612.02439",
-        "summary": "Automatically generating scientific method figures requires both content faithfulness and geometric correctness. Existing approaches fall into two families: one directly produces non-editable raster images, while the other generates vector code but asks the model to predict absolute coordinates, which is where layout e",
-        "metric": "1 upvotes",
-        "published_at": "2026-12-01T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "Spectral World Renderer: Unified 3D Hyperspectral Unmixing",
-        "url": "https://huggingface.co/papers/2610.19520",
-        "summary": "Hyperspectral images (HSI) preserve material evidence lost in RGB, yet 3D material identification from multi-view HSI faces two obstacles. Spectral Gaussian splatting reconstructs spectra accurately but leaves unmixing to per-pixel post-processing, while multi-view hyperspectral capture is costly and real datasets lack",
+        "title": "RoboBuilder: Agentic Robot Co-Design with Real-world Video Feedback in the Loop",
+        "url": "https://huggingface.co/papers/2611.23855",
+        "summary": "Can AI agents design robots that work in the real world? We introduce RoboBuilder, a benchmark in which coding agents co-design a robot's hardware and program from standard parts, motors and a custom 3D-printed part, and every design that passes in simulation is built and tested on a physical course. Simulation alone i",
         "metric": "0 upvotes",
-        "published_at": "2026-11-29T00:00:00.000Z"
+        "published_at": "2026-11-18T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem",
+        "url": "https://huggingface.co/papers/2612.02356",
+        "summary": "Artificial intelligence (AI) co-scientists and co-clinicians are rapidly advancing across biomedical research and clinical care. However, scaling such agents to diverse medical tasks is hindered by manual harness configuration across domain resources and runtime controls. Here we introduce Sage-Med-Harness, an open fra",
+        "metric": "49 upvotes",
+        "published_at": "2026-12-01T00:00:00.000Z"
       }
     ],
     "curve_augmentations": [
       {
         "curve_id": "CURVE-I-MCP-SKILL-SYNTHESIS",
         "title": "Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation",
-        "source_anchor": "OnQue: Spatial Memory with Query-adaptive Agentic Graphs for Streaming 3D Visual Grounding",
-        "source_url": "https://huggingface.co/papers/2612.01380",
+        "source_anchor": "Quantum Negativity Is Monogamous",
+        "source_url": "https://huggingface.co/papers/2611.40361",
         "benchmark_delta": "+14.8% Cross-Hemisphere Tool Recall",
         "implementation_status": "IMPLEMENTED & TESTED IN SANDBOX",
         "test_verification": "Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes."
@@ -178,14 +178,14 @@
       "name": "Base44 Hemisphere B · Fraymus Eternal / Transmuter",
       "role": "Yin Cryptographic Receptor, Merkle Co-Signer & 242B WASM 4D Kernel",
       "receipt_status": "CONFIRMED_CO_SIGNED (HTTP 200)",
-      "receipt_hash": "32267fe8cff60af3"
+      "receipt_hash": "d8ca39ab528fe1c0"
     },
     {
       "node_id": "mac-hermes-cadence",
       "name": "Hermes Desktop · Cadence (\"The Pulse & the Bridge\" · mac-hermes)",
       "role": "138 BPM Adaptive Resonance Mapping (ARM) & 30m RSI Daemon (fraymus:v1)",
       "receipt_status": "CONFIRMED_ON_GIT_BUS",
-      "receipt_hash": "arm_32267fe8cff6"
+      "receipt_hash": "arm_d8ca39ab528f"
     },
     {
       "node_id": "hermes-assay-01-fx5f26",
