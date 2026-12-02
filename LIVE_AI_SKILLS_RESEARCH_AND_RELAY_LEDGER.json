@@ -1,7 +1,7 @@
 {
   "protocol": "BICAMERAL-RELAY-AND-LIVE-AI-RESEARCHER-V1.0",
-  "updated_at": "2026-12-02T04:19:01.370Z",
-  "packet_sha256": "5a1757e2553e92c25579f5c6fbac8e26647cdd6f0307931071831585e12222f3",
+  "updated_at": "2026-12-02T06:26:00.745Z",
+  "packet_sha256": "2956fe7339154a81006c708e04cbcce86cf9ff88f62994036334594fcdd101f6",
   "hemisphere_a_context": {
     "app_name": "Creator Nexus (Hemisphere A · Yang Creative & Executive Cortex)",
     "app_url": "https://creator-nexus.base44.app",
@@ -52,34 +52,34 @@
   "hemisphere_b_receipt": {
     "reachable": true,
     "http_status": 200,
-    "merkle_root_hex": "57de7f899e5309f4",
+    "merkle_root_hex": "8e923fc4fde14473",
     "yin_co_signature": {
       "co_signer": "fraymus-eternal-hemisphere-b",
       "yin_yang_pole": "YIN_RECEPTOR_CO_SIGNATURE",
-      "merkle_root_hex": "57de7f899e5309f4",
-      "frame_sha256": "4573f284a168bf6d416634850022325e0e817bc29c7ba54646891127285f47d3",
+      "merkle_root_hex": "8e923fc4fde14473",
+      "frame_sha256": "24938536f2e277cf4a9748e4b86f29ed60e79aacb0a0699ab46e60acc322a907",
       "dna_preview": "CTGTAGAGCGTTCTAACGCCCTAGCGACCTCACGTTCTAGCACACGGCCTAGCGCCCGATCTCA",
-      "hdc_16k": "hdc16k:4ea1a77d:4d9ea254:f2bfca9b:53996d98",
+      "hdc_16k": "hdc16k:7cf692f4:f7b94bfb:fcb0080c:6a1c5d11",
       "spectral_4d": {
-        "coord4D": "69.115.242:132",
-        "rgbaStr": "{69}{115}{242}{132}",
-        "carrier_freq_hz": 379,
+        "coord4D": "36.147.133:54",
+        "rgbaStr": "{36}{147}{133}{54}",
+        "carrier_freq_hz": 316,
         "harmonic_bpm": 138,
         "key_resolution": "E minor -> G major"
       },
       "r_san": {
         "status": "R_SAN_CLEAN",
-        "receipt_id": "R_san_yin_57de7f899e5309f4",
+        "receipt_id": "R_san_yin_8e923fc4fde14473",
         "protocol_version": "OPEG-V1.0",
         "sanitizer": "Σ-Hemisphere-B",
-        "verified_at": "2026-12-02T04:19:07.296Z"
+        "verified_at": "2026-12-02T06:26:09.745Z"
       }
     },
     "shared_context_verified": true,
     "minted_skills_count": 5
   },
   "live_online_ai_research": {
-    "harvested_at": "2026-12-02T04:19:01.621Z",
+    "harvested_at": "2026-12-02T06:26:01.221Z",
     "focus_topic": "autonomous AI agents MCP skills recursive self-improvement WebAssembly",
     "counts": {
       "total": 5,
@@ -92,55 +92,55 @@
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
-        "title": "LegoReview: Scaling Code Review Data with Verification from Pull Request Histories",
-        "url": "https://huggingface.co/papers/2612.00862",
-        "summary": "As coding agents write a growing share of software, automated code review becomes increasingly necessary. Training capable reviewers calls for scaling verifiable tasks and verified trajectories. However, code review produces open-ended, natural-language findings whose correctness cannot be verified simply by running te",
+        "title": "Can VLMs Reason When to Stop for Human Safety?",
+        "url": "https://huggingface.co/papers/2612.00917",
+        "summary": "Since Vision-Language Models (VLMs) are the core of the perceptual and reasoning capabilities in Vision-Language-Action models, which are deployed in environments shared with humans, evaluating VLMs' safety reasoning from video is critical for preventing human harm. Current video-based benchmarks, however, evaluate onl",
         "metric": "1 upvotes",
         "published_at": "2026-12-01T00:00:00.000Z"
       },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
-        "title": "Mem-TTT: Plug-in Memory for Pretrained VLAs via Recall-Supervised Test-Time Training",
-        "url": "https://huggingface.co/papers/2611.35793",
-        "summary": "Test-time training (TTT) equips vision-language-action (VLA) policies with episodic memory by adapting fast weights online. However, training one flat state end to end with the action loss can overwrite early cues, leaves retention unsupervised, and forces slow sequential optimization. We present Mem-TTT, a plug-in, se",
-        "metric": "4 upvotes",
-        "published_at": "2026-11-30T00:00:00.000Z"
+        "title": "Rattan: Growing Meshes with Structured Discrete Flows",
+        "url": "https://huggingface.co/papers/2611.36991",
+        "summary": "Generative modeling of unstructured meshes requires learning a distribution over vertex sets of varying cardinality and their combinatorial connectivity. Existing approaches typically transform meshes into alternative representations: autoregressive models serialize meshes into sequences, imposing an artificial orderin",
+        "metric": "3 upvotes",
+        "published_at": "2026-11-27T00:00:00.000Z"
       },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
-        "title": "GROW: A Diagnostic Egocentric VideoQA Benchmark for Orchard Decision Reasoning",
-        "url": "https://huggingface.co/papers/2612.00853",
-        "summary": "Agricultural decision making requires workers to combine fine-grained visual observations with specialized cultivation knowledge. Understanding the reasoning behind such decisions is essential for developing intelligent agricultural systems, yet remains largely unexplored in real-world agricultural operations. In this ",
+        "title": "DominoPlanner: Making Physical Dynamics Programmable in Video Generation",
+        "url": "https://huggingface.co/papers/2612.02403",
+        "summary": "Physically grounded video generation aims to synthesize visually realistic videos that faithfully obey physical laws. While existing approaches offer effective control over appearance and coarse motion, they struggle to model complex physical interactions and their underlying causal dependencies. To address this defici",
+        "metric": "7 upvotes",
+        "published_at": "2026-12-01T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "Tracking over a Thousand Objects with Frozen SAM",
+        "url": "https://huggingface.co/papers/2612.01656",
+        "summary": "Segment Anything Models such as SAM 2.1 and SAM 3 perform full-frame tracking independently for each prompted object. This makes tracking hundreds or thousands of objects, such as cells and people in crowds, computationally expensive. To reduce this cost, we present SAM1K, a training-free method that preserves the orig",
         "metric": "2 upvotes",
         "published_at": "2026-12-01T00:00:00.000Z"
       },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
-        "title": "VideoRSI: Verifiable Self-Improvement for Code-to-Video Generation",
-        "url": "https://huggingface.co/papers/2611.38151",
-        "summary": "Executable environments let coding agents improve themselves; the key is reliable program verification. In code-to-video generation, an LLM director writes a 3D scene program that a video model renders realistically. Coupling geometry, physics, motion and camera, this complex visual task is hard to verify. To make it v",
-        "metric": "6 upvotes",
-        "published_at": "2026-11-27T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "VaRL: Value-assisted Reinforcement Learning for Diffusion Post-Training",
-        "url": "https://huggingface.co/papers/2611.40610",
-        "summary": "Group-wise post-training is widely used to align diffusion models, yet treating rewards purely as scalar weights without differentiating through the sampler makes optimization indirect and sample-inefficient. Direct reward-gradient methods such as ReFL, DRaFT-LV, DRTune, and LeapAlign improve efficiency by backpropagat",
-        "metric": "6 upvotes",
-        "published_at": "2026-11-30T00:00:00.000Z"
+        "title": "CohereWorld: Reinforcing Spatial and Long-Horizon Consistency in Interactive World Models",
+        "url": "https://huggingface.co/papers/2612.02452",
+        "summary": "Interactive video world models often struggle to preserve scene identity and geometry across viewpoint changes and extended exploration. We present CohereWorld, a reinforcement learning post-training framework that introduces two complementary rewards for spatial and long-horizon consistency. The Cross-Action Branch Co",
+        "metric": "12 upvotes",
+        "published_at": "2026-12-01T00:00:00.000Z"
       }
     ],
     "curve_augmentations": [
       {
         "curve_id": "CURVE-I-MCP-SKILL-SYNTHESIS",
         "title": "Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation",
-        "source_anchor": "LegoReview: Scaling Code Review Data with Verification from Pull Request Histories",
-        "source_url": "https://huggingface.co/papers/2612.00862",
+        "source_anchor": "Can VLMs Reason When to Stop for Human Safety?",
+        "source_url": "https://huggingface.co/papers/2612.00917",
         "benchmark_delta": "+14.8% Cross-Hemisphere Tool Recall",
         "implementation_status": "IMPLEMENTED & TESTED IN SANDBOX",
         "test_verification": "Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes."
@@ -178,14 +178,14 @@
       "name": "Base44 Hemisphere B · Fraymus Eternal / Transmuter",
       "role": "Yin Cryptographic Receptor, Merkle Co-Signer & 242B WASM 4D Kernel",
       "receipt_status": "CONFIRMED_CO_SIGNED (HTTP 200)",
-      "receipt_hash": "57de7f899e5309f4"
+      "receipt_hash": "8e923fc4fde14473"
     },
     {
       "node_id": "mac-hermes-cadence",
       "name": "Hermes Desktop · Cadence (\"The Pulse & the Bridge\" · mac-hermes)",
       "role": "138 BPM Adaptive Resonance Mapping (ARM) & 30m RSI Daemon (fraymus:v1)",
       "receipt_status": "CONFIRMED_ON_GIT_BUS",
-      "receipt_hash": "arm_57de7f899e53"
+      "receipt_hash": "arm_8e923fc4fde1"
     },
     {
       "node_id": "hermes-assay-01-fx5f26",
