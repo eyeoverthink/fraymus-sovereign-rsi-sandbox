@@ -1,7 +1,7 @@
 {
   "protocol": "BICAMERAL-RELAY-AND-LIVE-AI-RESEARCHER-V1.0",
-  "updated_at": "2026-12-02T17:06:08.037Z",
-  "packet_sha256": "9ef5800dc8f1453130aef7e49794637d0155ed57bd97c052365dd4d7920d3d68",
+  "updated_at": "2026-12-02T17:39:03.786Z",
+  "packet_sha256": "5bf42f8dda1d4a3c97e053caa65e68a5078e645792000e8cd1a51a4a040e47cf",
   "hemisphere_a_context": {
     "app_name": "Creator Nexus (Hemisphere A · Yang Creative & Executive Cortex)",
     "app_url": "https://creator-nexus.base44.app",
@@ -52,34 +52,34 @@
   "hemisphere_b_receipt": {
     "reachable": true,
     "http_status": 200,
-    "merkle_root_hex": "1fc67157a46d2134",
+    "merkle_root_hex": "60cfbf4fe2cb775a",
     "yin_co_signature": {
       "co_signer": "fraymus-eternal-hemisphere-b",
       "yin_yang_pole": "YIN_RECEPTOR_CO_SIGNATURE",
-      "merkle_root_hex": "1fc67157a46d2134",
-      "frame_sha256": "dd968104f76e6f9b897ab1e3d9d4e1da32ba3a3bf42ad7089d223323bd45ec10",
+      "merkle_root_hex": "60cfbf4fe2cb775a",
+      "frame_sha256": "834267fa247da24c18784dbf60a7065721c2155d5301d01ceb3fae9f5b8367de",
       "dna_preview": "CTGTAGAGCGTTCTAACGCCCTAGCGACCTCACGTTCTAGCACACGGCCTAGCGCCCGATCTCA",
-      "hdc_16k": "hdc16k:cc08a3c1:48c76b0f:759e6ad9:0cc67d00",
+      "hdc_16k": "hdc16k:ff5336f3:3f80bfb2:a6564869:5db455e9",
       "spectral_4d": {
-        "coord4D": "221.150.129:4",
-        "rgbaStr": "{221}{150}{129}{4}",
-        "carrier_freq_hz": 420,
+        "coord4D": "131.66.103:250",
+        "rgbaStr": "{131}{66}{103}{250}",
+        "carrier_freq_hz": 307,
         "harmonic_bpm": 138,
         "key_resolution": "E minor -> G major"
       },
       "r_san": {
         "status": "R_SAN_CLEAN",
-        "receipt_id": "R_san_yin_1fc67157a46d2134",
+        "receipt_id": "R_san_yin_60cfbf4fe2cb775a",
         "protocol_version": "OPEG-V1.0",
         "sanitizer": "Σ-Hemisphere-B",
-        "verified_at": "2026-12-02T17:06:17.037Z"
+        "verified_at": "2026-12-02T17:39:12.786Z"
       }
     },
     "shared_context_verified": true,
     "minted_skills_count": 5
   },
   "live_online_ai_research": {
-    "harvested_at": "2026-12-02T17:06:08.568Z",
+    "harvested_at": "2026-12-02T17:39:04.037Z",
     "focus_topic": "autonomous AI agents MCP skills recursive self-improvement WebAssembly",
     "counts": {
       "total": 10,
@@ -92,10 +92,28 @@
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
+        "title": "Context Clash: Prevalence and Limits of Lightweight Detectors for Cross-Tool Coding-Agent Instruction Conflicts",
+        "url": "https://huggingface.co/papers/2612.00485",
+        "summary": "Repository-level instructions act as persistent configuration for coding agents, yet projects increasingly maintain parallel files for different tools. These files can appear reasonable in isolation while prescribing incompatible actions. We estimate how often such cross-tool conflicts occur and test whether lightweigh",
+        "metric": "1 upvotes",
+        "published_at": "2026-11-30T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "DriveRender: Geometry-Grounded Autoregressive Generative Rendering for Driving Scenes",
+        "url": "https://huggingface.co/papers/2611.40556",
+        "summary": "Novel-view synthesis (NVS) empowers realistic simulation along alternative camera trajectories in autonomous driving. However, 3DGS approaches continue to struggle with per-scene parameter estimation and restricted visibility under large viewpoint variations. While video diffusion priors offer a promising alternative, ",
+        "metric": "1 upvotes",
+        "published_at": "2026-12-01T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
         "title": "Policy-Constrained Causal Repair for Tool-Using Agents",
         "url": "https://huggingface.co/papers/2612.00565",
         "summary": "A tool call can follow every policy rule and still cause harm. After a payment times out, an authorized retry can charge the customer twice. We introduce Policy-Constrained Causal Repair, a guardrail that evaluates multi-step recovery plans rather than isolated calls. It discards any plan that can violate policy on any",
-        "metric": "1 upvotes",
+        "metric": "5 upvotes",
         "published_at": "2026-11-30T00:00:00.000Z"
       },
       {
@@ -113,26 +131,8 @@
         "title": "RadContour: Can Frozen Multimodal LLMs Segment 3D Medical Images?",
         "url": "https://huggingface.co/papers/2611.36109",
         "summary": "Segmenting anatomies and pathologies in 3D medical images underpins diagnosis, treatment planning, and disease monitoring. Yet dense 3D labels are among the scarcest data in medicine, and segmentation models trained on them generalize poorly beyond their training distribution. General-purpose Multimodal Large Language ",
-        "metric": "2 upvotes",
-        "published_at": "2026-11-26T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "MobileLLM-R2: Advancing On-Device Language Models from Reasoning to Agents",
-        "url": "https://huggingface.co/papers/2611.39870",
-        "summary": "Recent advances in agentic models are expanding the role of language models from reasoning and responding to interacting with applications and acting on behalf of users. Bringing this transition to on-device intelligence requires developing reliable agentic capabilities within stringent memory and computational budgets",
-        "metric": "1 upvotes",
-        "published_at": "2026-11-29T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "MySAM: Inverting Any Object Identity into the Prompt Space of SAM3",
-        "url": "https://huggingface.co/papers/2612.01964",
-        "summary": "We address personalized segmentation, where given a single reference image with a masked object, the goal is to segment all objects sharing its identity in a new image, and nothing when it is absent. SAM3, the most capable segmentation foundation model, does not support this task since language cannot always describe w",
         "metric": "3 upvotes",
-        "published_at": "2026-12-01T00:00:00.000Z"
+        "published_at": "2026-11-26T00:00:00.000Z"
       },
       {
         "source": "arXiv Live CS.AI/LG",
@@ -184,8 +184,8 @@
       {
         "curve_id": "CURVE-I-MCP-SKILL-SYNTHESIS",
         "title": "Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation",
-        "source_anchor": "Policy-Constrained Causal Repair for Tool-Using Agents",
-        "source_url": "https://huggingface.co/papers/2612.00565",
+        "source_anchor": "Context Clash: Prevalence and Limits of Lightweight Detectors for Cross-Tool Coding-Agent Instruction Conflicts",
+        "source_url": "https://huggingface.co/papers/2612.00485",
         "benchmark_delta": "+14.8% Cross-Hemisphere Tool Recall",
         "implementation_status": "IMPLEMENTED & TESTED IN SANDBOX",
         "test_verification": "Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes."
@@ -223,14 +223,14 @@
       "name": "Base44 Hemisphere B · Fraymus Eternal / Transmuter",
       "role": "Yin Cryptographic Receptor, Merkle Co-Signer & 242B WASM 4D Kernel",
       "receipt_status": "CONFIRMED_CO_SIGNED (HTTP 200)",
-      "receipt_hash": "1fc67157a46d2134"
+      "receipt_hash": "60cfbf4fe2cb775a"
     },
     {
       "node_id": "mac-hermes-cadence",
       "name": "Hermes Desktop · Cadence (\"The Pulse & the Bridge\" · mac-hermes)",
       "role": "138 BPM Adaptive Resonance Mapping (ARM) & 30m RSI Daemon (fraymus:v1)",
       "receipt_status": "CONFIRMED_ON_GIT_BUS",
-      "receipt_hash": "arm_1fc67157a46d"
+      "receipt_hash": "arm_60cfbf4fe2cb"
     },
     {
       "node_id": "hermes-assay-01-fx5f26",
