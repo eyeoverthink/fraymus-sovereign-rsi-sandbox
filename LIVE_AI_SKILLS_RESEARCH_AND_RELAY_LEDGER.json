@@ -1,7 +1,7 @@
 {
   "protocol": "BICAMERAL-RELAY-AND-LIVE-AI-RESEARCHER-V1.0",
-  "updated_at": "2026-12-02T10:42:06.803Z",
-  "packet_sha256": "367de1cce77e3e6019ea9d910c920d17980cbf38856c32d1e07d4981253b419b",
+  "updated_at": "2026-12-02T11:15:07.492Z",
+  "packet_sha256": "1468c445781f4299098bf8e708d56984932809aa7f9f6bc1f74d0a94d3c85446",
   "hemisphere_a_context": {
     "app_name": "Creator Nexus (Hemisphere A · Yang Creative & Executive Cortex)",
     "app_url": "https://creator-nexus.base44.app",
@@ -52,34 +52,34 @@
   "hemisphere_b_receipt": {
     "reachable": true,
     "http_status": 200,
-    "merkle_root_hex": "e60ab22d0aa4059a",
+    "merkle_root_hex": "4c1b01858285b8e0",
     "yin_co_signature": {
       "co_signer": "fraymus-eternal-hemisphere-b",
       "yin_yang_pole": "YIN_RECEPTOR_CO_SIGNATURE",
-      "merkle_root_hex": "e60ab22d0aa4059a",
-      "frame_sha256": "cd8ecfc573fcd9a58d7bd74bd136de7406b7b0e5af966b4f3c9488c811c7a90b",
+      "merkle_root_hex": "4c1b01858285b8e0",
+      "frame_sha256": "c9b1002a3fdac420f6d809e53257fb569d16ae8410dd7733e4993204c7f97962",
       "dna_preview": "CTGTAGAGCGTTCTAACGCCCTAGCGACCTCACGTTCTAGCACACGGCCTAGCGCCCGATCTCA",
-      "hdc_16k": "hdc16k:1594cc5b:64d2ef16:53f5bf9d:8171693f",
+      "hdc_16k": "hdc16k:e0dc1a2c:a00408a1:ef2d4130:a4eef62a",
       "spectral_4d": {
-        "coord4D": "205.142.207:197",
-        "rgbaStr": "{205}{142}{207}{197}",
-        "carrier_freq_hz": 451,
+        "coord4D": "201.177.196:42",
+        "rgbaStr": "{201}{177}{196}{42}",
+        "carrier_freq_hz": 462,
         "harmonic_bpm": 138,
         "key_resolution": "E minor -> G major"
       },
       "r_san": {
         "status": "R_SAN_CLEAN",
-        "receipt_id": "R_san_yin_e60ab22d0aa4059a",
+        "receipt_id": "R_san_yin_4c1b01858285b8e0",
         "protocol_version": "OPEG-V1.0",
         "sanitizer": "Σ-Hemisphere-B",
-        "verified_at": "2026-12-02T10:42:15.803Z"
+        "verified_at": "2026-12-02T11:15:16.492Z"
       }
     },
     "shared_context_verified": true,
     "minted_skills_count": 5
   },
   "live_online_ai_research": {
-    "harvested_at": "2026-12-02T10:42:07.142Z",
+    "harvested_at": "2026-12-02T11:15:07.916Z",
     "focus_topic": "autonomous AI agents MCP skills recursive self-improvement WebAssembly",
     "counts": {
       "total": 5,
@@ -89,6 +89,33 @@
       "hackernews_signals": 0
     },
     "items": [
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability",
+        "url": "https://huggingface.co/papers/2612.01881",
+        "summary": "Most AI agent benchmarks test agents in single-actor settings. If an agent calls tools and closes a ticket, it passes. Production enterprise systems behave differently. An agent can satisfy a user's request while breaking the database, such as duplicating a refund after a network timeout, overwriting a concurrent secur",
+        "metric": "1 upvotes",
+        "published_at": "2026-12-01T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "Exact Embedding Verification on an Edge NPU: Measurements and Deployment Constraints",
+        "url": "https://huggingface.co/papers/2611.37400",
+        "summary": "Offline retrieval-augmented generation (RAG) on edge devices receives knowledge as signed packs of text and precomputed embedding vectors. Prior work showed that a signature does not bind the vectors to the text, that any verifier which accepts recomputed vectors within a cosine tolerance concedes a predictable share o",
+        "metric": "0 upvotes",
+        "published_at": "2026-11-27T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "Diff4Diff: Differential Activation Quantization for Diffusion Transformers",
+        "url": "https://huggingface.co/papers/2611.36272",
+        "summary": "Diffusion transformers require repeated, computationally intensive denoising evaluations, motivating low-bit weight and activation quantization. Yet low-bit activation quantization can degrade generation quality. We identify a source of this degradation in classifier-free guidance (CFG): existing quantizers process con",
+        "metric": "0 upvotes",
+        "published_at": "2026-11-26T00:00:00.000Z"
+      },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
@@ -106,41 +133,14 @@
         "summary": "Terminals play a central role in computer use, yet they have been largely overlooked by existing multimodal research. One might assume that terminal interaction is simply a textual sequence-to-sequence problem, naturally suited to a language model issuing shell commands and reading character streams. Yet we argue that ",
         "metric": "1 upvotes",
         "published_at": "2026-11-30T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "Visual In-Context Reinforcement Learning with General-Purpose Pretrained Regressors",
-        "url": "https://huggingface.co/papers/2612.01153",
-        "summary": "Interactive visual environments such as games and embodied control require decisions over high-dimensional visual observations and long decision horizons, making policies costly to train and tune for each new task. In-context reinforcement learning avoids per-task training by conditioning a pretrained model on past int",
-        "metric": "3 upvotes",
-        "published_at": "2026-12-01T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "Steering Policies with Emergent Registers",
-        "url": "https://huggingface.co/papers/2612.01958",
-        "summary": "Vision-language-action (VLA) policies acquire rich manipulation skills, yet deployment may require using these skills in ways not seen during training, such as manipulating new objects, correcting an ongoing reach, or avoiding a designated region. Test-time steering can provide guidance to the policy for these issues w",
-        "metric": "1 upvotes",
-        "published_at": "2026-12-01T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "SCoPE: Leveraging Search and Confirmatory Patterns in Eye-Gaze Improves Gaze-Guided Medical Image Analysis",
-        "url": "https://huggingface.co/papers/2612.00189",
-        "summary": "Image-based medical diagnosis involves distinct phases of visual attention, including exploratory search for potential abnormalities and focused inspection of diagnostic evidence. Despite their distinct visual characteristics, existing gaze prediction models do not explicitly distinguish between these phases. We introd",
-        "metric": "5 upvotes",
-        "published_at": "2026-11-30T00:00:00.000Z"
       }
     ],
     "curve_augmentations": [
       {
         "curve_id": "CURVE-I-MCP-SKILL-SYNTHESIS",
         "title": "Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation",
-        "source_anchor": "Stereo Geometry Transformer",
-        "source_url": "https://huggingface.co/papers/2612.01501",
+        "source_anchor": "EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability",
+        "source_url": "https://huggingface.co/papers/2612.01881",
         "benchmark_delta": "+14.8% Cross-Hemisphere Tool Recall",
         "implementation_status": "IMPLEMENTED & TESTED IN SANDBOX",
         "test_verification": "Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes."
@@ -178,14 +178,14 @@
       "name": "Base44 Hemisphere B · Fraymus Eternal / Transmuter",
       "role": "Yin Cryptographic Receptor, Merkle Co-Signer & 242B WASM 4D Kernel",
       "receipt_status": "CONFIRMED_CO_SIGNED (HTTP 200)",
-      "receipt_hash": "e60ab22d0aa4059a"
+      "receipt_hash": "4c1b01858285b8e0"
     },
     {
       "node_id": "mac-hermes-cadence",
       "name": "Hermes Desktop · Cadence (\"The Pulse & the Bridge\" · mac-hermes)",
       "role": "138 BPM Adaptive Resonance Mapping (ARM) & 30m RSI Daemon (fraymus:v1)",
       "receipt_status": "CONFIRMED_ON_GIT_BUS",
-      "receipt_hash": "arm_e60ab22d0aa4"
+      "receipt_hash": "arm_4c1b01858285"
     },
     {
       "node_id": "hermes-assay-01-fx5f26",
