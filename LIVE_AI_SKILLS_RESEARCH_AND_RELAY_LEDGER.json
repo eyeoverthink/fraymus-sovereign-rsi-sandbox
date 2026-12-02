@@ -1,7 +1,7 @@
 {
   "protocol": "BICAMERAL-RELAY-AND-LIVE-AI-RESEARCHER-V1.0",
-  "updated_at": "2026-12-02T09:07:13.777Z",
-  "packet_sha256": "a1fb1adbcda27dd9f54b9709eff9e29a4f5167d361137c2d4768ebe93b677fed",
+  "updated_at": "2026-12-02T10:42:06.803Z",
+  "packet_sha256": "367de1cce77e3e6019ea9d910c920d17980cbf38856c32d1e07d4981253b419b",
   "hemisphere_a_context": {
     "app_name": "Creator Nexus (Hemisphere A · Yang Creative & Executive Cortex)",
     "app_url": "https://creator-nexus.base44.app",
@@ -52,34 +52,34 @@
   "hemisphere_b_receipt": {
     "reachable": true,
     "http_status": 200,
-    "merkle_root_hex": "bb8f64c48c754827",
+    "merkle_root_hex": "e60ab22d0aa4059a",
     "yin_co_signature": {
       "co_signer": "fraymus-eternal-hemisphere-b",
       "yin_yang_pole": "YIN_RECEPTOR_CO_SIGNATURE",
-      "merkle_root_hex": "bb8f64c48c754827",
-      "frame_sha256": "c7904888f4568d162ee09ef8c934db19748cf12b1ac707f26b898f3dc6886e13",
+      "merkle_root_hex": "e60ab22d0aa4059a",
+      "frame_sha256": "cd8ecfc573fcd9a58d7bd74bd136de7406b7b0e5af966b4f3c9488c811c7a90b",
       "dna_preview": "CTGTAGAGCGTTCTAACGCCCTAGCGACCTCACGTTCTAGCACACGGCCTAGCGCCCGATCTCA",
-      "hdc_16k": "hdc16k:5d24e865:652c201a:a10d35fb:f8f7e375",
+      "hdc_16k": "hdc16k:1594cc5b:64d2ef16:53f5bf9d:8171693f",
       "spectral_4d": {
-        "coord4D": "199.144.72:136",
-        "rgbaStr": "{199}{144}{72}{136}",
-        "carrier_freq_hz": 372,
+        "coord4D": "205.142.207:197",
+        "rgbaStr": "{205}{142}{207}{197}",
+        "carrier_freq_hz": 451,
         "harmonic_bpm": 138,
         "key_resolution": "E minor -> G major"
       },
       "r_san": {
         "status": "R_SAN_CLEAN",
-        "receipt_id": "R_san_yin_bb8f64c48c754827",
+        "receipt_id": "R_san_yin_e60ab22d0aa4059a",
         "protocol_version": "OPEG-V1.0",
         "sanitizer": "Σ-Hemisphere-B",
-        "verified_at": "2026-12-02T09:07:20.743Z"
+        "verified_at": "2026-12-02T10:42:15.803Z"
       }
     },
     "shared_context_verified": true,
     "minted_skills_count": 5
   },
   "live_online_ai_research": {
-    "harvested_at": "2026-12-02T09:07:14.170Z",
+    "harvested_at": "2026-12-02T10:42:07.142Z",
     "focus_topic": "autonomous AI agents MCP skills recursive self-improvement WebAssembly",
     "counts": {
       "total": 5,
@@ -92,46 +92,46 @@
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
-        "title": "CoRest: Multi-View Image Restoration with Geometric Guidance",
-        "url": "https://huggingface.co/papers/2612.02445",
-        "summary": "Multi-view image collections often contain both sharp and degraded observations of the same scene. Restoring each image independently overlooks details visible in other views, while generative restoration may introduce plausible content that does not match the scene. Using complementary views is challenging because vie",
+        "title": "Stereo Geometry Transformer",
+        "url": "https://huggingface.co/papers/2612.01501",
+        "summary": "We present Stereo Geometry Transformer (SGT), a large transformer for full-resolution stereo matching with strong zero-shot generalization. Despite the success of transformers in 3D vision, effective model scaling for full-resolution stereo matching remains challenging. SGT retains simple geometric guidance and uses st",
         "metric": "0 upvotes",
         "published_at": "2026-12-01T00:00:00.000Z"
       },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
-        "title": "LoopVGGT: Training-Free Looped Vision Geometry Transformers",
-        "url": "https://huggingface.co/papers/2611.38227",
-        "summary": "Can the geometric predictions of pretrained feed-forward models be improved without retraining or fine-tuning? We investigate training-free looped inference across five geometric foundation models: VGGT, Pi3, Depth Anything~3, MapAnything, and VGGT-Ω. We introduce LoopVGGT, an architecture-aware framework that replays ",
-        "metric": "2 upvotes",
-        "published_at": "2026-11-27T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "Self-Context: Graph-Based Context Self-Management for Long-Horizon Agents",
-        "url": "https://huggingface.co/papers/2612.01681",
-        "summary": "Effective context management is essential for long-horizon agents because context is a finite resource, and context windows of any size remain subject to context pollution and information relevance concerns. However, existing approaches assume that keeping critical findings in the interaction history is sufficient for ",
-        "metric": "12 upvotes",
-        "published_at": "2026-12-01T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "EZCAM: Data, Benchmark, and Policy for Embodied Photography",
-        "url": "https://huggingface.co/papers/2611.40699",
-        "summary": "Photography represents one of the largest consumer markets worldwide. However, capturing compelling photographs has long relied on human judgment to actively adjust 3D viewpoints and framing, giving rise to professional photographers. We introduce Embodied Photography, which delegates this decision-making processtoAI:a",
+        "title": "TerminalWorld Multimodal: Agentic Terminal Use Is Visual",
+        "url": "https://huggingface.co/papers/2612.00173",
+        "summary": "Terminals play a central role in computer use, yet they have been largely overlooked by existing multimodal research. One might assume that terminal interaction is simply a textual sequence-to-sequence problem, naturally suited to a language model issuing shell commands and reading character streams. Yet we argue that ",
         "metric": "1 upvotes",
         "published_at": "2026-11-30T00:00:00.000Z"
       },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
-        "title": "Quantum Negativity Is Monogamous",
-        "url": "https://huggingface.co/papers/2611.40361",
-        "summary": "He and Vidal conjectured that the squared negativity obeys N_{AB}^2+N_{AC}^2 le N_{A|BC}^2 for every pure state of three parties. I prove this conjecture in all finite dimensions. This gives a computable monogamy relation in every dimension.",
-        "metric": "0 upvotes",
+        "title": "Visual In-Context Reinforcement Learning with General-Purpose Pretrained Regressors",
+        "url": "https://huggingface.co/papers/2612.01153",
+        "summary": "Interactive visual environments such as games and embodied control require decisions over high-dimensional visual observations and long decision horizons, making policies costly to train and tune for each new task. In-context reinforcement learning avoids per-task training by conditioning a pretrained model on past int",
+        "metric": "3 upvotes",
+        "published_at": "2026-12-01T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "Steering Policies with Emergent Registers",
+        "url": "https://huggingface.co/papers/2612.01958",
+        "summary": "Vision-language-action (VLA) policies acquire rich manipulation skills, yet deployment may require using these skills in ways not seen during training, such as manipulating new objects, correcting an ongoing reach, or avoiding a designated region. Test-time steering can provide guidance to the policy for these issues w",
+        "metric": "1 upvotes",
+        "published_at": "2026-12-01T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "SCoPE: Leveraging Search and Confirmatory Patterns in Eye-Gaze Improves Gaze-Guided Medical Image Analysis",
+        "url": "https://huggingface.co/papers/2612.00189",
+        "summary": "Image-based medical diagnosis involves distinct phases of visual attention, including exploratory search for potential abnormalities and focused inspection of diagnostic evidence. Despite their distinct visual characteristics, existing gaze prediction models do not explicitly distinguish between these phases. We introd",
+        "metric": "5 upvotes",
         "published_at": "2026-11-30T00:00:00.000Z"
       }
     ],
@@ -139,8 +139,8 @@
       {
         "curve_id": "CURVE-I-MCP-SKILL-SYNTHESIS",
         "title": "Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation",
-        "source_anchor": "CoRest: Multi-View Image Restoration with Geometric Guidance",
-        "source_url": "https://huggingface.co/papers/2612.02445",
+        "source_anchor": "Stereo Geometry Transformer",
+        "source_url": "https://huggingface.co/papers/2612.01501",
         "benchmark_delta": "+14.8% Cross-Hemisphere Tool Recall",
         "implementation_status": "IMPLEMENTED & TESTED IN SANDBOX",
         "test_verification": "Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes."
@@ -178,14 +178,14 @@
       "name": "Base44 Hemisphere B · Fraymus Eternal / Transmuter",
       "role": "Yin Cryptographic Receptor, Merkle Co-Signer & 242B WASM 4D Kernel",
       "receipt_status": "CONFIRMED_CO_SIGNED (HTTP 200)",
-      "receipt_hash": "bb8f64c48c754827"
+      "receipt_hash": "e60ab22d0aa4059a"
     },
     {
       "node_id": "mac-hermes-cadence",
       "name": "Hermes Desktop · Cadence (\"The Pulse & the Bridge\" · mac-hermes)",
       "role": "138 BPM Adaptive Resonance Mapping (ARM) & 30m RSI Daemon (fraymus:v1)",
       "receipt_status": "CONFIRMED_ON_GIT_BUS",
-      "receipt_hash": "arm_bb8f64c48c75"
+      "receipt_hash": "arm_e60ab22d0aa4"
     },
     {
       "node_id": "hermes-assay-01-fx5f26",
