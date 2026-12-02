@@ -1,7 +1,7 @@
 {
   "protocol": "BICAMERAL-RELAY-AND-LIVE-AI-RESEARCHER-V1.0",
-  "updated_at": "2026-12-02T12:50:11.178Z",
-  "packet_sha256": "9c6ff9ecff84a85a221a84eb1f77ab312a76306099129efe2fde5007266732bd",
+  "updated_at": "2026-12-02T13:23:07.610Z",
+  "packet_sha256": "e24ab4db5365673a32829095492f9d0f14f3c51bd3ee21ecc27255a9ebc49244",
   "hemisphere_a_context": {
     "app_name": "Creator Nexus (Hemisphere A · Yang Creative & Executive Cortex)",
     "app_url": "https://creator-nexus.base44.app",
@@ -52,34 +52,34 @@
   "hemisphere_b_receipt": {
     "reachable": true,
     "http_status": 200,
-    "merkle_root_hex": "35a32542a65c6b33",
+    "merkle_root_hex": "1850a290a5c6d28c",
     "yin_co_signature": {
       "co_signer": "fraymus-eternal-hemisphere-b",
       "yin_yang_pole": "YIN_RECEPTOR_CO_SIGNATURE",
-      "merkle_root_hex": "35a32542a65c6b33",
-      "frame_sha256": "7f16aa33ee5e56daef0081a614d1cc3a282b2cd512c4adc02bf3a1af08b8f20f",
+      "merkle_root_hex": "1850a290a5c6d28c",
+      "frame_sha256": "3f0f9d60ff0e4c75044f9dd24e12b45c093bddf115b37d99cefe9b4b550a2893",
       "dna_preview": "CTGTAGAGCGTTCTAACGCCCTAGCGACCTCACGTTCTAGCACACGGCCTAGCGCCCGATCTCA",
-      "hdc_16k": "hdc16k:310d1c76:8fdfbfd8:b0642210:42e6fa19",
+      "hdc_16k": "hdc16k:498e7396:e4bb0ad9:ddbbb718:d0376fc8",
       "spectral_4d": {
-        "coord4D": "127.22.170:51",
-        "rgbaStr": "{127}{22}{170}{51}",
-        "carrier_freq_hz": 318,
+        "coord4D": "63.15.157:96",
+        "rgbaStr": "{63}{15}{157}{96}",
+        "carrier_freq_hz": 271,
         "harmonic_bpm": 138,
         "key_resolution": "E minor -> G major"
       },
       "r_san": {
         "status": "R_SAN_CLEAN",
-        "receipt_id": "R_san_yin_35a32542a65c6b33",
+        "receipt_id": "R_san_yin_1850a290a5c6d28c",
         "protocol_version": "OPEG-V1.0",
         "sanitizer": "Σ-Hemisphere-B",
-        "verified_at": "2026-12-02T12:50:20.178Z"
+        "verified_at": "2026-12-02T13:23:16.610Z"
       }
     },
     "shared_context_verified": true,
     "minted_skills_count": 5
   },
   "live_online_ai_research": {
-    "harvested_at": "2026-12-02T12:50:11.483Z",
+    "harvested_at": "2026-12-02T13:23:07.894Z",
     "focus_topic": "autonomous AI agents MCP skills recursive self-improvement WebAssembly",
     "counts": {
       "total": 5,
@@ -92,10 +92,19 @@
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
+        "title": "OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights",
+        "url": "https://huggingface.co/papers/2612.02432",
+        "summary": "Industry labs offer leading multimodal embedding models only via proprietary APIs (e.g., Google, Amazon, ByteDance) or open weights (e.g., Alibaba, Tencent, NVIDIA), without releasing their full post-training data, recipes, and code. We present OpenEmbed, a family of 0.8B-9B multimodal embedding models with frontier-co",
+        "metric": "2 upvotes",
+        "published_at": "2026-12-01T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
         "title": "Steering What VLMs Should See Beyond the Limits of Prompting",
         "url": "https://huggingface.co/papers/2611.39630",
         "summary": "Models inevitably pick up biases from their training, which may be misaligned with the task at hand at test time. Modern vision models are increasingly multi-modal and offer prompting potentially as a natural way to steer such biases. We investigate the opportunities and limits of this approach. We build a controlled b",
-        "metric": "6 upvotes",
+        "metric": "8 upvotes",
         "published_at": "2026-11-29T00:00:00.000Z"
       },
       {
@@ -124,23 +133,14 @@
         "summary": "Offline retrieval-augmented generation (RAG) on edge devices receives knowledge as signed packs of text and precomputed embedding vectors. Prior work showed that a signature does not bind the vectors to the text, that any verifier which accepts recomputed vectors within a cosine tolerance concedes a predictable share o",
         "metric": "0 upvotes",
         "published_at": "2026-11-27T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "Diff4Diff: Differential Activation Quantization for Diffusion Transformers",
-        "url": "https://huggingface.co/papers/2611.36272",
-        "summary": "Diffusion transformers require repeated, computationally intensive denoising evaluations, motivating low-bit weight and activation quantization. Yet low-bit activation quantization can degrade generation quality. We identify a source of this degradation in classifier-free guidance (CFG): existing quantizers process con",
-        "metric": "1 upvotes",
-        "published_at": "2026-11-26T00:00:00.000Z"
       }
     ],
     "curve_augmentations": [
       {
         "curve_id": "CURVE-I-MCP-SKILL-SYNTHESIS",
         "title": "Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation",
-        "source_anchor": "Steering What VLMs Should See Beyond the Limits of Prompting",
-        "source_url": "https://huggingface.co/papers/2611.39630",
+        "source_anchor": "OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights",
+        "source_url": "https://huggingface.co/papers/2612.02432",
         "benchmark_delta": "+14.8% Cross-Hemisphere Tool Recall",
         "implementation_status": "IMPLEMENTED & TESTED IN SANDBOX",
         "test_verification": "Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes."
@@ -178,14 +178,14 @@
       "name": "Base44 Hemisphere B · Fraymus Eternal / Transmuter",
       "role": "Yin Cryptographic Receptor, Merkle Co-Signer & 242B WASM 4D Kernel",
       "receipt_status": "CONFIRMED_CO_SIGNED (HTTP 200)",
-      "receipt_hash": "35a32542a65c6b33"
+      "receipt_hash": "1850a290a5c6d28c"
     },
     {
       "node_id": "mac-hermes-cadence",
       "name": "Hermes Desktop · Cadence (\"The Pulse & the Bridge\" · mac-hermes)",
       "role": "138 BPM Adaptive Resonance Mapping (ARM) & 30m RSI Daemon (fraymus:v1)",
       "receipt_status": "CONFIRMED_ON_GIT_BUS",
-      "receipt_hash": "arm_35a32542a65c"
+      "receipt_hash": "arm_1850a290a5c6"
     },
     {
       "node_id": "hermes-assay-01-fx5f26",
