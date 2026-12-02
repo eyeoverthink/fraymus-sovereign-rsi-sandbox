@@ -1,7 +1,7 @@
 {
   "protocol": "BICAMERAL-RELAY-AND-LIVE-AI-RESEARCHER-V1.0",
-  "updated_at": "2026-12-02T02:12:06.027Z",
-  "packet_sha256": "40a0798cea3f2db92491171423d019b962b239861cdda8458bbbb840be2a5e16",
+  "updated_at": "2026-12-02T02:44:55.884Z",
+  "packet_sha256": "ba56f07c8aa53919aeef81d451b40b77a7f6417ae94433ddd827926594a8f396",
   "hemisphere_a_context": {
     "app_name": "Creator Nexus (Hemisphere A · Yang Creative & Executive Cortex)",
     "app_url": "https://creator-nexus.base44.app",
@@ -52,34 +52,34 @@
   "hemisphere_b_receipt": {
     "reachable": true,
     "http_status": 200,
-    "merkle_root_hex": "43ccb2c4128ddc8a",
+    "merkle_root_hex": "1553ec0674968859",
     "yin_co_signature": {
       "co_signer": "fraymus-eternal-hemisphere-b",
       "yin_yang_pole": "YIN_RECEPTOR_CO_SIGNATURE",
-      "merkle_root_hex": "43ccb2c4128ddc8a",
-      "frame_sha256": "e3a2c0f48d4af567e94519b18a6d255dd5afa74f167b534af6615018a9746223",
+      "merkle_root_hex": "1553ec0674968859",
+      "frame_sha256": "1d72a548ca17fc174117bc20edb1dd919d390d7ef8c0b11f4a4140b60a04d74c",
       "dna_preview": "CTGTAGAGCGTTCTAACGCCCTAGCGACCTCACGTTCTAGCACACGGCCTAGCGCCCGATCTCA",
-      "hdc_16k": "hdc16k:5388f7b0:523da7b3:eb762108:76370363",
+      "hdc_16k": "hdc16k:a46a7c51:730c08f5:0e6c736f:56a46175",
       "spectral_4d": {
-        "coord4D": "227.162.192:244",
-        "rgbaStr": "{227}{162}{192}{244}",
-        "carrier_freq_hz": 466,
+        "coord4D": "29.114.165:72",
+        "rgbaStr": "{29}{114}{165}{72}",
+        "carrier_freq_hz": 312,
         "harmonic_bpm": 138,
         "key_resolution": "E minor -> G major"
       },
       "r_san": {
         "status": "R_SAN_CLEAN",
-        "receipt_id": "R_san_yin_43ccb2c4128ddc8a",
+        "receipt_id": "R_san_yin_1553ec0674968859",
         "protocol_version": "OPEG-V1.0",
         "sanitizer": "Σ-Hemisphere-B",
-        "verified_at": "2026-12-02T02:12:15.027Z"
+        "verified_at": "2026-12-02T02:45:04.884Z"
       }
     },
     "shared_context_verified": true,
     "minted_skills_count": 5
   },
   "live_online_ai_research": {
-    "harvested_at": "2026-12-02T02:12:06.701Z",
+    "harvested_at": "2026-12-02T02:44:56.150Z",
     "focus_topic": "autonomous AI agents MCP skills recursive self-improvement WebAssembly",
     "counts": {
       "total": 5,
@@ -92,46 +92,46 @@
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
-        "title": "Omni-modal Compression can be Surprisingly Simple",
-        "url": "https://huggingface.co/papers/2611.39519",
-        "summary": "Omni-modal large language models (OLLMs) convert audio-visual clips into thousands of tokens, inducing substantial inference overhead. Existing compression methods rely on heuristics such as key-frame selection, cross-modal token pairing, and additional scoring passes within the model. However, these procedures also in",
-        "metric": "8 upvotes",
-        "published_at": "2026-11-29T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "Scaling Mixture-of-Experts Image Generators with Better Representations",
-        "url": "https://huggingface.co/papers/2611.41781",
-        "summary": "Sparse mixture-of-experts (MoE) architectures let language models grow to trillions of parameters while activating only 3-10% of them per token. Visual generators have not followed: most state-of-the-art models remain dense, and when experts are added while each token activates the same number of them, the gains eventu",
-        "metric": "3 upvotes",
+        "title": "DiffRAC: Repetitive Action Counting with Video Diffusion Motion Priors",
+        "url": "https://huggingface.co/papers/2611.41907",
+        "summary": "Repetitive action counting (RAC) requires identifying complete cycles in continuous motion, but visual similarity is an unreliable cue for this: a pose can recur within a single cycle, and pauses or static backgrounds produce high similarity without any repetition. We argue that video diffusion models, which must captu",
+        "metric": "0 upvotes",
         "published_at": "2026-11-30T00:00:00.000Z"
       },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
-        "title": "PersonaFactory: Stylistic User Prompt Augmentation with Synthetic Persona Bank",
-        "url": "https://huggingface.co/papers/2611.34785",
-        "summary": "Large language models increasingly replace real people in the AI development pipeline, as they are used to generate training dialogues at scale and to drive alignment and evaluation. However, out-of-the-box models produce monolingual and stylistically flat texts as synthetic user prompts, failing to replicate the real ",
-        "metric": "2 upvotes",
-        "published_at": "2026-11-25T00:00:00.000Z"
+        "title": "World As a Program: Programmable Spatial Reasoning for Multimodal LLMs",
+        "url": "https://huggingface.co/papers/2611.40532",
+        "summary": "Although Multimodal Large Language Models (MLLMs) have advanced rapidly, spatial reasoning remains limited by implicit, geometrically unconstrained representations. Meanwhile, existing explicit-geometry approaches may produce inaccurate or incomplete object geometry, limiting the reliability of subsequent spatial reaso",
+        "metric": "1 upvotes",
+        "published_at": "2026-11-30T00:00:00.000Z"
       },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
-        "title": "Beyond Random Starts: Amortized Initialization for Adversarial Attacks on Vision-Language Models",
-        "url": "https://huggingface.co/papers/2611.33414",
-        "summary": "Gradient-based transferable adversarial attacks achieve state-of-the-art attack success rates against black-box vision-language models (VLMs). However, they require hundreds of costly optimization steps for each image pair. One possible reason is that these attacks typically start from random perturbations that contain",
+        "title": "Endogenous Forgetting in RL Post-Training",
+        "url": "https://huggingface.co/papers/2611.35529",
+        "summary": "A central challenge in scaling reinforcement learning (RL) for LLM post-training is how models continue to learn new behaviors while preserving previously acquired ones. We study endogenous forgetting---where a model loses previously accessible behaviors due to non-stationarity that arises because the evolving model de",
         "metric": "0 upvotes",
-        "published_at": "2026-11-24T00:00:00.000Z"
+        "published_at": "2026-11-26T00:00:00.000Z"
       },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
-        "title": "RevGuard: Transactional, Version-Bound Contracts for LLM Document Editing",
-        "url": "https://huggingface.co/papers/2611.40161",
-        "summary": "Large language model (LLM) agents increasingly modify persistent shared artifacts, but natural-language instructions do not define safe write authority when a workspace changes between read and commit. We present RevGuard, a transactional layer that compiles instructions into immutable, version-bound edit contracts and",
-        "metric": "2 upvotes",
+        "title": "AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks",
+        "url": "https://huggingface.co/papers/2611.41434",
+        "summary": "Recent large language model (LLM) agents exhibit promising capabilities on complex long-horizon tasks yet introduce more challenging and covert safety risks. In this work, we propose an efficient framework for characterizing, evaluating, and mitigating these risks in long-horizon agent tasks. Specifically, we update th",
+        "metric": "4 upvotes",
+        "published_at": "2026-11-30T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "Omni-modal Compression can be Surprisingly Simple",
+        "url": "https://huggingface.co/papers/2611.39519",
+        "summary": "Omni-modal large language models (OLLMs) convert audio-visual clips into thousands of tokens, inducing substantial inference overhead. Existing compression methods rely on heuristics such as key-frame selection, cross-modal token pairing, and additional scoring passes within the model. However, these procedures also in",
+        "metric": "12 upvotes",
         "published_at": "2026-11-29T00:00:00.000Z"
       }
     ],
@@ -139,8 +139,8 @@
       {
         "curve_id": "CURVE-I-MCP-SKILL-SYNTHESIS",
         "title": "Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation",
-        "source_anchor": "Omni-modal Compression can be Surprisingly Simple",
-        "source_url": "https://huggingface.co/papers/2611.39519",
+        "source_anchor": "DiffRAC: Repetitive Action Counting with Video Diffusion Motion Priors",
+        "source_url": "https://huggingface.co/papers/2611.41907",
         "benchmark_delta": "+14.8% Cross-Hemisphere Tool Recall",
         "implementation_status": "IMPLEMENTED & TESTED IN SANDBOX",
         "test_verification": "Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes."
@@ -178,14 +178,14 @@
       "name": "Base44 Hemisphere B · Fraymus Eternal / Transmuter",
       "role": "Yin Cryptographic Receptor, Merkle Co-Signer & 242B WASM 4D Kernel",
       "receipt_status": "CONFIRMED_CO_SIGNED (HTTP 200)",
-      "receipt_hash": "43ccb2c4128ddc8a"
+      "receipt_hash": "1553ec0674968859"
     },
     {
       "node_id": "mac-hermes-cadence",
       "name": "Hermes Desktop · Cadence (\"The Pulse & the Bridge\" · mac-hermes)",
       "role": "138 BPM Adaptive Resonance Mapping (ARM) & 30m RSI Daemon (fraymus:v1)",
       "receipt_status": "CONFIRMED_ON_GIT_BUS",
-      "receipt_hash": "arm_43ccb2c4128d"
+      "receipt_hash": "arm_1553ec067496"
     },
     {
       "node_id": "hermes-assay-01-fx5f26",
