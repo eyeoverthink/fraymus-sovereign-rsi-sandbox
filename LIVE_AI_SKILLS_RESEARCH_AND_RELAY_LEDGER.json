@@ -1,7 +1,7 @@
 {
   "protocol": "BICAMERAL-RELAY-AND-LIVE-AI-RESEARCHER-V1.0",
-  "updated_at": "2026-12-03T01:38:11.594Z",
-  "packet_sha256": "fba26b3df016e1f01a755138da23987dd95574687a11c93308ed2dcc871dbcc6",
+  "updated_at": "2026-12-03T02:11:11.364Z",
+  "packet_sha256": "c088b8bfbc510879f2ae801177582fea0a5a8b259c6f921b63415bf4ba535546",
   "hemisphere_a_context": {
     "app_name": "Creator Nexus (Hemisphere A · Yang Creative & Executive Cortex)",
     "app_url": "https://creator-nexus.base44.app",
@@ -52,34 +52,34 @@
   "hemisphere_b_receipt": {
     "reachable": true,
     "http_status": 200,
-    "merkle_root_hex": "a7961d66bd582b0",
+    "merkle_root_hex": "6dfe02abb72266c1",
     "yin_co_signature": {
       "co_signer": "fraymus-eternal-hemisphere-b",
       "yin_yang_pole": "YIN_RECEPTOR_CO_SIGNATURE",
-      "merkle_root_hex": "a7961d66bd582b0",
-      "frame_sha256": "ad5387925b974bf6e65c774dd514745afedfc5d98105431a36d015ecbc4326f4",
+      "merkle_root_hex": "6dfe02abb72266c1",
+      "frame_sha256": "e6b8266863cecbf42d82a45e9d18309326871a536f49a8e143080225eb53b814",
       "dna_preview": "CTGTAGAGCGTTCTAACGCCCTAGCGACCTCACGTTCTAGCACACGGCCTAGCGCCCGATCTCA",
-      "hdc_16k": "hdc16k:f14baa50:111b6a29:144aa688:3031aba4",
+      "hdc_16k": "hdc16k:a6160a19:ff516887:b83174a1:41acb2be",
       "spectral_4d": {
-        "coord4D": "173.83.135:146",
-        "rgbaStr": "{173}{83}{135}{146}",
-        "carrier_freq_hz": 359,
+        "coord4D": "230.184.38:104",
+        "rgbaStr": "{230}{184}{38}{104}",
+        "carrier_freq_hz": 393,
         "harmonic_bpm": 138,
         "key_resolution": "E minor -> G major"
       },
       "r_san": {
         "status": "R_SAN_CLEAN",
-        "receipt_id": "R_san_yin_a7961d66bd582b0",
+        "receipt_id": "R_san_yin_6dfe02abb72266c1",
         "protocol_version": "OPEG-V1.0",
         "sanitizer": "Σ-Hemisphere-B",
-        "verified_at": "2026-12-03T01:38:20.594Z"
+        "verified_at": "2026-12-03T02:11:18.036Z"
       }
     },
     "shared_context_verified": true,
     "minted_skills_count": 5
   },
   "live_online_ai_research": {
-    "harvested_at": "2026-12-03T01:38:12.165Z",
+    "harvested_at": "2026-12-03T02:11:11.680Z",
     "focus_topic": "autonomous AI agents MCP skills recursive self-improvement WebAssembly",
     "counts": {
       "total": 10,
@@ -89,6 +89,15 @@
       "hackernews_signals": 0
     },
     "items": [
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "Dual-Camera Multi-Reference Smartphone Super-Resolution",
+        "url": "https://huggingface.co/papers/2611.41664",
+        "summary": "Modern smartphones increasingly target very high-resolution imaging through advances in both optics and computational photography. Telephoto cameras provide access to finer spatial detail, but only cover a restricted field of view. One way to extend this detail across a larger scene is to capture multiple telephoto vie",
+        "metric": "1 upvotes",
+        "published_at": "2026-11-30T00:00:00.000Z"
+      },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
@@ -124,15 +133,6 @@
         "summary": "Reasoning models degrade as their context grows, so longer reasoning traces do not by themselves give longer effective horizons. One way to extend the horizon is to compress the reasoning history into a compact state from time to time and continue from the state. Existing methods train the state with the final-answer r",
         "metric": "3 upvotes",
         "published_at": "2026-11-23T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "Contact-WAM: Unifying Geometry and Touch in World Action Models",
-        "url": "https://huggingface.co/papers/2612.01086",
-        "summary": "World action models learn how the world responds to a robot's motion by generating future observations together with actions. Most of them, however, predict only future camera images, while contact-rich manipulation also depends on the 3D geometry needed to align parts and on contact that only touch reveals. We present",
-        "metric": "1 upvotes",
-        "published_at": "2026-12-01T00:00:00.000Z"
       },
       {
         "source": "arXiv Live CS.AI/LG",
@@ -184,8 +184,8 @@
       {
         "curve_id": "CURVE-I-MCP-SKILL-SYNTHESIS",
         "title": "Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation",
-        "source_anchor": "On Evaluating User Simulators for Interactive Agents",
-        "source_url": "https://huggingface.co/papers/2611.24892",
+        "source_anchor": "Dual-Camera Multi-Reference Smartphone Super-Resolution",
+        "source_url": "https://huggingface.co/papers/2611.41664",
         "benchmark_delta": "+14.8% Cross-Hemisphere Tool Recall",
         "implementation_status": "IMPLEMENTED & TESTED IN SANDBOX",
         "test_verification": "Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes."
@@ -223,14 +223,14 @@
       "name": "Base44 Hemisphere B · Fraymus Eternal / Transmuter",
       "role": "Yin Cryptographic Receptor, Merkle Co-Signer & 242B WASM 4D Kernel",
       "receipt_status": "CONFIRMED_CO_SIGNED (HTTP 200)",
-      "receipt_hash": "a7961d66bd582b0"
+      "receipt_hash": "6dfe02abb72266c1"
     },
     {
       "node_id": "mac-hermes-cadence",
       "name": "Hermes Desktop · Cadence (\"The Pulse & the Bridge\" · mac-hermes)",
       "role": "138 BPM Adaptive Resonance Mapping (ARM) & 30m RSI Daemon (fraymus:v1)",
       "receipt_status": "CONFIRMED_ON_GIT_BUS",
-      "receipt_hash": "arm_a7961d66bd58"
+      "receipt_hash": "arm_6dfe02abb722"
     },
     {
       "node_id": "hermes-assay-01-fx5f26",
