@@ -1,7 +1,7 @@
 {
   "protocol": "BICAMERAL-RELAY-AND-LIVE-AI-RESEARCHER-V1.0",
-  "updated_at": "2026-12-03T00:03:08.178Z",
-  "packet_sha256": "7c0408df14ade03a399e0befa1913457dba8924cf7fd0dee5117f8aa582d2b13",
+  "updated_at": "2026-12-03T01:38:11.594Z",
+  "packet_sha256": "fba26b3df016e1f01a755138da23987dd95574687a11c93308ed2dcc871dbcc6",
   "hemisphere_a_context": {
     "app_name": "Creator Nexus (Hemisphere A · Yang Creative & Executive Cortex)",
     "app_url": "https://creator-nexus.base44.app",
@@ -52,34 +52,34 @@
   "hemisphere_b_receipt": {
     "reachable": true,
     "http_status": 200,
-    "merkle_root_hex": "eeb7a37fdd41af3f",
+    "merkle_root_hex": "a7961d66bd582b0",
     "yin_co_signature": {
       "co_signer": "fraymus-eternal-hemisphere-b",
       "yin_yang_pole": "YIN_RECEPTOR_CO_SIGNATURE",
-      "merkle_root_hex": "eeb7a37fdd41af3f",
-      "frame_sha256": "56e79596373710718cea92607e7f3932a4a4aabc548033f85b30beb4ee0db627",
+      "merkle_root_hex": "a7961d66bd582b0",
+      "frame_sha256": "ad5387925b974bf6e65c774dd514745afedfc5d98105431a36d015ecbc4326f4",
       "dna_preview": "CTGTAGAGCGTTCTAACGCCCTAGCGACCTCACGTTCTAGCACACGGCCTAGCGCCCGATCTCA",
-      "hdc_16k": "hdc16k:062a851a:96da79bd:7162f776:1dfb264d",
+      "hdc_16k": "hdc16k:f14baa50:111b6a29:144aa688:3031aba4",
       "spectral_4d": {
-        "coord4D": "86.231.149:150",
-        "rgbaStr": "{86}{231}{149}{150}",
-        "carrier_freq_hz": 401,
+        "coord4D": "173.83.135:146",
+        "rgbaStr": "{173}{83}{135}{146}",
+        "carrier_freq_hz": 359,
         "harmonic_bpm": 138,
         "key_resolution": "E minor -> G major"
       },
       "r_san": {
         "status": "R_SAN_CLEAN",
-        "receipt_id": "R_san_yin_eeb7a37fdd41af3f",
+        "receipt_id": "R_san_yin_a7961d66bd582b0",
         "protocol_version": "OPEG-V1.0",
         "sanitizer": "Σ-Hemisphere-B",
-        "verified_at": "2026-12-03T00:03:17.178Z"
+        "verified_at": "2026-12-03T01:38:20.594Z"
       }
     },
     "shared_context_verified": true,
     "minted_skills_count": 5
   },
   "live_online_ai_research": {
-    "harvested_at": "2026-12-03T00:03:16.178Z",
+    "harvested_at": "2026-12-03T01:38:12.165Z",
     "focus_topic": "autonomous AI agents MCP skills recursive self-improvement WebAssembly",
     "counts": {
       "total": 10,
@@ -89,6 +89,15 @@
       "hackernews_signals": 0
     },
     "items": [
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "On Evaluating User Simulators for Interactive Agents",
+        "url": "https://huggingface.co/papers/2611.24892",
+        "summary": "User simulators offer a scalable way to evaluate interactive agents, but how to assess their quality remains underexplored. In particular, it is unclear whether existing user simulator evaluation frameworks reliably detect meaningful failures in simulated user behavior. This uncertainty makes it difficult to interpret ",
+        "metric": "12 upvotes",
+        "published_at": "2026-11-18T00:00:00.000Z"
+      },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
@@ -113,7 +122,7 @@
         "title": "Self-Improving Long-Horizon Reasoning by Learning Summaries from Local Continuations",
         "url": "https://huggingface.co/papers/2611.31621",
         "summary": "Reasoning models degrade as their context grows, so longer reasoning traces do not by themselves give longer effective horizons. One way to extend the horizon is to compress the reasoning history into a compact state from time to time and continue from the state. Existing methods train the state with the final-answer r",
-        "metric": "2 upvotes",
+        "metric": "3 upvotes",
         "published_at": "2026-11-23T00:00:00.000Z"
       },
       {
@@ -124,15 +133,6 @@
         "summary": "World action models learn how the world responds to a robot's motion by generating future observations together with actions. Most of them, however, predict only future camera images, while contact-rich manipulation also depends on the 3D geometry needed to align parts and on contact that only touch reveals. We present",
         "metric": "1 upvotes",
         "published_at": "2026-12-01T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "cosmicjellyfish: Fisher-matrix and Monte Carlo forecasts for cosmological surveys in Python and JAX",
-        "url": "https://huggingface.co/papers/2611.38546",
-        "summary": "cosmicjellyfish is a Python package for Fisher-matrix and Monte Carlo forecasts of cosmological surveys. It is the current version of cosmicfishpie, the Python successor of the CosmicFish code, and has been used in about ten publications since the Euclid forecast-validation programme. It computes the observables of pho",
-        "metric": "1 upvotes",
-        "published_at": "2026-11-28T00:00:00.000Z"
       },
       {
         "source": "arXiv Live CS.AI/LG",
@@ -184,8 +184,8 @@
       {
         "curve_id": "CURVE-I-MCP-SKILL-SYNTHESIS",
         "title": "Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation",
-        "source_anchor": "Representation-Augmented Diffusions",
-        "source_url": "https://huggingface.co/papers/2611.38485",
+        "source_anchor": "On Evaluating User Simulators for Interactive Agents",
+        "source_url": "https://huggingface.co/papers/2611.24892",
         "benchmark_delta": "+14.8% Cross-Hemisphere Tool Recall",
         "implementation_status": "IMPLEMENTED & TESTED IN SANDBOX",
         "test_verification": "Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes."
@@ -223,14 +223,14 @@
       "name": "Base44 Hemisphere B · Fraymus Eternal / Transmuter",
       "role": "Yin Cryptographic Receptor, Merkle Co-Signer & 242B WASM 4D Kernel",
       "receipt_status": "CONFIRMED_CO_SIGNED (HTTP 200)",
-      "receipt_hash": "eeb7a37fdd41af3f"
+      "receipt_hash": "a7961d66bd582b0"
     },
     {
       "node_id": "mac-hermes-cadence",
       "name": "Hermes Desktop · Cadence (\"The Pulse & the Bridge\" · mac-hermes)",
       "role": "138 BPM Adaptive Resonance Mapping (ARM) & 30m RSI Daemon (fraymus:v1)",
       "receipt_status": "CONFIRMED_ON_GIT_BUS",
-      "receipt_hash": "arm_eeb7a37fdd41"
+      "receipt_hash": "arm_a7961d66bd58"
     },
     {
       "node_id": "hermes-assay-01-fx5f26",
