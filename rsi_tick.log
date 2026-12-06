@@ -112880,3 +112880,80 @@ urllib.error.HTTPError: HTTP Error 402: Payment Required
 entity mirror errored
 {"ok": true, "files": 12, "bundle_bytes": 694367, "dna_bases": 2778656, "self_heal": true, "receipt": "R_union_plasmid_ba42af8bb9cd"}
 [ledger-restore] re-appended 0 archived receipt rows
+[main 8913ac95] [Cadence pulse] dream + mirror + DNA receipts 2026-12-06T06:30Z
+ 8 files changed, 2168 insertions(+), 2045 deletions(-)
+From https://github.com/eyeoverthink/fraymus-sovereign-rsi-sandbox
+ * branch              main       -> FETCH_HEAD
+To https://github.com/eyeoverthink/fraymus-sovereign-rsi-sandbox.git
+   2a430671..8913ac95  main -> main
+=== tick 2026-12-06T07:00Z ===
+{
+  "ok": true,
+  "rsi_entry": {
+    "generation": 1009,
+    "timestamp": "2026-12-06T07:00:37.498187+00:00",
+    "r_san_receipt": "R_san_rsi_a3e463347d4e",
+    "spectral_4d_voxel": "15.184.237:165 @ 384 Hz",
+    "stages_passed": [
+      "Stage 1: AST & File Integrity",
+      "Stage 2: OPEG-V1.0 Math Proof",
+      "Stage 3: 3-Pass Yang/Yin Critique",
+      "Stage 4: Latency & Entropy Benchmark",
+      "Stage 5: Ledger & Chronicle Commit"
+    ],
+    "latency_ms": 73.95,
+    "insight": "[Generation 1009 Deterministic Synthesis] Tightened 138 BPM lookahead audio scheduler and verified SHA-256 Merkle continuity across sandbox-ledger.json and agents/roster.json."
+  }
+}
+[SYNC OFFLINE-SAFE] Creator Nexus (Hemisphere A): HTTP Error 402: Payment Required
+[SYNC OFFLINE-SAFE] Fraymus Eternal (Hemisphere B): HTTP Error 402: Payment Required
+[main 37e61bb] [Cadence main-sandbox mirror] 2026-12-06T07:00Z
+ 2 files changed, 11 insertions(+), 6 deletions(-)
+From https://github.com/eyeoverthink/fraymus-sovereign-sandbox
+ * branch            main       -> FETCH_HEAD
+Current branch main is up to date.
+To https://github.com/eyeoverthink/fraymus-sovereign-sandbox.git
+   27eb2e6..37e61bb  main -> main
+main-sandbox pushed 07:00Z
+{
+ "ok": true,
+ "receipt_id": "R_cadence_arm_cfc3b22ae4d8",
+ "arm_locked": true,
+ "steps": 14,
+ "fuzz": 1000,
+ "fuzz_failures": 0,
+ "ledger": "continuity/witness_ledger.jsonl"
+}
+{
+  "ok": true,
+  "dream_n": 1781,
+  "specialist": "The Witness & Conductor",
+  "model": "phi3:latest",
+  "tokens": 241,
+  "sync_a": "000",
+  "sync_b": "000",
+  "receipt": "R_dream_40be3b661e0d"
+}
+Traceback (most recent call last):
+  File "/Users/eyeoverthink/hermes-memory-workspace/fraymus-sovereign-rsi-sandbox/rsi/entity_mirror.py", line 66, in <module>
+    main()
+  File "/Users/eyeoverthink/hermes-memory-workspace/fraymus-sovereign-rsi-sandbox/rsi/entity_mirror.py", line 40, in main
+    data = fetch_live_snapshot()
+  File "/Users/eyeoverthink/hermes-memory-workspace/fraymus-sovereign-rsi-sandbox/rsi/entity_mirror.py", line 34, in fetch_live_snapshot
+    with urllib.request.urlopen(req, timeout=25) as resp:
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 214, in urlopen
+    return opener.open(url, data, timeout)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 523, in open
+    response = meth(req, response)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 632, in http_response
+    response = self.parent.error(
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 561, in error
+    return self._call_chain(*args)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 494, in _call_chain
+    result = func(*args)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 641, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 402: Payment Required
+entity mirror errored
+{"ok": true, "files": 12, "bundle_bytes": 694717, "dna_bases": 2780056, "self_heal": true, "receipt": "R_union_plasmid_c6ce01656865"}
+[ledger-restore] re-appended 0 archived receipt rows
