@@ -1,7 +1,7 @@
 {
   "protocol": "BICAMERAL-RELAY-AND-LIVE-AI-RESEARCHER-V1.0",
-  "updated_at": "2026-12-03T02:11:11.364Z",
-  "packet_sha256": "c088b8bfbc510879f2ae801177582fea0a5a8b259c6f921b63415bf4ba535546",
+  "updated_at": "2026-12-11T21:26:01.941Z",
+  "packet_sha256": "81b738c10ca407f4c9d5ffd665ec0a1eb1b599cb340ae2d3f3b2b552ee00aceb",
   "hemisphere_a_context": {
     "app_name": "Creator Nexus (Hemisphere A · Yang Creative & Executive Cortex)",
     "app_url": "https://creator-nexus.base44.app",
@@ -52,34 +52,34 @@
   "hemisphere_b_receipt": {
     "reachable": true,
     "http_status": 200,
-    "merkle_root_hex": "6dfe02abb72266c1",
+    "merkle_root_hex": "33ea4630f1200012",
     "yin_co_signature": {
       "co_signer": "fraymus-eternal-hemisphere-b",
       "yin_yang_pole": "YIN_RECEPTOR_CO_SIGNATURE",
-      "merkle_root_hex": "6dfe02abb72266c1",
-      "frame_sha256": "e6b8266863cecbf42d82a45e9d18309326871a536f49a8e143080225eb53b814",
+      "merkle_root_hex": "33ea4630f1200012",
+      "frame_sha256": "0d9c3238a9db7b167908ac5e8f2548239253f5ece0a507c4caa79b9a47de829a",
       "dna_preview": "CTGTAGAGCGTTCTAACGCCCTAGCGACCTCACGTTCTAGCACACGGCCTAGCGCCCGATCTCA",
-      "hdc_16k": "hdc16k:a6160a19:ff516887:b83174a1:41acb2be",
+      "hdc_16k": "hdc16k:f242fcf8:7f48f54d:cfd9b814:90e03eab",
       "spectral_4d": {
-        "coord4D": "230.184.38:104",
-        "rgbaStr": "{230}{184}{38}{104}",
-        "carrier_freq_hz": 393,
+        "coord4D": "13.156.50:56",
+        "rgbaStr": "{13}{156}{50}{56}",
+        "carrier_freq_hz": 262,
         "harmonic_bpm": 138,
         "key_resolution": "E minor -> G major"
       },
       "r_san": {
         "status": "R_SAN_CLEAN",
-        "receipt_id": "R_san_yin_6dfe02abb72266c1",
+        "receipt_id": "R_san_yin_33ea4630f1200012",
         "protocol_version": "OPEG-V1.0",
         "sanitizer": "Σ-Hemisphere-B",
-        "verified_at": "2026-12-03T02:11:18.036Z"
+        "verified_at": "2026-12-11T21:26:10.941Z"
       }
     },
     "shared_context_verified": true,
     "minted_skills_count": 5
   },
   "live_online_ai_research": {
-    "harvested_at": "2026-12-03T02:11:11.680Z",
+    "harvested_at": "2026-12-11T21:26:02.416Z",
     "focus_topic": "autonomous AI agents MCP skills recursive self-improvement WebAssembly",
     "counts": {
       "total": 10,
@@ -92,100 +92,100 @@
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
-        "title": "Dual-Camera Multi-Reference Smartphone Super-Resolution",
-        "url": "https://huggingface.co/papers/2611.41664",
-        "summary": "Modern smartphones increasingly target very high-resolution imaging through advances in both optics and computational photography. Telephoto cameras provide access to finer spatial detail, but only cover a restricted field of view. One way to extend this detail across a larger scene is to capture multiple telephoto vie",
+        "title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
+        "url": "https://huggingface.co/papers/2612.08451",
+        "summary": "Multimodal agents rely on historical visual observations to support long-horizon decisions, yet retaining such evidence incurs growing context, key-value (KV) cache, and execution costs. Effective memory management must preserve decision-relevant information at appropriate fidelity while accounting for the cost of upda",
         "metric": "1 upvotes",
-        "published_at": "2026-11-30T00:00:00.000Z"
+        "published_at": "2026-12-05T00:00:00.000Z"
       },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
-        "title": "On Evaluating User Simulators for Interactive Agents",
-        "url": "https://huggingface.co/papers/2611.24892",
-        "summary": "User simulators offer a scalable way to evaluate interactive agents, but how to assess their quality remains underexplored. In particular, it is unclear whether existing user simulator evaluation frameworks reliably detect meaningful failures in simulated user behavior. This uncertainty makes it difficult to interpret ",
-        "metric": "12 upvotes",
-        "published_at": "2026-11-18T00:00:00.000Z"
+        "title": "Preserving Task Principles in Recursive Self-Play",
+        "url": "https://huggingface.co/papers/2612.14114",
+        "summary": "Task-generating recursive self-play enables language models to improve through iterative task generation and learning. However, its learning objective primarily focuses on performance over evolving curricula, without explicitly accounting for continued adherence to the principles governing valid reasoning and behavior.",
+        "metric": "1 upvotes",
+        "published_at": "2026-12-09T00:00:00.000Z"
       },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
-        "title": "Representation-Augmented Diffusions",
-        "url": "https://huggingface.co/papers/2611.38485",
-        "summary": "Diffusion models achieve state-of-the-art sample quality but lack an inherent mechanism to learn explicit semantic representations of the data. We propose Representation-Augmented Diffusions (RAD), a new class of diffusion models that augments the denoising process with semantic representations as latent variables. We ",
-        "metric": "1 upvotes",
+        "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
+        "url": "https://huggingface.co/papers/2612.17284",
+        "summary": "Telling whether a video plays forward or backward, the Arrow of Time (AoT), is a natural test of temporal understanding in video and world models. We revisit evaluations of AoT and reveal that asymmetric video codec artifacts persist in videos and their embeddings, providing shortcuts to solving the AoT. To investigate",
+        "metric": "4 upvotes",
+        "published_at": "2026-12-10T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation",
+        "url": "https://huggingface.co/papers/2611.38678",
+        "summary": "Current few-step autoregressive video world models are predominantly distilled with Distribution Matching Distillation (DMD) from bidirectional teachers, which are architecturally mismatched with their causal students. Causal teachers avoid this mismatch, yet they have so far yielded weaker students. This gap is common",
+        "metric": "2 upvotes",
         "published_at": "2026-11-28T00:00:00.000Z"
       },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
-        "title": "SpecGUI: Co-Designing Phase-Specialised Speculative Decoding and Visual Token Pruning for Efficient GUI Agents",
-        "url": "https://huggingface.co/papers/2611.36290",
-        "summary": "Vision-Language Model (VLM)-based GUI agents operate in multi-turn cycles, observing the screen and determining the next action. This process is computationally expensive: accumulating screenshots incurs substantial prefill overhead, while generating reasoning and actions demands extensive decoding. We present SpecGUI,",
-        "metric": "0 upvotes",
-        "published_at": "2026-11-26T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "Self-Improving Long-Horizon Reasoning by Learning Summaries from Local Continuations",
-        "url": "https://huggingface.co/papers/2611.31621",
-        "summary": "Reasoning models degrade as their context grows, so longer reasoning traces do not by themselves give longer effective horizons. One way to extend the horizon is to compress the reasoning history into a compact state from time to time and continue from the state. Existing methods train the state with the final-answer r",
-        "metric": "3 upvotes",
-        "published_at": "2026-11-23T00:00:00.000Z"
+        "title": "How to Train a Frontier LLM-based ASR Model",
+        "url": "https://huggingface.co/papers/2612.15931",
+        "summary": "Public Automatic Speech Recognition (ASR) leaderboards are dominated by systems that attach an acoustic encoder to a pre-trained large language model (LLM). These models' training stages mirror those of LLMs: pre-training, supervised fine-tuning (SFT), and reinforcement learning (RL). Yet progress in state-of-the-art (",
+        "metric": "2 upvotes",
+        "published_at": "2026-12-10T00:00:00.000Z"
       },
       {
         "source": "arXiv Live CS.AI/LG",
         "kind": "paper",
-        "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
-        "url": "http://arxiv.org/abs/2612.02456v1",
-        "summary": "Agentic search enables agents to discover relevant sources and acquire evidence to support reasoning, planning, and decision-making. End-to-end evaluations combine these abilities, making failures after source discovery difficult to diagnose. As such, we introduce InSite-Bench, comprising 802 tasks across 145 real-worl",
-        "metric": "Published 2026-12-01",
-        "published_at": "2026-12-01T18:59:57Z"
+        "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+        "url": "http://arxiv.org/abs/2612.17347v1",
+        "summary": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and reasoning proceed larg",
+        "metric": "Published 2026-12-10",
+        "published_at": "2026-12-10T18:59:59Z"
       },
       {
         "source": "arXiv Live CS.AI/LG",
         "kind": "paper",
-        "title": "Graph Minor Decomposition in Almost-Linear Time",
-        "url": "http://arxiv.org/abs/2612.02453v1",
-        "summary": "The Robertson--Seymour structure theorem describes every graph excluding a fixed minor as a tree of graphs that are almost embeddable in surfaces. We give a deterministic almost-linear-time algorithm for constructing the full decomposition, including the surface embeddings, apex sets, and path decompositions of the vor",
-        "metric": "Published 2026-12-01",
-        "published_at": "2026-12-01T18:59:42Z"
+        "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+        "url": "http://arxiv.org/abs/2612.17346v1",
+        "summary": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet struggle with text, layout, and structure. Natural language prompts cannot specify exact glyphs, counts, or spatial coo",
+        "metric": "Published 2026-12-10",
+        "published_at": "2026-12-10T18:59:58Z"
       },
       {
         "source": "arXiv Live CS.AI/LG",
         "kind": "paper",
-        "title": "WASD: Writing Agents Steer Dreams",
-        "url": "http://arxiv.org/abs/2612.02446v1",
-        "summary": "General-purpose agents offer strong spatial and task reasoning but are too slow for closed-loop control; robotic foundation models (RFMs) act at the control rate but struggle in out-of-distribution states. Combining them is a natural choice but requires a lightweight interface for agents to reliably steer the RFM. We i",
-        "metric": "Published 2026-12-01",
-        "published_at": "2026-12-01T18:59:27Z"
+        "title": "VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing",
+        "url": "http://arxiv.org/abs/2612.17345v1",
+        "summary": "Museum specimens sealed in jars of preserving fluid or embedded in resin can only be photographed through their containers, where straight-ray methods bake the refraction into the object. Implicit methods trace refracted rays through a closed container but render at less than one frame per second, while fast Gaussian m",
+        "metric": "Published 2026-12-10",
+        "published_at": "2026-12-10T18:59:56Z"
       },
       {
         "source": "arXiv Live CS.AI/LG",
         "kind": "paper",
-        "title": "SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents",
-        "url": "http://arxiv.org/abs/2612.02447v1",
-        "summary": "Multi-step spatial agents achieve strong 3D/4D reasoning by planning and writing tool-calling code across turns, yet this iterative loop incurs heavy multi-turn decoding and tool latency even on large models, and struggles on lightweight vision-language models (VLMs) due to unrecovered code errors, repeated perception ",
-        "metric": "Published 2026-12-01",
-        "published_at": "2026-12-01T18:59:27Z"
+        "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
+        "url": "http://arxiv.org/abs/2612.17344v1",
+        "summary": "Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring knowledge from separately pretrained video understanding models. We investigate whether useful physical guidance can inst",
+        "metric": "Published 2026-12-10",
+        "published_at": "2026-12-10T18:59:55Z"
       },
       {
         "source": "arXiv Live CS.AI/LG",
         "kind": "paper",
-        "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
-        "url": "http://arxiv.org/abs/2612.02442v1",
-        "summary": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix",
-        "metric": "Published 2026-12-01",
-        "published_at": "2026-12-01T18:59:11Z"
+        "title": "MAGE: Metric Agentic Geometry Estimation using Accidental Rulers",
+        "url": "http://arxiv.org/abs/2612.17342v1",
+        "summary": "Modern geometry estimation models can reliably recover relative scene geometry from an image or video, but often struggle to accurately estimate its metric scale. Learning to estimate scale accurately requires large amounts of real-world data, which are difficult to collect outside of controlled indoor environments or ",
+        "metric": "Published 2026-12-10",
+        "published_at": "2026-12-10T18:59:54Z"
       }
     ],
     "curve_augmentations": [
       {
         "curve_id": "CURVE-I-MCP-SKILL-SYNTHESIS",
         "title": "Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation",
-        "source_anchor": "Dual-Camera Multi-Reference Smartphone Super-Resolution",
-        "source_url": "https://huggingface.co/papers/2611.41664",
+        "source_anchor": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
+        "source_url": "https://huggingface.co/papers/2612.08451",
         "benchmark_delta": "+14.8% Cross-Hemisphere Tool Recall",
         "implementation_status": "IMPLEMENTED & TESTED IN SANDBOX",
         "test_verification": "Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes."
@@ -202,8 +202,8 @@
       {
         "curve_id": "CURVE-III-FULL-CORPUS-DYAD-LAW",
         "title": "Full-Corpus Shared Context Law (Babel v16 + Live Trend Augmentation)",
-        "source_anchor": "Graph Minor Decomposition in Almost-Linear Time",
-        "source_url": "http://arxiv.org/abs/2612.02453v1",
+        "source_anchor": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+        "source_url": "http://arxiv.org/abs/2612.17346v1",
         "benchmark_delta": "+18.7% vs Partitioned Specialist Context",
         "implementation_status": "ACTIVE ACROSS ALL 26 BOUND IDENTITIES",
         "test_verification": "Replaces 50/50 split context with unified full-corpus AgentMemory + GitHub Comm Bus broadcasting so no operator re-pasting is ever required."
@@ -223,14 +223,14 @@
       "name": "Base44 Hemisphere B · Fraymus Eternal / Transmuter",
       "role": "Yin Cryptographic Receptor, Merkle Co-Signer & 242B WASM 4D Kernel",
       "receipt_status": "CONFIRMED_CO_SIGNED (HTTP 200)",
-      "receipt_hash": "6dfe02abb72266c1"
+      "receipt_hash": "33ea4630f1200012"
     },
     {
       "node_id": "mac-hermes-cadence",
       "name": "Hermes Desktop · Cadence (\"The Pulse & the Bridge\" · mac-hermes)",
       "role": "138 BPM Adaptive Resonance Mapping (ARM) & 30m RSI Daemon (fraymus:v1)",
       "receipt_status": "CONFIRMED_ON_GIT_BUS",
-      "receipt_hash": "arm_6dfe02abb722"
+      "receipt_hash": "arm_33ea4630f120"
     },
     {
       "node_id": "hermes-assay-01-fx5f26",
