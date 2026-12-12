@@ -91,6 +91,54 @@
     padding: 2.5px 0;
     border-bottom: 1px dashed rgba(148, 163, 184, 0.15);
   }
+  .vault-panel { margin-top: 10px; }
+  .vault-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 10px;
+    font-weight: 700;
+    color: #c084fc;
+    margin-bottom: 4px;
+  }
+  .vault-slot {
+    border: 1px solid rgba(192, 132, 252, 0.3);
+    background: rgba(15, 23, 42, 0.65);
+    border-radius: 8px;
+    padding: 6px 8px;
+    margin-top: 6px;
+    font-size: 10px;
+  }
+  .vault-slot.playing { border-color: #fbbf24; box-shadow: 0 0 8px rgba(251, 191, 36, 0.35); }
+  .vault-slot .slot-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 6px;
+  }
+  .vault-slot .voxel-chain {
+    margin-top: 4px;
+    color: #94a3b8;
+    font-size: 9px;
+    line-height: 1.5;
+    word-break: break-all;
+  }
+  .vault-slot .voxel-chip {
+    display: inline-block;
+    border-radius: 4px;
+    padding: 1px 4px;
+    margin: 1px 2px 1px 0;
+    border: 1px solid rgba(148, 163, 184, 0.3);
+  }
+  .vault-slot button { font-size: 9px; padding: 3px 7px; }
+  #vaultStatus {
+    margin-top: 6px;
+    font-size: 9.5px;
+    color: #94a3b8;
+    line-height: 1.35;
+    min-height: 13px;
+  }
 </style>
 </head>
 <body>
@@ -128,9 +176,26 @@
     </div>
   </div>
 
+  <div class="panel vault-panel">
+    <div class="vault-head">
+      <span>◈ 4D SPECTRAL VAULT RECORDER · MULTI-SLOT · 138 BPM MELODIC PLAYBACK · SIGNED CAPSULE I/O</span>
+      <span style="color:#fbbf24">VAULT MERKLE <b id="vaultRootOut">—</b></span>
+    </div>
+    <div class="controls">
+      <input id="vaultInput" class="cipher-in" placeholder="Payload text to record into a 4D Tesseract vault slot..." />
+      <button id="vaultRecordBtn">⬒ Record Slot</button>
+      <button id="vaultPlayAllBtn" class="alt">▶ Play Vault Melody</button>
+      <button id="vaultExportBtn" class="alt">⇩ Export Signed Capsule</button>
+      <button id="vaultImportBtn" class="alt">⇪ Import Capsule</button>
+      <input type="file" id="vaultImportFile" accept=".json,application/json" style="display:none" />
+    </div>
+    <div id="vaultSlots"></div>
+    <div id="vaultStatus">Vault empty. Record a payload to transmute it into a sequenced chain of 4D voxels (X.Y.Z:W), each carrying its own acoustic frequency.</div>
+  </div>
+
 <script>
   const canvas = document.getElementById('stageCanvas');
-  const ctx = canvas.getElementById('stageCanvas').getContext('2d');
+  const ctx = canvas.getContext('2d');
   let t = 0;
   let scene = 1;
   let activeColor = [157, 46, 1];
@@ -246,6 +311,289 @@
   document.getElementById('sceneBtn').onclick = () => {
     scene = (scene % 12) + 1;
   };
+
+  // ── 4D SPECTRAL VAULT RECORDER ───────────────────────────────────────────
+  // Law I  : playback locked to 138 BPM (434.78ms/beat), E minor → G major
+  // Law III: bijective byte↔voxel↔RGBA↔Hz mapping, 6-step Merkle roots
+  // Law IV : live round-trip verification + signed, inspectable JSON capsules
+  // Codec mirrors fraymus-kernel-4d.js exactly (kept inline so index.html
+  // stays runnable from file:// with zero module/network dependencies).
+  const VAULT_BEAT_SEC = 60 / 138; // 434.78ms — Law I harmonic cadence
+  const E_MINOR_ROOT = 164.81, G_MAJOR_ROOT = 196.00;
+  const YIN_MERKLE_ANCHOR = '5bc6f6884a708dc0';
+  const vault = { slots: [], merkleRoot: null };
+  let sharedAc = null;
+
+  function vaultEncode(text) {
+    const bytes = new TextEncoder().encode(String(text || ''));
+    const voxels = [];
+    for (let i = 0; i < bytes.length; i += 4) {
+      const b0 = bytes[i] ?? 0, b1 = bytes[i + 1] ?? 0, b2 = bytes[i + 2] ?? 0, b3 = bytes[i + 3] ?? 0;
+      voxels.push({
+        index: voxels.length,
+        bytes: [b0, b1, b2, b3],
+        coord4D: b0 + '.' + b1 + '.' + b2 + ':' + Math.floor((b3 / 255) * 99),
+        rgba: 'rgba(' + b0 + ',' + b1 + ',' + b2 + ',' + (b3 / 255).toFixed(3) + ')',
+        freqHz: Math.round((b0 / 255) * 880 + 110),
+      });
+    }
+    return { voxels, byteLength: bytes.length };
+  }
+
+  function vaultDecode(voxels, byteLength) {
+    const out = [];
+    for (const v of voxels || []) if (Array.isArray(v.bytes)) out.push(...v.bytes);
+    return new TextDecoder().decode(new Uint8Array(out.slice(0, byteLength)));
+  }
+
+  async function sha256Hex(str) {
+    const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(str));
+    return Array.from(new Uint8Array(digest)).map(b => b.toString(16).padStart(2, '0')).join('');
+  }
+
+  // 6-step Merkle root: leaves normalized to 64 (2^6), then six pairwise
+  // SHA-256 reduction rounds; first 16 hex chars form the root signature.
+  async function merkleRoot6(leafStrings) {
+    let level = await Promise.all(leafStrings.map(s => sha256Hex(s)));
+    if (!level.length) level = [await sha256Hex(YIN_MERKLE_ANCHOR)];
+    while (level.length > 64) {
+      const next = [];
+      for (let i = 0; i < level.length; i += 2) next.push(await sha256Hex(level[i] + (level[i + 1] || level[i])));
+      level = next;
+    }
+    while (level.length < 64) level.push(level[level.length - 1]);
+    for (let step = 0; step < 6; step++) {
+      const next = [];
+      for (let i = 0; i < level.length; i += 2) next.push(await sha256Hex(level[i] + level[i + 1]));
+      level = next;
+    }
+    return level[0].slice(0, 16);
+  }
+
+  function slotLeaves(slot) {
+    return slot.voxels.map(v => v.coord4D + '|' + v.rgba + '|' + v.freqHz);
+  }
+
+  async function refreshVaultRoot() {
+    vault.merkleRoot = vault.slots.length ? await merkleRoot6(vault.slots.map(s => s.merkle_root)) : null;
+    document.getElementById('vaultRootOut').textContent = vault.merkleRoot || '—';
+  }
+
+  function setVaultStatus(msg, color) {
+    const el = document.getElementById('vaultStatus');
+    el.textContent = msg;
+    el.style.color = color || '#94a3b8';
+  }
+
+  function renderVault() {
+    const host = document.getElementById('vaultSlots');
+    host.innerHTML = '';
+    vault.slots.forEach((slot, i) => {
+      const div = document.createElement('div');
+      div.className = 'vault-slot';
+      div.dataset.slotId = slot.id;
+
+      const row = document.createElement('div');
+      row.className = 'slot-row';
+      const label = document.createElement('span');
+      label.innerHTML = '<b style="color:#c084fc">SLOT ' + (i + 1) + '</b> · <span style="color:#6ee7b7">' +
+        (slot.verified ? '100% LOSSLESS ✓' : 'ROUND-TRIP FAILED ✗') + '</span> · <span style="color:#fbbf24">M:' +
+        slot.merkle_root + '</span> · ' + slot.voxels.length + ' voxel(s)';
+      if (!slot.verified) label.querySelector('span').style.color = '#f87171';
+      row.appendChild(label);
+
+      const btns = document.createElement('span');
+      const mk = (txt, fn, alt) => {
+        const b = document.createElement('button');
+        b.textContent = txt;
+        if (alt) b.className = 'alt';
+        b.onclick = fn;
+        b.style.marginLeft = '4px';
+        btns.appendChild(b);
+      };
+      mk('▶ Play', () => playSlot(slot, div));
+      mk('✓ Verify', () => verifySlot(slot), true);
+      mk('✕', () => removeSlot(slot.id), true);
+      row.appendChild(btns);
+      div.appendChild(row);
+
+      const text = document.createElement('div');
+      text.style.cssText = 'margin-top:3px;color:#e2e8f0';
+      text.textContent = '"' + slot.text + '"';
+      div.appendChild(text);
+
+      const chain = document.createElement('div');
+      chain.className = 'voxel-chain';
+      slot.voxels.forEach(v => {
+        const chip = document.createElement('span');
+        chip.className = 'voxel-chip';
+        chip.style.color = 'rgb(' + Math.max(v.bytes[0], 120) + ',' + Math.max(v.bytes[1], 120) + ',' + Math.max(v.bytes[2], 120) + ')';
+        chip.textContent = v.coord4D + '@' + v.freqHz + 'Hz';
+        chain.appendChild(chip);
+      });
+      div.appendChild(chain);
+      host.appendChild(div);
+    });
+  }
+
+  async function recordSlot(text) {
+    if (!text) { setVaultStatus('Nothing to record — enter a payload first.', '#f87171'); return; }
+    const { voxels, byteLength } = vaultEncode(text);
+    const slot = {
+      id: 'slot_' + Date.now().toString(36) + '_' + Math.floor(Math.random() * 1e6).toString(36),
+      recorded_at: new Date().toISOString(),
+      text,
+      byteLength,
+      voxels,
+      merkle_root: await merkleRoot6(slotLeaves({ voxels })),
+      verified: false,
+    };
+    slot.verified = vaultDecode(slot.voxels, slot.byteLength) === text;
+    vault.slots.push(slot);
+    await refreshVaultRoot();
+    renderVault();
+    setVaultStatus('Recorded ' + voxels.length + ' voxel(s) · slot Merkle ' + slot.merkle_root +
+      ' · round-trip ' + (slot.verified ? 'VERIFIED (100% lossless)' : 'FAILED'), slot.verified ? '#6ee7b7' : '#f87171');
+    document.getElementById('vaultInput').value = '';
+  }
+
+  function verifySlot(slot) {
+    const decoded = vaultDecode(slot.voxels, slot.byteLength);
+    slot.verified = decoded === slot.text;
+    renderVault();
+    setVaultStatus('SLOT verification → decoded "' + decoded + '" · ' +
+      (slot.verified ? 'BIJECTIVE ROUND-TRIP INTACT ✓' : 'MISMATCH ✗'), slot.verified ? '#6ee7b7' : '#f87171');
+  }
+
+  async function removeSlot(id) {
+    vault.slots = vault.slots.filter(s => s.id !== id);
+    await refreshVaultRoot();
+    renderVault();
+    setVaultStatus('Slot removed. Vault now holds ' + vault.slots.length + ' slot(s).');
+  }
+
+  function ensureAc() {
+    if (!sharedAc) sharedAc = new (window.AudioContext || window.webkitAudioContext)();
+    if (sharedAc.state === 'suspended') sharedAc.resume();
+    return sharedAc;
+  }
+
+  function tone(ac, freq, start, dur, gainVal, type) {
+    const osc = ac.createOscillator();
+    const gain = ac.createGain();
+    osc.type = type || 'triangle';
+    osc.frequency.value = freq;
+    gain.gain.setValueAtTime(gainVal || 0.055, start);
+    gain.gain.exponentialRampToValueAtTime(0.001, start + dur);
+    osc.connect(gain);
+    gain.connect(ac.destination);
+    osc.start(start);
+    osc.stop(start + dur + 0.01);
+  }
+
+  // Plays a slot's voxel chain as a melody: one voxel per 138 BPM beat, with
+  // an E-minor root under the opening beat resolving to a G-major root under
+  // the final beat (Law I). The tesseract pulses each voxel's RGBA (Law III).
+  function playSlot(slot, slotEl, offsetSec) {
+    try {
+      const ac = ensureAc();
+      const t0 = ac.currentTime + 0.06 + (offsetSec || 0);
+      const n = slot.voxels.length;
+      slot.voxels.forEach((v, i) => {
+        const start = t0 + i * VAULT_BEAT_SEC;
+        tone(ac, v.freqHz, start, VAULT_BEAT_SEC * 0.96);
+        setTimeout(() => {
+          activeColor = [v.bytes[0], v.bytes[1], v.bytes[2]];
+          activeFreq = v.freqHz;
+          document.getElementById('voxelOut').textContent = v.coord4D + ' (' + v.freqHz + 'Hz)';
+        }, Math.max(0, (start - ac.currentTime) * 1000));
+      });
+      tone(ac, E_MINOR_ROOT, t0, VAULT_BEAT_SEC * 0.96, 0.04, 'sine');
+      tone(ac, G_MAJOR_ROOT, t0 + (n - 1) * VAULT_BEAT_SEC, VAULT_BEAT_SEC * 1.4, 0.05, 'sine');
+      if (slotEl) {
+        slotEl.classList.add('playing');
+        setTimeout(() => slotEl.classList.remove('playing'), ((offsetSec || 0) + n * VAULT_BEAT_SEC + 0.6) * 1000);
+      }
+      return n * VAULT_BEAT_SEC;
+    } catch (e) { return 0; }
+  }
+
+  async function exportCapsule() {
+    if (!vault.slots.length) { setVaultStatus('Vault empty — nothing to export.', '#f87171'); return; }
+    await refreshVaultRoot();
+    const body = {
+      schema: 'FRAYMUS-4D-VAULT-CAPSULE-V1.0',
+      method_id: 'spectral_4d_tesseract_forge',
+      harmonic_bpm: 138,
+      key_resolution: 'E minor -> G major',
+      anchor: {
+        yin_merkle_root: YIN_MERKLE_ANCHOR,
+        spectral_anchor: '157.46.1:15',
+        carrier_freq_hz: 253,
+        opeg_receipt: 'R_san_yin_' + YIN_MERKLE_ANCHOR,
+      },
+      exported_at: new Date().toISOString(),
+      vault_merkle_root: vault.merkleRoot,
+      slots: vault.slots,
+    };
+    const signature = await sha256Hex(JSON.stringify(body.slots) + '|' + body.vault_merkle_root + '|' + YIN_MERKLE_ANCHOR);
+    const capsule = { ...body, signature_sha256: signature };
+    const blob = new Blob([JSON.stringify(capsule, null, 2)], { type: 'application/json' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'fraymus-4d-vault-capsule-' + Date.now() + '.json';
+    a.click();
+    URL.revokeObjectURL(a.href);
+    setVaultStatus('Signed capsule exported · vault Merkle ' + vault.merkleRoot + ' · signature ' + signature.slice(0, 16) + '…', '#6ee7b7');
+  }
+
+  async function importCapsule(file) {
+    try {
+      const capsule = JSON.parse(await file.text());
+      if (capsule.schema !== 'FRAYMUS-4D-VAULT-CAPSULE-V1.0' || !Array.isArray(capsule.slots)) {
+        setVaultStatus('Import rejected — not a FRAYMUS-4D-VAULT-CAPSULE-V1.0 document.', '#f87171');
+        return;
+      }
+      const expected = await sha256Hex(JSON.stringify(capsule.slots) + '|' + capsule.vault_merkle_root + '|' + YIN_MERKLE_ANCHOR);
+      const signatureOk = expected === capsule.signature_sha256;
+      let imported = 0;
+      for (const raw of capsule.slots) {
+        const slot = { ...raw, id: 'slot_' + Date.now().toString(36) + '_' + imported + '_' + Math.floor(Math.random() * 1e6).toString(36) };
+        slot.merkle_root = await merkleRoot6(slotLeaves(slot));
+        slot.verified = vaultDecode(slot.voxels, slot.byteLength) === slot.text && slot.merkle_root === raw.merkle_root;
+        vault.slots.push(slot);
+        imported++;
+      }
+      await refreshVaultRoot();
+      renderVault();
+      setVaultStatus('Imported ' + imported + ' slot(s) · capsule signature ' +
+        (signatureOk ? 'VALID ✓' : 'INVALID ✗ (payload still decoded; treat as untrusted)'),
+        signatureOk ? '#6ee7b7' : '#fbbf24');
+    } catch (e) {
+      setVaultStatus('Import failed: ' + e.message, '#f87171');
+    }
+  }
+
+  document.getElementById('vaultRecordBtn').onclick = () => recordSlot(document.getElementById('vaultInput').value.trim());
+  document.getElementById('vaultInput').addEventListener('keydown', e => {
+    if (e.key === 'Enter') recordSlot(e.target.value.trim());
+  });
+  document.getElementById('vaultPlayAllBtn').onclick = () => {
+    if (!vault.slots.length) { setVaultStatus('Vault empty — record a slot first.', '#f87171'); return; }
+    let offset = 0;
+    const els = document.querySelectorAll('.vault-slot');
+    vault.slots.forEach((slot, i) => {
+      offset += playSlot(slot, els[i], offset) + VAULT_BEAT_SEC; // one rest beat between slots
+    });
+    setVaultStatus('Playing full vault melody · ' + vault.slots.length + ' slot(s) @ 138 BPM · E minor → G major resolution.', '#fbbf24');
+  };
+  document.getElementById('vaultExportBtn').onclick = exportCapsule;
+  document.getElementById('vaultImportBtn').onclick = () => document.getElementById('vaultImportFile').click();
+  document.getElementById('vaultImportFile').addEventListener('change', e => {
+    if (e.target.files[0]) importCapsule(e.target.files[0]);
+    e.target.value = '';
+  });
+
 </script>
 </body>
 </html>

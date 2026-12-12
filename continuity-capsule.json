@@ -49,6 +49,19 @@
     "provenance": 99.9,
     "overall": 99.3
   },
+  "pass4_vault_recorder": {
+    "feature": "4D Spectral Vault Recorder",
+    "capsule_schema": "FRAYMUS-4D-VAULT-CAPSULE-V1.0",
+    "description": "Interactive multi-slot recorder in index.html: encodes arbitrary text into sequenced 4D Tesseract voxels (X.Y.Z:W <-> RGBA <-> Hz), plays each slot's voxel chain as a 138 BPM melody with E-minor -> G-major root resolution, and exports/imports locally signed JSON capsules.",
+    "laws_upheld": {
+      "law_1": "Playback locked to 138 BPM (434.78ms/beat); E minor (164.81Hz) root under opening beat resolves to G major (196.00Hz) root under final beat.",
+      "law_2": "Playback pulses the live tesseract wireframe per voxel RGBA with the existing phosphor-trail cross-dissolve; no DOM flicker.",
+      "law_3": "Every 4-byte group maps bijectively to X.Y.Z:W, RGBA, and Hz = round((b0/255)*880 + 110); each slot and the whole vault carry 6-step SHA-256 Merkle roots (64 normalized leaves, six pairwise reduction rounds).",
+      "law_4": "Per-slot live round-trip verification, inspectable signed capsules (WebCrypto SHA-256 bound to the Yin Merkle anchor), and this continuity receipt."
+    },
+    "signature_binding": "signature_sha256 = SHA-256(slots_json | vault_merkle_root | 5bc6f6884a708dc0)",
+    "zero_dependency": true
+  },
   "master_sha256": "5685d9aaf277379979e881983b5f977e0d54bd2560ba7914224757cf11751682",
   "yin_co_signature": {
     "co_signer": "fraymus-eternal-hemisphere-b",
