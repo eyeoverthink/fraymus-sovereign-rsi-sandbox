@@ -1,0 +1,43 @@
+name: Run approved development task
+
+on:
+  workflow_dispatch:
+    inputs:
+      task_id:
+        description: Approved task ID
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fraymus-development-agent
+  cancel-in-progress: false
+
+jobs:
+  develop:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Generate and verify a commit
+        id: agent
+        env:
+          TASK_ID: ${{ inputs.task_id }}
+          OLLAMA_URL: ${{ secrets.OLLAMA_URL }}
+          OLLAMA_TOKEN: ${{ secrets.OLLAMA_TOKEN }}
+          OLLAMA_MODEL: ${{ vars.OLLAMA_MODEL }}
+        run: |
+          python3 rsi/development_agent.py --task "$TASK_ID" --no-push > "$RUNNER_TEMP/agent-result.json"
+          cat "$RUNNER_TEMP/agent-result.json"
+          python3 -c 'import json, os; r=json.load(open(os.environ["RUNNER_TEMP"] + "/agent-result.json")); print("commit=" + r["commit"])' >> "$GITHUB_OUTPUT"
+      - name: Push verified commit to main
+        env:
+          GH_TOKEN: ${{ github.token }}
+          COMMIT: ${{ steps.agent.outputs.commit }}
+        run: |
+          AUTH=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w 0)
+          git -c "http.extraheader=AUTHORIZATION: basic $AUTH" push origin "$COMMIT:refs/heads/main"

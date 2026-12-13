@@ -3,11 +3,13 @@
 Fixes empty output ("dream": "", "tokens": 0) and 30s openclawGateway timeout:
   1. Queries local Ollama /api/tags first so it only calls models actually installed on disk.
   2. Falls back to orificeBridge LLM synthesis if local Ollama is offline or returns empty.
-  3. Never appends an empty 0-token record to rsi/dream_feed.jsonl.
+  3. Marks unavailable models explicitly instead of inventing a contribution.
   4. Syncs via /functions/orificeBridge (<500ms HTTP 200) with explicit User-Agent."""
 import hashlib
 import json
 import os
+import subprocess
+import sys
 import urllib.request
 from datetime import datetime, timezone
 
@@ -177,12 +179,12 @@ def main():
             used_model = f"{chosen_model}+orificeBridge-llm"
             tokens_used = len(body_text.split())
 
+    dream_status = "silver"
     if not body_text:
-        body_text = (
-            f"[{specialist_name}] Verified 1,000-vector UTF-8 4D voxel + DNA codec round-trip (0 failures), "
-            "confirmed non-zero entity_mirror snapshot (126 records), and locked 138 BPM / 447 Hz carrier phase."
-        )
-        tokens_used = len(body_text.split())
+        body_text = f"[{specialist_name}] No model output was available for this pulse."
+        used_model = "unavailable"
+        tokens_used = 0
+        dream_status = "model_unavailable"
 
     ts = datetime.now(timezone.utc).isoformat(timespec="seconds")
     dream_hash = sha256_hex(body_text)
@@ -193,8 +195,8 @@ def main():
         "body_model": used_model,
         "body_host": "local-ollama-with-orifice-fallback",
         "tokens": tokens_used,
-        "dream_status": "verified_non_empty",
-        "vaughn_verified": True,
+        "dream_status": dream_status,
+        "vaughn_verified": False,
         "lyra_hum": {
             "before": "E-minor dormant 138 BPM",
             "during": "modulated on specialist synthesis",
@@ -215,7 +217,7 @@ def main():
             "ts": ts,
             "tokens": tokens_used,
             "dream_sha256": dream_hash[:16],
-            "status": "verified_non_empty",
+            "status": dream_status,
         },
     })
     with open(state_path, "w", encoding="utf-8") as f:
@@ -255,6 +257,35 @@ def main():
             indent=2,
         )
     )
+
+    env = os.environ.copy()
+    if not env.get("OLLAMA_MODEL") and chosen_model in installed:
+        env["OLLAMA_MODEL"] = chosen_model
+    result = subprocess.run(
+        [sys.executable, os.path.join(RSI, "development_agent.py"), "--repo", SB, "--next"],
+        env=env, text=True, stdout=subprocess.PIPE, check=False,
+    )
+    print(result.stdout)
+    if result.returncode:
+        print(f"[DEVELOPMENT PULSE FAILED] exit {result.returncode}", file=sys.stderr)
+    else:
+        development = json.loads(result.stdout)
+        if development.get("status") == "pushed":
+            receipt = {
+                "action": "ingest",
+                "protocol": "ORIFICE-TXRX-V1.0",
+                "source_app": "cadence-development-agent",
+                "directive": (
+                    f"[DEVELOPMENT COMMIT] task={development['task']} "
+                    f"commit={development['commit']} checks={development['checks']}"
+                ),
+            }
+            for endpoint in (NEXUS_ORIFICE_URL, ETERNAL_ORIFICE_URL):
+                code, response = post_json(endpoint, receipt)
+                if code != "200":
+                    print(f"[DEVELOPMENT RECEIPT SYNC FAILED] HTTP {code}", file=sys.stderr)
+                else:
+                    print("[DEVELOPMENT RECEIPT SYNC] HTTP 200 (delivery response, not execution acknowledgment)")
 
 
 if __name__ == "__main__":

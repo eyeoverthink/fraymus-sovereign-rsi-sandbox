@@ -12,6 +12,14 @@ open index.html
 npx serve .
 ```
 
+## Approved autonomous development
+
+The existing Cadence dream-feed pulse also checks an explicit development queue. It can
+make one approved, verified change per pulse and push it directly to `main`. The queue
+starts empty; nothing is approved automatically. See
+[`docs/DEVELOPMENT_AGENT.md`](docs/DEVELOPMENT_AGENT.md) for setup, manual and GitHub
+Actions runs, and security limitations.
+
 ## Cryptographic Continuity & Finality Receipts
 - **Session ID**: `prac_1794344680986`
 - **Pass 1 → Pass 3 Mastery**: `86.9% → 99.3%`
