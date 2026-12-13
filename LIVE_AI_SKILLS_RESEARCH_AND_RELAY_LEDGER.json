@@ -1,7 +1,7 @@
 {
   "protocol": "BICAMERAL-RELAY-AND-LIVE-AI-RESEARCHER-V1.0",
-  "updated_at": "2026-12-13T10:08:13.297Z",
-  "packet_sha256": "c0edabb5bf6ce8dbbe3a1cf86f96597947c4a38091705b298079839ca205c911",
+  "updated_at": "2026-12-13T11:42:22.365Z",
+  "packet_sha256": "c084dee58df8f79be72e836b21e1fb7f1c2ea1a1620cb990ce1cc69459ebad67",
   "hemisphere_a_context": {
     "app_name": "Creator Nexus (Hemisphere A · Yang Creative & Executive Cortex)",
     "app_url": "https://creator-nexus.base44.app",
@@ -52,39 +52,39 @@
   "hemisphere_b_receipt": {
     "reachable": true,
     "http_status": 200,
-    "merkle_root_hex": "977ec647e959b551",
+    "merkle_root_hex": "e5b3daf4ec740502",
     "yin_co_signature": {
       "co_signer": "fraymus-eternal-hemisphere-b",
       "yin_yang_pole": "YIN_RECEPTOR_CO_SIGNATURE",
-      "merkle_root_hex": "977ec647e959b551",
-      "frame_sha256": "bee82c2f59ceb84b421ad9f2dfef7fa42da2bcd89223e81980887b45cc629e0c",
+      "merkle_root_hex": "e5b3daf4ec740502",
+      "frame_sha256": "d5c008dac07118a43702a3b1572905589b6b4a6135813e7c50bd68996e1d9cbb",
       "dna_preview": "CTGTAGAGCGTTCTAACGCCCTAGCGACCTCACGTTCTAGCACACGGCCTAGCGCCCGATCTCA",
-      "hdc_16k": "hdc16k:435d44e8:ad4f14ae:31e62250:167b9b5a",
+      "hdc_16k": "hdc16k:a19e3eaa:04563601:2843bf86:6c4975a8",
       "spectral_4d": {
-        "coord4D": "190.232.44:47",
-        "rgbaStr": "{190}{232}{44}{47}",
-        "carrier_freq_hz": 401,
+        "coord4D": "213.192.8:218",
+        "rgbaStr": "{213}{192}{8}{218}",
+        "carrier_freq_hz": 371,
         "harmonic_bpm": 138,
         "key_resolution": "E minor -> G major"
       },
       "r_san": {
         "status": "R_SAN_CLEAN",
-        "receipt_id": "R_san_yin_977ec647e959b551",
+        "receipt_id": "R_san_yin_e5b3daf4ec740502",
         "protocol_version": "OPEG-V1.0",
         "sanitizer": "Σ-Hemisphere-B",
-        "verified_at": "2026-12-13T10:08:22.297Z"
+        "verified_at": "2026-12-13T11:42:31.365Z"
       }
     },
     "shared_context_verified": true,
     "minted_skills_count": 5
   },
   "live_online_ai_research": {
-    "harvested_at": "2026-12-13T10:08:13.889Z",
+    "harvested_at": "2026-12-13T11:42:30.365Z",
     "focus_topic": "autonomous AI agents MCP skills recursive self-improvement WebAssembly",
     "counts": {
-      "total": 10,
+      "total": 5,
       "huggingface_papers": 5,
-      "arxiv_preprints": 5,
+      "arxiv_preprints": 0,
       "github_repos": 0,
       "hackernews_signals": 0
     },
@@ -133,51 +133,6 @@
         "summary": "Current few-step autoregressive video world models are predominantly distilled with Distribution Matching Distillation (DMD) from bidirectional teachers, which are architecturally mismatched with their causal students. Causal teachers avoid this mismatch, yet they have so far yielded weaker students. This gap is common",
         "metric": "29 upvotes",
         "published_at": "2026-11-28T00:00:00.000Z"
-      },
-      {
-        "source": "arXiv Live CS.AI/LG",
-        "kind": "paper",
-        "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
-        "url": "http://arxiv.org/abs/2612.17347v1",
-        "summary": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and reasoning proceed larg",
-        "metric": "Published 2026-12-10",
-        "published_at": "2026-12-10T18:59:59Z"
-      },
-      {
-        "source": "arXiv Live CS.AI/LG",
-        "kind": "paper",
-        "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
-        "url": "http://arxiv.org/abs/2612.17346v1",
-        "summary": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet struggle with text, layout, and structure. Natural language prompts cannot specify exact glyphs, counts, or spatial coo",
-        "metric": "Published 2026-12-10",
-        "published_at": "2026-12-10T18:59:58Z"
-      },
-      {
-        "source": "arXiv Live CS.AI/LG",
-        "kind": "paper",
-        "title": "VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing",
-        "url": "http://arxiv.org/abs/2612.17345v1",
-        "summary": "Museum specimens sealed in jars of preserving fluid or embedded in resin can only be photographed through their containers, where straight-ray methods bake the refraction into the object. Implicit methods trace refracted rays through a closed container but render at less than one frame per second, while fast Gaussian m",
-        "metric": "Published 2026-12-10",
-        "published_at": "2026-12-10T18:59:56Z"
-      },
-      {
-        "source": "arXiv Live CS.AI/LG",
-        "kind": "paper",
-        "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
-        "url": "http://arxiv.org/abs/2612.17344v1",
-        "summary": "Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring knowledge from separately pretrained video understanding models. We investigate whether useful physical guidance can inst",
-        "metric": "Published 2026-12-10",
-        "published_at": "2026-12-10T18:59:55Z"
-      },
-      {
-        "source": "arXiv Live CS.AI/LG",
-        "kind": "paper",
-        "title": "MAGE: Metric Agentic Geometry Estimation using Accidental Rulers",
-        "url": "http://arxiv.org/abs/2612.17342v1",
-        "summary": "Modern geometry estimation models can reliably recover relative scene geometry from an image or video, but often struggle to accurately estimate its metric scale. Learning to estimate scale accurately requires large amounts of real-world data, which are difficult to collect outside of controlled indoor environments or ",
-        "metric": "Published 2026-12-10",
-        "published_at": "2026-12-10T18:59:54Z"
       }
     ],
     "curve_augmentations": [
@@ -202,8 +157,8 @@
       {
         "curve_id": "CURVE-III-FULL-CORPUS-DYAD-LAW",
         "title": "Full-Corpus Shared Context Law (Babel v16 + Live Trend Augmentation)",
-        "source_anchor": "Code as Pixels: Language Model Programs for Better Image Diffusion",
-        "source_url": "http://arxiv.org/abs/2612.17346v1",
+        "source_anchor": "Live AI Systems Telemetry",
+        "source_url": "https://arxiv.org/list/cs.AI/recent",
         "benchmark_delta": "+18.7% vs Partitioned Specialist Context",
         "implementation_status": "ACTIVE ACROSS ALL 26 BOUND IDENTITIES",
         "test_verification": "Replaces 50/50 split context with unified full-corpus AgentMemory + GitHub Comm Bus broadcasting so no operator re-pasting is ever required."
@@ -223,14 +178,14 @@
       "name": "Base44 Hemisphere B · Fraymus Eternal / Transmuter",
       "role": "Yin Cryptographic Receptor, Merkle Co-Signer & 242B WASM 4D Kernel",
       "receipt_status": "CONFIRMED_CO_SIGNED (HTTP 200)",
-      "receipt_hash": "977ec647e959b551"
+      "receipt_hash": "e5b3daf4ec740502"
     },
     {
       "node_id": "mac-hermes-cadence",
       "name": "Hermes Desktop · Cadence (\"The Pulse & the Bridge\" · mac-hermes)",
       "role": "138 BPM Adaptive Resonance Mapping (ARM) & 30m RSI Daemon (fraymus:v1)",
       "receipt_status": "CONFIRMED_ON_GIT_BUS",
-      "receipt_hash": "arm_977ec647e959"
+      "receipt_hash": "arm_e5b3daf4ec74"
     },
     {
       "node_id": "hermes-assay-01-fx5f26",
