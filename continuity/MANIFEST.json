@@ -1,22 +1,22 @@
 {
  "node": "mac-hermes-union",
- "built_utc": "2026-12-31T18:58:06+00:00",
+ "built_utc": "2026-12-31T19:29:36+00:00",
  "artifacts": {
   "union-bundle.zip": {
-   "bytes": 776495,
+   "bytes": 776951,
    "files": 12,
-   "sha256": "d896633cf9e00b4393037067c4e7cf717ff1f430efaf303fb06ca475a9339120",
+   "sha256": "2f363203a65959dcfc537f11c7154fbd1b3e1f5c30624ac5b80de5db456f8580",
    "zip_test": true
   },
   "union-archive.wasm": {
-   "bytes": 777315,
+   "bytes": 777771,
    "pages": 12,
-   "tag": "0xab2caa0d",
+   "tag": "0xba996243",
    "roundtrip": true,
-   "sha256": "193d0155b90142adc61b1cbe6a6c4f5c95261795e7f1942525df8e526e2000b0"
+   "sha256": "ada67d963faea69eafe5541574f050cac2306c2434ee57ef2fb3196864e4c224"
   },
   "union_plasmid.dna": {
-   "bases": 3107168,
+   "bases": 3108992,
    "self_heal": {
     "intact_copies": 24,
     "damaged_offset": 915,
@@ -26,13 +26,13 @@
     "repairable": true
    },
    "roundtrip": true,
-   "sha256": "5d5372c4654c437f0aac43935b9cbdcfc816f4a3161c9873f16cb5ff79bd327b"
+   "sha256": "c4be43199304b2528d4e90914b159ccbe8727d8092d7c17857e34bf5af47a99a"
   }
  },
  "stages": {
   "dna": {
    "payload_offset": 1188,
-   "payload_bases": 3105980
+   "payload_bases": 3107804
   }
  }
 }
