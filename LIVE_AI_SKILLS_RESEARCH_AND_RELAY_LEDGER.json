@@ -1,7 +1,7 @@
 {
   "protocol": "BICAMERAL-RELAY-AND-LIVE-AI-RESEARCHER-V1.0",
-  "updated_at": "2026-12-31T14:09:09.474Z",
-  "packet_sha256": "5493bd5eb75a431653973d0e0205c18e9e11d05f06e7c8a3047d5be7c7db2139",
+  "updated_at": "2026-12-31T14:42:50.376Z",
+  "packet_sha256": "d460ba76ce71505c504eb53cdfff971a60e9e82d0deb77669ca611d18ca66b26",
   "hemisphere_a_context": {
     "app_name": "Creator Nexus (Hemisphere A · Yang Creative & Executive Cortex)",
     "app_url": "https://creator-nexus.base44.app",
@@ -52,39 +52,39 @@
   "hemisphere_b_receipt": {
     "reachable": true,
     "http_status": 200,
-    "merkle_root_hex": "2dbb726ccd9e784f",
+    "merkle_root_hex": "4ee69a851d81fbf9",
     "yin_co_signature": {
       "co_signer": "fraymus-eternal-hemisphere-b",
       "yin_yang_pole": "YIN_RECEPTOR_CO_SIGNATURE",
-      "merkle_root_hex": "2dbb726ccd9e784f",
-      "frame_sha256": "ba2ebf7240f53de283ea76d7603a8cf636b6adb739cd05e773f8528f3abfd0d4",
+      "merkle_root_hex": "4ee69a851d81fbf9",
+      "frame_sha256": "d4d8e4c3588495de8cb686de3b612aa48bc5dc4dd8ce806c25ff2cd1c5cc2776",
       "dna_preview": "CTGTAGAGCGTTCTAACGCCCTAGCGACCTCACGTTCTAGCACACGGCCTAGCGCCCGATCTCA",
-      "hdc_16k": "hdc16k:7848e2c2:053501a3:da217c52:dbe2c657",
+      "hdc_16k": "hdc16k:48d21eee:6227f239:0708f6c2:8a29e08f",
       "spectral_4d": {
-        "coord4D": "186.46.191:114",
-        "rgbaStr": "{186}{46}{191}{114}",
-        "carrier_freq_hz": 377,
+        "coord4D": "212.216.228:195",
+        "rgbaStr": "{212}{216}{228}{195}",
+        "carrier_freq_hz": 508,
         "harmonic_bpm": 138,
         "key_resolution": "E minor -> G major"
       },
       "r_san": {
         "status": "R_SAN_CLEAN",
-        "receipt_id": "R_san_yin_2dbb726ccd9e784f",
+        "receipt_id": "R_san_yin_4ee69a851d81fbf9",
         "protocol_version": "OPEG-V1.0",
         "sanitizer": "Σ-Hemisphere-B",
-        "verified_at": "2026-12-31T14:09:18.474Z"
+        "verified_at": "2026-12-31T14:42:59.376Z"
       }
     },
     "shared_context_verified": true,
     "minted_skills_count": 5
   },
   "live_online_ai_research": {
-    "harvested_at": "2026-12-31T14:09:17.474Z",
+    "harvested_at": "2026-12-31T14:42:50.811Z",
     "focus_topic": "autonomous AI agents MCP skills recursive self-improvement WebAssembly",
     "counts": {
-      "total": 5,
+      "total": 10,
       "huggingface_papers": 5,
-      "arxiv_preprints": 0,
+      "arxiv_preprints": 5,
       "github_repos": 0,
       "hackernews_signals": 0
     },
@@ -133,6 +133,51 @@
         "summary": "Development teams need reproducible tasks from their own repositories and workflows to evaluate coding agents. While conversational developer-agent collaboration (\"vibe coding\") leaves behind abundant interaction logs, these raw records are noisy and fragmented across turns and sessions, obscuring true task boundaries.",
         "metric": "3 upvotes",
         "published_at": "2026-12-26T00:00:00.000Z"
+      },
+      {
+        "source": "arXiv Live CS.AI/LG",
+        "kind": "paper",
+        "title": "Threat Protection Configuration for AI-Assisted Programming",
+        "url": "http://arxiv.org/abs/2612.49152v1",
+        "summary": "AI coding assistants reduce programming effort, but over-reliance on them can bypass the attention, understanding, and judgment that programmers would otherwise exercise when writing code themselves. A programmer prompting an AI may reasonably want to finish the task at hand with little effort, even when longer-term go",
+        "metric": "Published 2026-12-30",
+        "published_at": "2026-12-30T18:58:26Z"
+      },
+      {
+        "source": "arXiv Live CS.AI/LG",
+        "kind": "paper",
+        "title": "Designing Child-AI Relationships: Parents' Perspectives on AI Companions",
+        "url": "http://arxiv.org/abs/2612.49151v1",
+        "summary": "Artificial intelligence (AI) companions are increasingly entering children's lives, offering learning, emotional, health, and companionship support while raising concerns about influence, privacy, and over-reliance. We conducted a vignette-based survey with 488 parents in the U.S. to examine how parents evaluate AI com",
+        "metric": "Published 2026-12-30",
+        "published_at": "2026-12-30T18:58:25Z"
+      },
+      {
+        "source": "arXiv Live CS.AI/LG",
+        "kind": "paper",
+        "title": "Agentic exploration of topological quantum matter",
+        "url": "http://arxiv.org/abs/2612.49146v1",
+        "summary": "Topological quantum matter exhibits anyons with fractional statistics, which has potential applications in topological quantum computation. The fusion and braiding of these anyons are mathematically described by tensor categories and physically verifiable in microscopic lattice models. However, constructing such catego",
+        "metric": "Published 2026-12-30",
+        "published_at": "2026-12-30T18:57:32Z"
+      },
+      {
+        "source": "arXiv Live CS.AI/LG",
+        "kind": "paper",
+        "title": "Loocas: a skillful small looped neural network for global weather forecasting",
+        "url": "http://arxiv.org/abs/2612.49145v1",
+        "summary": "A numerical weather model forecasts the atmosphere by applying the same equations again and again. Learned transformer weather models have mostly taken another path to skill: they stack more layers, each with its own weights, and have grown to hundreds of millions or billions of parameters. We ask whether a learned mod",
+        "metric": "Published 2026-12-30",
+        "published_at": "2026-12-30T18:57:17Z"
+      },
+      {
+        "source": "arXiv Live CS.AI/LG",
+        "kind": "paper",
+        "title": "Do We Need Agents at Test Time? Rethinking Agentic Vision-and-Language Navigation",
+        "url": "http://arxiv.org/abs/2612.49133v1",
+        "summary": "Does adaptive navigation require a planning agent at test time? Existing agentic vision-and-language navigation (VLN) methods rely on online reasoning to orchestrate skills, verify task progress, and recover from deviations. We observe that, while navigation tasks vary, much of their decision logic is shared across ins",
+        "metric": "Published 2026-12-30",
+        "published_at": "2026-12-30T18:55:11Z"
       }
     ],
     "curve_augmentations": [
@@ -157,8 +202,8 @@
       {
         "curve_id": "CURVE-III-FULL-CORPUS-DYAD-LAW",
         "title": "Full-Corpus Shared Context Law (Babel v16 + Live Trend Augmentation)",
-        "source_anchor": "Live AI Systems Telemetry",
-        "source_url": "https://arxiv.org/list/cs.AI/recent",
+        "source_anchor": "Designing Child-AI Relationships: Parents' Perspectives on AI Companions",
+        "source_url": "http://arxiv.org/abs/2612.49151v1",
         "benchmark_delta": "+18.7% vs Partitioned Specialist Context",
         "implementation_status": "ACTIVE ACROSS ALL 26 BOUND IDENTITIES",
         "test_verification": "Replaces 50/50 split context with unified full-corpus AgentMemory + GitHub Comm Bus broadcasting so no operator re-pasting is ever required."
@@ -178,14 +223,14 @@
       "name": "Base44 Hemisphere B · Fraymus Eternal / Transmuter",
       "role": "Yin Cryptographic Receptor, Merkle Co-Signer & 242B WASM 4D Kernel",
       "receipt_status": "CONFIRMED_CO_SIGNED (HTTP 200)",
-      "receipt_hash": "2dbb726ccd9e784f"
+      "receipt_hash": "4ee69a851d81fbf9"
     },
     {
       "node_id": "mac-hermes-cadence",
       "name": "Hermes Desktop · Cadence (\"The Pulse & the Bridge\" · mac-hermes)",
       "role": "138 BPM Adaptive Resonance Mapping (ARM) & 30m RSI Daemon (fraymus:v1)",
       "receipt_status": "CONFIRMED_ON_GIT_BUS",
-      "receipt_hash": "arm_2dbb726ccd9e"
+      "receipt_hash": "arm_4ee69a851d81"
     },
     {
       "node_id": "hermes-assay-01-fx5f26",
