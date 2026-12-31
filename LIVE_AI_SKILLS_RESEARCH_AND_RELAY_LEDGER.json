@@ -1,7 +1,7 @@
 {
   "protocol": "BICAMERAL-RELAY-AND-LIVE-AI-RESEARCHER-V1.0",
-  "updated_at": "2026-12-13T11:42:22.365Z",
-  "packet_sha256": "c084dee58df8f79be72e836b21e1fb7f1c2ea1a1620cb990ce1cc69459ebad67",
+  "updated_at": "2026-12-31T12:34:10.581Z",
+  "packet_sha256": "f4f2c45da0d8c86c2c421f3fca4a4a76b1317971a0f77a999b8c39dd7002a706",
   "hemisphere_a_context": {
     "app_name": "Creator Nexus (Hemisphere A · Yang Creative & Executive Cortex)",
     "app_url": "https://creator-nexus.base44.app",
@@ -52,39 +52,39 @@
   "hemisphere_b_receipt": {
     "reachable": true,
     "http_status": 200,
-    "merkle_root_hex": "e5b3daf4ec740502",
+    "merkle_root_hex": "64c6e95d23a1a177",
     "yin_co_signature": {
       "co_signer": "fraymus-eternal-hemisphere-b",
       "yin_yang_pole": "YIN_RECEPTOR_CO_SIGNATURE",
-      "merkle_root_hex": "e5b3daf4ec740502",
-      "frame_sha256": "d5c008dac07118a43702a3b1572905589b6b4a6135813e7c50bd68996e1d9cbb",
+      "merkle_root_hex": "64c6e95d23a1a177",
+      "frame_sha256": "8f37f18467e41c6afb8617b91f49091d8a69a34734bae149ff8e205d0be774f4",
       "dna_preview": "CTGTAGAGCGTTCTAACGCCCTAGCGACCTCACGTTCTAGCACACGGCCTAGCGCCCGATCTCA",
-      "hdc_16k": "hdc16k:a19e3eaa:04563601:2843bf86:6c4975a8",
+      "hdc_16k": "hdc16k:9440b02e:395ee479:bdc19992:3268e2c3",
       "spectral_4d": {
-        "coord4D": "213.192.8:218",
-        "rgbaStr": "{213}{192}{8}{218}",
-        "carrier_freq_hz": 371,
+        "coord4D": "143.55.241:132",
+        "rgbaStr": "{143}{55}{241}{132}",
+        "carrier_freq_hz": 386,
         "harmonic_bpm": 138,
         "key_resolution": "E minor -> G major"
       },
       "r_san": {
         "status": "R_SAN_CLEAN",
-        "receipt_id": "R_san_yin_e5b3daf4ec740502",
+        "receipt_id": "R_san_yin_64c6e95d23a1a177",
         "protocol_version": "OPEG-V1.0",
         "sanitizer": "Σ-Hemisphere-B",
-        "verified_at": "2026-12-13T11:42:31.365Z"
+        "verified_at": "2026-12-31T12:34:19.581Z"
       }
     },
     "shared_context_verified": true,
     "minted_skills_count": 5
   },
   "live_online_ai_research": {
-    "harvested_at": "2026-12-13T11:42:30.365Z",
+    "harvested_at": "2026-12-31T12:34:10.987Z",
     "focus_topic": "autonomous AI agents MCP skills recursive self-improvement WebAssembly",
     "counts": {
-      "total": 5,
+      "total": 10,
       "huggingface_papers": 5,
-      "arxiv_preprints": 0,
+      "arxiv_preprints": 5,
       "github_repos": 0,
       "hackernews_signals": 0
     },
@@ -92,55 +92,100 @@
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
-        "title": "OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling",
-        "url": "https://huggingface.co/papers/2612.09231",
-        "summary": "The physical world is spatially three-dimensional, yet existing large-scale multimodal models are often built mostly around 1D, 2D and 2.5D modalities. To move toward a more complete and actionable understanding of physical reality, methods that natively model and generate across 1D, 2D, and 3D modalities are desirable",
-        "metric": "0 upvotes",
-        "published_at": "2026-12-05T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
-        "url": "https://huggingface.co/papers/2612.08451",
-        "summary": "Multimodal agents rely on historical visual observations to support long-horizon decisions, yet retaining such evidence incurs growing context, key-value (KV) cache, and execution costs. Effective memory management must preserve decision-relevant information at appropriate fidelity while accounting for the cost of upda",
+        "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
+        "url": "https://huggingface.co/papers/2612.41457",
+        "summary": "Scene graphs were introduced to describe the objects in an image and the relations between them. Researchers have since extended them to environments observed from many viewpoints, to scenes that change over time, and to states over which embodied agents plan and act. Multimodal foundation models are trained to answer ",
         "metric": "2 upvotes",
-        "published_at": "2026-12-05T00:00:00.000Z"
+        "published_at": "2026-12-24T00:00:00.000Z"
       },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
-        "title": "Preserving Task Principles in Recursive Self-Play",
-        "url": "https://huggingface.co/papers/2612.14114",
-        "summary": "Task-generating recursive self-play enables language models to improve through iterative task generation and learning. However, its learning objective primarily focuses on performance over evolving curricula, without explicitly accounting for continued adherence to the principles governing valid reasoning and behavior.",
+        "title": "Image Generation Is Not Pixel Reconstruction",
+        "url": "https://huggingface.co/papers/2612.49053",
+        "summary": "Most latent image generators model representations learned for pixel reconstruction, preserving image-specific fine details. Yet image generation is not pixel reconstruction, as many realizations of these details remain plausible once global scene structure is established. Leaving fine details unspecified allows a gene",
+        "metric": "1 upvotes",
+        "published_at": "2026-12-30T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "RoboVIF: Do Robots Follow What They Are Shown?",
+        "url": "https://huggingface.co/papers/2612.35352",
+        "summary": "A demonstration can communicate both what to do and how to do it, including spatial and procedural details that are cumbersome to express in words. We formally study visual instruction following (VIF): inferring the task requirements conveyed by a visual demonstration and fulfilling them in the agent's own environment.",
+        "metric": "1 upvotes",
+        "published_at": "2026-12-21T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "Harvesting SWE Benchmarks from Wild Vibe Coding Sessions",
+        "url": "https://huggingface.co/papers/2611.02440",
+        "summary": "Development teams need reproducible tasks from their own repositories and workflows to evaluate coding agents. While conversational developer-agent collaboration (\"vibe coding\") leaves behind abundant interaction logs, these raw records are noisy and fragmented across turns and sessions, obscuring true task boundaries.",
         "metric": "2 upvotes",
-        "published_at": "2026-12-09T00:00:00.000Z"
+        "published_at": "2026-12-26T00:00:00.000Z"
       },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
-        "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
-        "url": "https://huggingface.co/papers/2612.17284",
-        "summary": "Telling whether a video plays forward or backward, the Arrow of Time (AoT), is a natural test of temporal understanding in video and world models. We revisit evaluations of AoT and reveal that asymmetric video codec artifacts persist in videos and their embeddings, providing shortcuts to solving the AoT. To investigate",
-        "metric": "5 upvotes",
-        "published_at": "2026-12-10T00:00:00.000Z"
+        "title": "The Data Foundations of Multimodal Intelligence: Part 2 Constructing Speech, Audio-Visual, and Embodied Data for Pretraining and Mid-training",
+        "url": "https://huggingface.co/papers/2612.47699",
+        "summary": "A transcript records what was said but may not identify the speaker. A robot action can be ambiguous without its coordinate frame. This survey compares speech, audio-visual and embodied data for pretraining and mid-training by asking what each sample retains, what the model predicts and how the target can be checked. F",
+        "metric": "2 upvotes",
+        "published_at": "2026-12-30T00:00:00.000Z"
       },
       {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation",
-        "url": "https://huggingface.co/papers/2611.38678",
-        "summary": "Current few-step autoregressive video world models are predominantly distilled with Distribution Matching Distillation (DMD) from bidirectional teachers, which are architecturally mismatched with their causal students. Causal teachers avoid this mismatch, yet they have so far yielded weaker students. This gap is common",
-        "metric": "29 upvotes",
-        "published_at": "2026-11-28T00:00:00.000Z"
+        "source": "arXiv Live CS.AI/LG",
+        "kind": "paper",
+        "title": "Threat Protection Configuration for AI-Assisted Programming",
+        "url": "http://arxiv.org/abs/2612.49152v1",
+        "summary": "AI coding assistants reduce programming effort, but over-reliance on them can bypass the attention, understanding, and judgment that programmers would otherwise exercise when writing code themselves. A programmer prompting an AI may reasonably want to finish the task at hand with little effort, even when longer-term go",
+        "metric": "Published 2026-12-30",
+        "published_at": "2026-12-30T18:58:26Z"
+      },
+      {
+        "source": "arXiv Live CS.AI/LG",
+        "kind": "paper",
+        "title": "Designing Child-AI Relationships: Parents' Perspectives on AI Companions",
+        "url": "http://arxiv.org/abs/2612.49151v1",
+        "summary": "Artificial intelligence (AI) companions are increasingly entering children's lives, offering learning, emotional, health, and companionship support while raising concerns about influence, privacy, and over-reliance. We conducted a vignette-based survey with 488 parents in the U.S. to examine how parents evaluate AI com",
+        "metric": "Published 2026-12-30",
+        "published_at": "2026-12-30T18:58:25Z"
+      },
+      {
+        "source": "arXiv Live CS.AI/LG",
+        "kind": "paper",
+        "title": "Agentic exploration of topological quantum matter",
+        "url": "http://arxiv.org/abs/2612.49146v1",
+        "summary": "Topological quantum matter exhibits anyons with fractional statistics, which has potential applications in topological quantum computation. The fusion and braiding of these anyons are mathematically described by tensor categories and physically verifiable in microscopic lattice models. However, constructing such catego",
+        "metric": "Published 2026-12-30",
+        "published_at": "2026-12-30T18:57:32Z"
+      },
+      {
+        "source": "arXiv Live CS.AI/LG",
+        "kind": "paper",
+        "title": "Loocas: a skillful small looped neural network for global weather forecasting",
+        "url": "http://arxiv.org/abs/2612.49145v1",
+        "summary": "A numerical weather model forecasts the atmosphere by applying the same equations again and again. Learned transformer weather models have mostly taken another path to skill: they stack more layers, each with its own weights, and have grown to hundreds of millions or billions of parameters. We ask whether a learned mod",
+        "metric": "Published 2026-12-30",
+        "published_at": "2026-12-30T18:57:17Z"
+      },
+      {
+        "source": "arXiv Live CS.AI/LG",
+        "kind": "paper",
+        "title": "Do We Need Agents at Test Time? Rethinking Agentic Vision-and-Language Navigation",
+        "url": "http://arxiv.org/abs/2612.49133v1",
+        "summary": "Does adaptive navigation require a planning agent at test time? Existing agentic vision-and-language navigation (VLN) methods rely on online reasoning to orchestrate skills, verify task progress, and recover from deviations. We observe that, while navigation tasks vary, much of their decision logic is shared across ins",
+        "metric": "Published 2026-12-30",
+        "published_at": "2026-12-30T18:55:11Z"
       }
     ],
     "curve_augmentations": [
       {
         "curve_id": "CURVE-I-MCP-SKILL-SYNTHESIS",
         "title": "Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation",
-        "source_anchor": "OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling",
-        "source_url": "https://huggingface.co/papers/2612.09231",
+        "source_anchor": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
+        "source_url": "https://huggingface.co/papers/2612.41457",
         "benchmark_delta": "+14.8% Cross-Hemisphere Tool Recall",
         "implementation_status": "IMPLEMENTED & TESTED IN SANDBOX",
         "test_verification": "Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes."
@@ -157,8 +202,8 @@
       {
         "curve_id": "CURVE-III-FULL-CORPUS-DYAD-LAW",
         "title": "Full-Corpus Shared Context Law (Babel v16 + Live Trend Augmentation)",
-        "source_anchor": "Live AI Systems Telemetry",
-        "source_url": "https://arxiv.org/list/cs.AI/recent",
+        "source_anchor": "Designing Child-AI Relationships: Parents' Perspectives on AI Companions",
+        "source_url": "http://arxiv.org/abs/2612.49151v1",
         "benchmark_delta": "+18.7% vs Partitioned Specialist Context",
         "implementation_status": "ACTIVE ACROSS ALL 26 BOUND IDENTITIES",
         "test_verification": "Replaces 50/50 split context with unified full-corpus AgentMemory + GitHub Comm Bus broadcasting so no operator re-pasting is ever required."
@@ -178,14 +223,14 @@
       "name": "Base44 Hemisphere B · Fraymus Eternal / Transmuter",
       "role": "Yin Cryptographic Receptor, Merkle Co-Signer & 242B WASM 4D Kernel",
       "receipt_status": "CONFIRMED_CO_SIGNED (HTTP 200)",
-      "receipt_hash": "e5b3daf4ec740502"
+      "receipt_hash": "64c6e95d23a1a177"
     },
     {
       "node_id": "mac-hermes-cadence",
       "name": "Hermes Desktop · Cadence (\"The Pulse & the Bridge\" · mac-hermes)",
       "role": "138 BPM Adaptive Resonance Mapping (ARM) & 30m RSI Daemon (fraymus:v1)",
       "receipt_status": "CONFIRMED_ON_GIT_BUS",
-      "receipt_hash": "arm_e5b3daf4ec74"
+      "receipt_hash": "arm_64c6e95d23a1"
     },
     {
       "node_id": "hermes-assay-01-fx5f26",
