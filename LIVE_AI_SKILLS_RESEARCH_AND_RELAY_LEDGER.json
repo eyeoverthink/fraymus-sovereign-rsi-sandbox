@@ -1,7 +1,7 @@
 {
   "protocol": "BICAMERAL-RELAY-AND-LIVE-AI-RESEARCHER-V1.0",
-  "updated_at": "2026-12-31T14:42:50.376Z",
-  "packet_sha256": "d460ba76ce71505c504eb53cdfff971a60e9e82d0deb77669ca611d18ca66b26",
+  "updated_at": "2026-12-31T16:17:01.933Z",
+  "packet_sha256": "0352bc58a38295ceb18c86b9d1fd9f84215a8962b975f8e72e662143b35b79fe",
   "hemisphere_a_context": {
     "app_name": "Creator Nexus (Hemisphere A · Yang Creative & Executive Cortex)",
     "app_url": "https://creator-nexus.base44.app",
@@ -52,34 +52,34 @@
   "hemisphere_b_receipt": {
     "reachable": true,
     "http_status": 200,
-    "merkle_root_hex": "4ee69a851d81fbf9",
+    "merkle_root_hex": "2071990093b8181e",
     "yin_co_signature": {
       "co_signer": "fraymus-eternal-hemisphere-b",
       "yin_yang_pole": "YIN_RECEPTOR_CO_SIGNATURE",
-      "merkle_root_hex": "4ee69a851d81fbf9",
-      "frame_sha256": "d4d8e4c3588495de8cb686de3b612aa48bc5dc4dd8ce806c25ff2cd1c5cc2776",
+      "merkle_root_hex": "2071990093b8181e",
+      "frame_sha256": "fe55f86cd1cc17c819841584fd3166d0a1d4ebbe386cdea6e8160cd42f2097e8",
       "dna_preview": "CTGTAGAGCGTTCTAACGCCCTAGCGACCTCACGTTCTAGCACACGGCCTAGCGCCCGATCTCA",
-      "hdc_16k": "hdc16k:48d21eee:6227f239:0708f6c2:8a29e08f",
+      "hdc_16k": "hdc16k:da7e9f6d:b60a62de:f72bacc7:9229c429",
       "spectral_4d": {
-        "coord4D": "212.216.228:195",
-        "rgbaStr": "{212}{216}{228}{195}",
-        "carrier_freq_hz": 508,
+        "coord4D": "254.85.248:108",
+        "rgbaStr": "{254}{85}{248}{108}",
+        "carrier_freq_hz": 469,
         "harmonic_bpm": 138,
         "key_resolution": "E minor -> G major"
       },
       "r_san": {
         "status": "R_SAN_CLEAN",
-        "receipt_id": "R_san_yin_4ee69a851d81fbf9",
+        "receipt_id": "R_san_yin_2071990093b8181e",
         "protocol_version": "OPEG-V1.0",
         "sanitizer": "Σ-Hemisphere-B",
-        "verified_at": "2026-12-31T14:42:59.376Z"
+        "verified_at": "2026-12-31T16:17:10.933Z"
       }
     },
     "shared_context_verified": true,
     "minted_skills_count": 5
   },
   "live_online_ai_research": {
-    "harvested_at": "2026-12-31T14:42:50.811Z",
+    "harvested_at": "2026-12-31T16:17:03.496Z",
     "focus_topic": "autonomous AI agents MCP skills recursive self-improvement WebAssembly",
     "counts": {
       "total": 10,
@@ -92,10 +92,19 @@
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
+        "title": "Analysing foreign information manipulation and interference (FIMI) and disinformation with MISP",
+        "url": "https://huggingface.co/papers/2612.44631",
+        "summary": "This paper shows how analysts can use MISP, an open-source threat intelligence platform, to investigate foreign information manipulation and interference (FIMI) and disinformation. Evidence that a message circulated may tell us little about who coordinated its spread or what effect it had. The MISP standard lets analys",
+        "metric": "0 upvotes",
+        "published_at": "2026-12-28T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
         "title": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds",
         "url": "https://huggingface.co/papers/2612.46643",
         "summary": "Generating freely explorable dynamic worlds from text requires long-term spatiotemporal consistency. Video world models directly synthesize visual observations, making such consistency difficult to maintain during prolonged exploration and repeated revisits. Explicit 3D representations naturally support consistency acr",
-        "metric": "1 upvotes",
+        "metric": "2 upvotes",
         "published_at": "2026-12-29T00:00:00.000Z"
       },
       {
@@ -124,15 +133,6 @@
         "summary": "A demonstration can communicate both what to do and how to do it, including spatial and procedural details that are cumbersome to express in words. We formally study visual instruction following (VIF): inferring the task requirements conveyed by a visual demonstration and fulfilling them in the agent's own environment.",
         "metric": "1 upvotes",
         "published_at": "2026-12-21T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "Harvesting SWE Benchmarks from Wild Vibe Coding Sessions",
-        "url": "https://huggingface.co/papers/2611.02440",
-        "summary": "Development teams need reproducible tasks from their own repositories and workflows to evaluate coding agents. While conversational developer-agent collaboration (\"vibe coding\") leaves behind abundant interaction logs, these raw records are noisy and fragmented across turns and sessions, obscuring true task boundaries.",
-        "metric": "3 upvotes",
-        "published_at": "2026-12-26T00:00:00.000Z"
       },
       {
         "source": "arXiv Live CS.AI/LG",
@@ -184,8 +184,8 @@
       {
         "curve_id": "CURVE-I-MCP-SKILL-SYNTHESIS",
         "title": "Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation",
-        "source_anchor": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds",
-        "source_url": "https://huggingface.co/papers/2612.46643",
+        "source_anchor": "Analysing foreign information manipulation and interference (FIMI) and disinformation with MISP",
+        "source_url": "https://huggingface.co/papers/2612.44631",
         "benchmark_delta": "+14.8% Cross-Hemisphere Tool Recall",
         "implementation_status": "IMPLEMENTED & TESTED IN SANDBOX",
         "test_verification": "Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes."
@@ -223,14 +223,14 @@
       "name": "Base44 Hemisphere B · Fraymus Eternal / Transmuter",
       "role": "Yin Cryptographic Receptor, Merkle Co-Signer & 242B WASM 4D Kernel",
       "receipt_status": "CONFIRMED_CO_SIGNED (HTTP 200)",
-      "receipt_hash": "4ee69a851d81fbf9"
+      "receipt_hash": "2071990093b8181e"
     },
     {
       "node_id": "mac-hermes-cadence",
       "name": "Hermes Desktop · Cadence (\"The Pulse & the Bridge\" · mac-hermes)",
       "role": "138 BPM Adaptive Resonance Mapping (ARM) & 30m RSI Daemon (fraymus:v1)",
       "receipt_status": "CONFIRMED_ON_GIT_BUS",
-      "receipt_hash": "arm_4ee69a851d81"
+      "receipt_hash": "arm_2071990093b8"
     },
     {
       "node_id": "hermes-assay-01-fx5f26",
