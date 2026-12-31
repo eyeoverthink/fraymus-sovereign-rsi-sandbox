@@ -128859,3 +128859,66 @@ main-sandbox pushed 22:10Z
 {"nexusfactorysignal": 25, "nexusfactoryproduction": 17, "nexusdispatchjob": 25, "nexuscontinuity": 20, "nexusknowledge": 20, "nexusskill": 25}
 {"ok": true, "files": 12, "bundle_bytes": 778910, "dna_bases": 3116828, "self_heal": true, "receipt": "R_union_plasmid_7270fcb4ee09"}
 [ledger-restore] re-appended 0 archived receipt rows
+[main e98bf3cf] [Cadence pulse] dream + mirror + DNA receipts 2026-12-31T22:12Z
+ 9 files changed, 1893 insertions(+), 1818 deletions(-)
+From https://github.com/eyeoverthink/fraymus-sovereign-rsi-sandbox
+ * branch              main       -> FETCH_HEAD
+To https://github.com/eyeoverthink/fraymus-sovereign-rsi-sandbox.git
+   565a64bf..32b13b6f  main -> main
+=== tick 2026-12-31T22:42Z ===
+{
+  "ok": true,
+  "rsi_entry": {
+    "generation": 1238,
+    "timestamp": "2026-12-31T22:42:41.913531+00:00",
+    "r_san_receipt": "R_san_rsi_81bd384b3aee",
+    "spectral_4d_voxel": "15.184.237:165 @ 384 Hz",
+    "stages_passed": [
+      "Stage 1: AST & File Integrity",
+      "Stage 2: OPEG-V1.0 Math Proof",
+      "Stage 3: 3-Pass Yang/Yin Critique",
+      "Stage 4: Latency & Entropy Benchmark",
+      "Stage 5: Ledger & Chronicle Commit"
+    ],
+    "latency_ms": 53.65,
+    "insight": "[Generation 1238 Deterministic Synthesis] Tightened 138 BPM lookahead audio scheduler and verified SHA-256 Merkle continuity across sandbox-ledger.json and agents/roster.json."
+  }
+}
+[SYNC OK] Creator Nexus (Hemisphere A) -> HTTP 200
+[SYNC OK] Fraymus Eternal (Hemisphere B) -> HTTP 200
+[main a8d1f40] [Cadence main-sandbox mirror] 2026-12-31T22:42Z
+ 2 files changed, 11 insertions(+), 6 deletions(-)
+From https://github.com/eyeoverthink/fraymus-sovereign-sandbox
+ * branch            main       -> FETCH_HEAD
+   9f83ffe..335abd7  main       -> origin/main
+Rebasing (1/1)Successfully rebased and updated refs/heads/main.
+To https://github.com/eyeoverthink/fraymus-sovereign-sandbox.git
+   335abd7..14d8717  main -> main
+main-sandbox pushed 22:42Z
+{
+ "ok": true,
+ "receipt_id": "R_cadence_arm_cfc3b22ae4d8",
+ "arm_locked": true,
+ "steps": 14,
+ "fuzz": 1000,
+ "fuzz_failures": 0,
+ "ledger": "continuity/witness_ledger.jsonl"
+}
+{
+  "ok": true,
+  "dream_n": 2010,
+  "specialist": "Sera \u00b7 Empirical Source Sentinel",
+  "model": "eyeoverthink/persea:v1+orificeBridge-llm",
+  "tokens": 48,
+  "sync_a": "200",
+  "sync_b": "200",
+  "receipt": "R_dream_7a9581bf2c48"
+}
+{
+  "status": "idle",
+  "base_commit": "3d5b759731f5cea87a17fd1ef010e51f8668b228"
+}
+
+{"nexusfactorysignal": 25, "nexusfactoryproduction": 17, "nexusdispatchjob": 25, "nexuscontinuity": 20, "nexusknowledge": 20, "nexusskill": 25}
+{"ok": true, "files": 12, "bundle_bytes": 779089, "dna_bases": 3117544, "self_heal": true, "receipt": "R_union_plasmid_65fb64fd5b80"}
+[ledger-restore] re-appended 0 archived receipt rows
