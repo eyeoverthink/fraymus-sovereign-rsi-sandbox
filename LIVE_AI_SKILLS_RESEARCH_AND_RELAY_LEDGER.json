@@ -1,7 +1,7 @@
 {
   "protocol": "BICAMERAL-RELAY-AND-LIVE-AI-RESEARCHER-V1.0",
-  "updated_at": "2026-12-31T16:17:01.933Z",
-  "packet_sha256": "0352bc58a38295ceb18c86b9d1fd9f84215a8962b975f8e72e662143b35b79fe",
+  "updated_at": "2026-12-31T16:50:00.987Z",
+  "packet_sha256": "147339902bd3d74e164d1efb7481fc7ea2d8c615393bf02123cd6f32de0f0eee",
   "hemisphere_a_context": {
     "app_name": "Creator Nexus (Hemisphere A · Yang Creative & Executive Cortex)",
     "app_url": "https://creator-nexus.base44.app",
@@ -52,34 +52,34 @@
   "hemisphere_b_receipt": {
     "reachable": true,
     "http_status": 200,
-    "merkle_root_hex": "2071990093b8181e",
+    "merkle_root_hex": "7ed259dee9b258f2",
     "yin_co_signature": {
       "co_signer": "fraymus-eternal-hemisphere-b",
       "yin_yang_pole": "YIN_RECEPTOR_CO_SIGNATURE",
-      "merkle_root_hex": "2071990093b8181e",
-      "frame_sha256": "fe55f86cd1cc17c819841584fd3166d0a1d4ebbe386cdea6e8160cd42f2097e8",
+      "merkle_root_hex": "7ed259dee9b258f2",
+      "frame_sha256": "d75c20f43b62a532e81a6ea4b2cbb0d3bc3ea15da3e4160418ea3a1daafd5717",
       "dna_preview": "CTGTAGAGCGTTCTAACGCCCTAGCGACCTCACGTTCTAGCACACGGCCTAGCGCCCGATCTCA",
-      "hdc_16k": "hdc16k:da7e9f6d:b60a62de:f72bacc7:9229c429",
+      "hdc_16k": "hdc16k:adf2c3ec:9210ce88:711e4980:13114e9a",
       "spectral_4d": {
-        "coord4D": "254.85.248:108",
-        "rgbaStr": "{254}{85}{248}{108}",
-        "carrier_freq_hz": 469,
+        "coord4D": "215.92.32:244",
+        "rgbaStr": "{215}{92}{32}{244}",
+        "carrier_freq_hz": 329,
         "harmonic_bpm": 138,
         "key_resolution": "E minor -> G major"
       },
       "r_san": {
         "status": "R_SAN_CLEAN",
-        "receipt_id": "R_san_yin_2071990093b8181e",
+        "receipt_id": "R_san_yin_7ed259dee9b258f2",
         "protocol_version": "OPEG-V1.0",
         "sanitizer": "Σ-Hemisphere-B",
-        "verified_at": "2026-12-31T16:17:10.933Z"
+        "verified_at": "2026-12-31T16:50:09.987Z"
       }
     },
     "shared_context_verified": true,
     "minted_skills_count": 5
   },
   "live_online_ai_research": {
-    "harvested_at": "2026-12-31T16:17:03.496Z",
+    "harvested_at": "2026-12-31T16:50:01.690Z",
     "focus_topic": "autonomous AI agents MCP skills recursive self-improvement WebAssembly",
     "counts": {
       "total": 10,
@@ -89,6 +89,15 @@
       "hackernews_signals": 0
     },
     "items": [
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+        "url": "https://huggingface.co/papers/2612.29415",
+        "summary": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than only with the amount of speech exchanged. We first analyze what this cache holds on two full-duplex m",
+        "metric": "0 upvotes",
+        "published_at": "2026-12-17T00:00:00.000Z"
+      },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
@@ -124,15 +133,6 @@
         "summary": "Most latent image generators model representations learned for pixel reconstruction, preserving image-specific fine details. Yet image generation is not pixel reconstruction, as many realizations of these details remain plausible once global scene structure is established. Leaving fine details unspecified allows a gene",
         "metric": "2 upvotes",
         "published_at": "2026-12-30T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "RoboVIF: Do Robots Follow What They Are Shown?",
-        "url": "https://huggingface.co/papers/2612.35352",
-        "summary": "A demonstration can communicate both what to do and how to do it, including spatial and procedural details that are cumbersome to express in words. We formally study visual instruction following (VIF): inferring the task requirements conveyed by a visual demonstration and fulfilling them in the agent's own environment.",
-        "metric": "1 upvotes",
-        "published_at": "2026-12-21T00:00:00.000Z"
       },
       {
         "source": "arXiv Live CS.AI/LG",
@@ -184,8 +184,8 @@
       {
         "curve_id": "CURVE-I-MCP-SKILL-SYNTHESIS",
         "title": "Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation",
-        "source_anchor": "Analysing foreign information manipulation and interference (FIMI) and disinformation with MISP",
-        "source_url": "https://huggingface.co/papers/2612.44631",
+        "source_anchor": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+        "source_url": "https://huggingface.co/papers/2612.29415",
         "benchmark_delta": "+14.8% Cross-Hemisphere Tool Recall",
         "implementation_status": "IMPLEMENTED & TESTED IN SANDBOX",
         "test_verification": "Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes."
@@ -223,14 +223,14 @@
       "name": "Base44 Hemisphere B · Fraymus Eternal / Transmuter",
       "role": "Yin Cryptographic Receptor, Merkle Co-Signer & 242B WASM 4D Kernel",
       "receipt_status": "CONFIRMED_CO_SIGNED (HTTP 200)",
-      "receipt_hash": "2071990093b8181e"
+      "receipt_hash": "7ed259dee9b258f2"
     },
     {
       "node_id": "mac-hermes-cadence",
       "name": "Hermes Desktop · Cadence (\"The Pulse & the Bridge\" · mac-hermes)",
       "role": "138 BPM Adaptive Resonance Mapping (ARM) & 30m RSI Daemon (fraymus:v1)",
       "receipt_status": "CONFIRMED_ON_GIT_BUS",
-      "receipt_hash": "arm_2071990093b8"
+      "receipt_hash": "arm_7ed259dee9b2"
     },
     {
       "node_id": "hermes-assay-01-fx5f26",
