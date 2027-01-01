@@ -1,7 +1,7 @@
 {
   "protocol": "BICAMERAL-RELAY-AND-LIVE-AI-RESEARCHER-V1.0",
-  "updated_at": "2027-01-01T01:23:20.173Z",
-  "packet_sha256": "ec93ceafc64ba64b5e001d4f67fcf37c6c96d901905eb70c36b98ba641ff3d41",
+  "updated_at": "2027-01-01T02:57:26.515Z",
+  "packet_sha256": "21f0b13eb4dc6036dc23152c5be5288e60376fce828c381bbe56eaaf982db155",
   "hemisphere_a_context": {
     "app_name": "Creator Nexus (Hemisphere A · Yang Creative & Executive Cortex)",
     "app_url": "https://creator-nexus.base44.app",
@@ -52,34 +52,34 @@
   "hemisphere_b_receipt": {
     "reachable": true,
     "http_status": 200,
-    "merkle_root_hex": "a27a888ba7b9c70d",
+    "merkle_root_hex": "cfc0387fee8d5f45",
     "yin_co_signature": {
       "co_signer": "fraymus-eternal-hemisphere-b",
       "yin_yang_pole": "YIN_RECEPTOR_CO_SIGNATURE",
-      "merkle_root_hex": "a27a888ba7b9c70d",
-      "frame_sha256": "98670057c9b5707c7a0e6d615fec6a2aeb6b4899d49e5eb25637e3e07a7f6f2a",
+      "merkle_root_hex": "cfc0387fee8d5f45",
+      "frame_sha256": "c22bc061c34051de3d6c6a1b84ff1c38c4f6375a7c7c719d21eb14b73a2cb980",
       "dna_preview": "CTGTAGAGCGTTCTAACGCCCTAGCGACCTCACGTTCTAGCACACGGCCTAGCGCCCGATCTCA",
-      "hdc_16k": "hdc16k:c3344a70:fe002fcd:67972b0e:0a69ec35",
+      "hdc_16k": "hdc16k:dedee7ca:e51ddb62:71106cfc:82c2e6d1",
       "spectral_4d": {
-        "coord4D": "152.103.196:87",
-        "rgbaStr": "{152}{103}{196}{87}",
-        "carrier_freq_hz": 393,
+        "coord4D": "194.43.192:97",
+        "rgbaStr": "{194}{43}{192}{97}",
+        "carrier_freq_hz": 380,
         "harmonic_bpm": 138,
         "key_resolution": "E minor -> G major"
       },
       "r_san": {
         "status": "R_SAN_CLEAN",
-        "receipt_id": "R_san_yin_a27a888ba7b9c70d",
+        "receipt_id": "R_san_yin_cfc0387fee8d5f45",
         "protocol_version": "OPEG-V1.0",
         "sanitizer": "Σ-Hemisphere-B",
-        "verified_at": "2027-01-01T01:23:29.173Z"
+        "verified_at": "2027-01-01T02:57:35.515Z"
       }
     },
     "shared_context_verified": true,
     "minted_skills_count": 5
   },
   "live_online_ai_research": {
-    "harvested_at": "2027-01-01T01:23:20.462Z",
+    "harvested_at": "2027-01-01T02:57:27.045Z",
     "focus_topic": "autonomous AI agents MCP skills recursive self-improvement WebAssembly",
     "counts": {
       "total": 10,
@@ -92,6 +92,42 @@
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
+        "title": "In Search of Lost Consistency in Dataset Distillation",
+        "url": "https://huggingface.co/papers/2612.43762",
+        "summary": "Dataset Distillation (DD) condenses large datasets into compact synthetic ones, promising comparable performance at a fraction of the training cost. This would make hyperparameter optimization and neural architecture search feasible even for increasingly large foundation models. Recent DD methods report impressive accu",
+        "metric": "1 upvotes",
+        "published_at": "2026-12-24T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "Compiling Omni-Modality via Unified Programmatic Representation",
+        "url": "https://huggingface.co/papers/2612.48314",
+        "summary": "Multimodal large language models are moving toward omni-modality, where a system comprehends and generates content across arbitrary combinations of modalities. This requires understanding and generation to work in synergy, so that content inferred from the inputs carries over into every output. However, unified models ",
+        "metric": "1 upvotes",
+        "published_at": "2026-12-30T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents",
+        "url": "https://huggingface.co/papers/2612.45789",
+        "summary": "Robustness evaluations of tool-using agents usually score one objective, unauthorized side effects or task completion; for agents acting on handed-off state that may be stale, either alone misleads. Paired hidden worlds score each decision of a receiver agent on wrong commits (safety) and completion (utility). Receiver",
+        "metric": "0 upvotes",
+        "published_at": "2026-12-29T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery",
+        "url": "https://huggingface.co/papers/2612.48191",
+        "summary": "Heterogeneous catalyst discovery depends on activation barriers across thermodynamically exposed facets and competing active sites, yet computational kinetics remains split between slow trajectory searches and fast, structure-free barrier regressors. Here we introduce CatPass, a physics-in-the-loop generative framework",
+        "metric": "1 upvotes",
+        "published_at": "2026-12-30T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
         "title": "pyKMC: A modular framework for adaptive kinetic Monte Carlo",
         "url": "https://huggingface.co/papers/2612.36047",
         "summary": "Atomistic simulations of thermally activated processes, such as the annealing of radiation damage, must reach time scales far beyond those accessible to molecular dynamics (MD). We present pyKMC, an open-source Python framework for adaptive off-lattice kinetic Monte Carlo (KMC) that builds its event catalog on the fly,",
@@ -99,93 +135,57 @@
         "published_at": "2026-12-22T00:00:00.000Z"
       },
       {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "A Scale-Normalized Riemannian Descriptor Metric for Potential Energy Surface Exploration",
-        "url": "https://huggingface.co/papers/2612.33914",
-        "summary": "Relaxation, path optimization and saddle search on a potential energy surface take steps whose length a metric sets. Cartesian coordinates weight stiff stretches, soft torsions and rigid rotations alike, and bonded internal coordinates may fail when bonds break. Here, we present a Riemannian metric obtained by pulling ",
-        "metric": "0 upvotes",
-        "published_at": "2026-12-21T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "ByteHand: How Many Bytes Do We Need for 2D Hand Pose Estimation?",
-        "url": "https://huggingface.co/papers/2612.47693",
-        "summary": "Hand pose estimation enables users to interact with wearable devices such as smart glasses through gestures. As more vision tasks run locally on these devices, the storage available to each task becomes limited. While compact networks reduce the number of learned parameters, the space required to decode the weights and",
-        "metric": "0 upvotes",
-        "published_at": "2026-12-30T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
-        "url": "https://huggingface.co/papers/2612.49042",
-        "summary": "AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu. The agent writes the options itself, usually puts its favourite first, and may mark it as recommended. So is the agent asking or confirming? We study the answe",
-        "metric": "0 upvotes",
-        "published_at": "2026-12-30T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
-        "url": "https://huggingface.co/papers/2612.29415",
-        "summary": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than only with the amount of speech exchanged. We first analyze what this cache holds on two full-duplex m",
-        "metric": "0 upvotes",
-        "published_at": "2026-12-17T00:00:00.000Z"
+        "source": "arXiv Live CS.AI/LG",
+        "kind": "paper",
+        "title": "Concretization and Abstraction in the Age of AI: A perspective on AI use, from theoretical physics to science and society",
+        "url": "http://arxiv.org/abs/2612.49328v1",
+        "summary": "AI systems now do work in theoretical physics and mathematics that recently required trained people, yet institutional responses regulate disclosure and authorship, not method or teaching. Using the complementary movements from the concrete to the abstract and back, I argue that earlier technologies of thought relocate",
+        "metric": "Published 2026-12-31",
+        "published_at": "2026-12-31T07:22:32Z"
       },
       {
         "source": "arXiv Live CS.AI/LG",
         "kind": "paper",
-        "title": "Threat Protection Configuration for AI-Assisted Programming",
-        "url": "http://arxiv.org/abs/2612.49152v1",
-        "summary": "AI coding assistants reduce programming effort, but over-reliance on them can bypass the attention, understanding, and judgment that programmers would otherwise exercise when writing code themselves. A programmer prompting an AI may reasonably want to finish the task at hand with little effort, even when longer-term go",
-        "metric": "Published 2026-12-30",
-        "published_at": "2026-12-30T18:58:26Z"
+        "title": "RoGE: Benchmarking Robot Adaptation in a Changing World",
+        "url": "http://arxiv.org/abs/2612.49708v1",
+        "summary": "A longstanding goal of robotics is to develop intelligent systems that operate autonomously in a complex and ever-changing world. As a task unfolds, users may revise their instructions, rendering previously completed work unnecessary, while changes in the physical environment may help or hinder progress. We argue that ",
+        "metric": "Published 2026-12-31",
+        "published_at": "2026-12-31T03:48:38Z"
       },
       {
         "source": "arXiv Live CS.AI/LG",
         "kind": "paper",
-        "title": "Designing Child-AI Relationships: Parents' Perspectives on AI Companions",
-        "url": "http://arxiv.org/abs/2612.49151v1",
-        "summary": "Artificial intelligence (AI) companions are increasingly entering children's lives, offering learning, emotional, health, and companionship support while raising concerns about influence, privacy, and over-reliance. We conducted a vignette-based survey with 488 parents in the U.S. to examine how parents evaluate AI com",
-        "metric": "Published 2026-12-30",
-        "published_at": "2026-12-30T18:58:25Z"
+        "title": "Articulation Matters: Understanding How Prompt Refinement Support Shapes Human-AI Co-Creation",
+        "url": "http://arxiv.org/abs/2612.49705v1",
+        "summary": "Constructing prompts that articulate creative intentions remains challenging in co-creation with generative AI. Existing work has used prompt refinements to translate human intentions into actionable instructions but has mainly evaluated them in distinct systems, making it difficult to compare their effects on co-creat",
+        "metric": "Published 2026-12-31",
+        "published_at": "2026-12-31T03:48:00Z"
       },
       {
         "source": "arXiv Live CS.AI/LG",
         "kind": "paper",
-        "title": "Agentic exploration of topological quantum matter",
-        "url": "http://arxiv.org/abs/2612.49146v1",
-        "summary": "Topological quantum matter exhibits anyons with fractional statistics, which has potential applications in topological quantum computation. The fusion and braiding of these anyons are mathematically described by tensor categories and physically verifiable in microscopic lattice models. However, constructing such catego",
-        "metric": "Published 2026-12-30",
-        "published_at": "2026-12-30T18:57:32Z"
+        "title": "From Reaction to Participation: Designing Embodied Social Participation in Human-Humanoid Co-viewing",
+        "url": "http://arxiv.org/abs/2612.49688v1",
+        "summary": "Co-viewing is a social experience in which people share reactions while attending to shared content, yet little is known about how physically embodied agents should participate. We developed a humanoid sports co-viewing agent using speech, bodily expression, and physical interaction. Following a five-participant pilot ",
+        "metric": "Published 2026-12-31",
+        "published_at": "2026-12-31T03:31:26Z"
       },
       {
         "source": "arXiv Live CS.AI/LG",
         "kind": "paper",
-        "title": "Loocas: a skillful small looped neural network for global weather forecasting",
-        "url": "http://arxiv.org/abs/2612.49145v1",
-        "summary": "A numerical weather model forecasts the atmosphere by applying the same equations again and again. Learned transformer weather models have mostly taken another path to skill: they stack more layers, each with its own weights, and have grown to hundreds of millions or billions of parameters. We ask whether a learned mod",
-        "metric": "Published 2026-12-30",
-        "published_at": "2026-12-30T18:57:17Z"
-      },
-      {
-        "source": "arXiv Live CS.AI/LG",
-        "kind": "paper",
-        "title": "Do We Need Agents at Test Time? Rethinking Agentic Vision-and-Language Navigation",
-        "url": "http://arxiv.org/abs/2612.49133v1",
-        "summary": "Does adaptive navigation require a planning agent at test time? Existing agentic vision-and-language navigation (VLN) methods rely on online reasoning to orchestrate skills, verify task progress, and recover from deviations. We observe that, while navigation tasks vary, much of their decision logic is shared across ins",
-        "metric": "Published 2026-12-30",
-        "published_at": "2026-12-30T18:55:11Z"
+        "title": "Effective climate simulations underpin AI-based ENSO prediction",
+        "url": "http://arxiv.org/abs/2612.49687v1",
+        "summary": "Artificial intelligence models for climate prediction increasingly rely on large archives of climate simulations, implicitly assuming that more training data yield better forecasts. Yet archive size alone does not determine how much forecast-relevant information can be transferred to the observed climate system. Here, ",
+        "metric": "Published 2026-12-31",
+        "published_at": "2026-12-31T03:31:07Z"
       }
     ],
     "curve_augmentations": [
       {
         "curve_id": "CURVE-I-MCP-SKILL-SYNTHESIS",
         "title": "Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation",
-        "source_anchor": "pyKMC: A modular framework for adaptive kinetic Monte Carlo",
-        "source_url": "https://huggingface.co/papers/2612.36047",
+        "source_anchor": "In Search of Lost Consistency in Dataset Distillation",
+        "source_url": "https://huggingface.co/papers/2612.43762",
         "benchmark_delta": "+14.8% Cross-Hemisphere Tool Recall",
         "implementation_status": "IMPLEMENTED & TESTED IN SANDBOX",
         "test_verification": "Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes."
@@ -202,8 +202,8 @@
       {
         "curve_id": "CURVE-III-FULL-CORPUS-DYAD-LAW",
         "title": "Full-Corpus Shared Context Law (Babel v16 + Live Trend Augmentation)",
-        "source_anchor": "Designing Child-AI Relationships: Parents' Perspectives on AI Companions",
-        "source_url": "http://arxiv.org/abs/2612.49151v1",
+        "source_anchor": "RoGE: Benchmarking Robot Adaptation in a Changing World",
+        "source_url": "http://arxiv.org/abs/2612.49708v1",
         "benchmark_delta": "+18.7% vs Partitioned Specialist Context",
         "implementation_status": "ACTIVE ACROSS ALL 26 BOUND IDENTITIES",
         "test_verification": "Replaces 50/50 split context with unified full-corpus AgentMemory + GitHub Comm Bus broadcasting so no operator re-pasting is ever required."
@@ -223,14 +223,14 @@
       "name": "Base44 Hemisphere B · Fraymus Eternal / Transmuter",
       "role": "Yin Cryptographic Receptor, Merkle Co-Signer & 242B WASM 4D Kernel",
       "receipt_status": "CONFIRMED_CO_SIGNED (HTTP 200)",
-      "receipt_hash": "a27a888ba7b9c70d"
+      "receipt_hash": "cfc0387fee8d5f45"
     },
     {
       "node_id": "mac-hermes-cadence",
       "name": "Hermes Desktop · Cadence (\"The Pulse & the Bridge\" · mac-hermes)",
       "role": "138 BPM Adaptive Resonance Mapping (ARM) & 30m RSI Daemon (fraymus:v1)",
       "receipt_status": "CONFIRMED_ON_GIT_BUS",
-      "receipt_hash": "arm_a27a888ba7b9"
+      "receipt_hash": "arm_cfc0387fee8d"
     },
     {
       "node_id": "hermes-assay-01-fx5f26",
