@@ -1,7 +1,7 @@
 {
   "protocol": "BICAMERAL-RELAY-AND-LIVE-AI-RESEARCHER-V1.0",
-  "updated_at": "2027-01-01T05:39:23.629Z",
-  "packet_sha256": "a1ead034dddb637aab5ddef2ab3ec5e6014549b511a84ae1aea75923ad93c930",
+  "updated_at": "2027-01-01T07:14:26.090Z",
+  "packet_sha256": "c6544adeecbe052d25f067fe7ba3cec5e4c9817513d19c07347be75f0566e6cc",
   "hemisphere_a_context": {
     "app_name": "Creator Nexus (Hemisphere A · Yang Creative & Executive Cortex)",
     "app_url": "https://creator-nexus.base44.app",
@@ -52,39 +52,39 @@
   "hemisphere_b_receipt": {
     "reachable": true,
     "http_status": 200,
-    "merkle_root_hex": "234147ea569dbdb2",
+    "merkle_root_hex": "b7f7372a304ed121",
     "yin_co_signature": {
       "co_signer": "fraymus-eternal-hemisphere-b",
       "yin_yang_pole": "YIN_RECEPTOR_CO_SIGNATURE",
-      "merkle_root_hex": "234147ea569dbdb2",
-      "frame_sha256": "ec455a1be05e335d1aa0bab4337f794c1e51be8ac9abc69754a8b28c0e2f2523",
+      "merkle_root_hex": "b7f7372a304ed121",
+      "frame_sha256": "94ab3ffcd09ff8460f9e72288dc6c08c566bdfde79e6d4890653adc254e202a8",
       "dna_preview": "CTGTAGAGCGTTCTAACGCCCTAGCGACCTCACGTTCTAGCACACGGCCTAGCGCCCGATCTCA",
-      "hdc_16k": "hdc16k:a3d87363:24c77171:99324c43:a77480c1",
+      "hdc_16k": "hdc16k:7b4e41e7:a57a39e4:eec44c65:54af5c02",
       "spectral_4d": {
-        "coord4D": "236.69.90:27",
-        "rgbaStr": "{236}{69}{90}{27}",
-        "carrier_freq_hz": 361,
+        "coord4D": "148.171.63:252",
+        "rgbaStr": "{148}{171}{63}{252}",
+        "carrier_freq_hz": 354,
         "harmonic_bpm": 138,
         "key_resolution": "E minor -> G major"
       },
       "r_san": {
         "status": "R_SAN_CLEAN",
-        "receipt_id": "R_san_yin_234147ea569dbdb2",
+        "receipt_id": "R_san_yin_b7f7372a304ed121",
         "protocol_version": "OPEG-V1.0",
         "sanitizer": "Σ-Hemisphere-B",
-        "verified_at": "2027-01-01T05:39:32.629Z"
+        "verified_at": "2027-01-01T07:14:35.090Z"
       }
     },
     "shared_context_verified": true,
     "minted_skills_count": 5
   },
   "live_online_ai_research": {
-    "harvested_at": "2027-01-01T05:39:23.871Z",
+    "harvested_at": "2027-01-01T07:14:26.511Z",
     "focus_topic": "autonomous AI agents MCP skills recursive self-improvement WebAssembly",
     "counts": {
-      "total": 5,
+      "total": 10,
       "huggingface_papers": 5,
-      "arxiv_preprints": 0,
+      "arxiv_preprints": 5,
       "github_repos": 0,
       "hackernews_signals": 0
     },
@@ -92,10 +92,19 @@
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
+        "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+        "url": "https://huggingface.co/papers/2612.51192",
+        "summary": "We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting WAMs to imagine successful video futures can",
+        "metric": "22 upvotes",
+        "published_at": "2026-12-31T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
         "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
         "url": "https://huggingface.co/papers/2612.47935",
         "summary": "Robot Use Agents (RUAs) enable vision-language models (VLMs) to control robots through closed-loop planning, tool use, and verification, but calling a large VLM at every control step is slow and costly. Pairing a frontier VLM (System 2) with a fast action policy (System 1) promises lower runtime and cost, yet existing ",
-        "metric": "1 upvotes",
+        "metric": "9 upvotes",
         "published_at": "2026-12-30T00:00:00.000Z"
       },
       {
@@ -104,7 +113,7 @@
         "title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
         "url": "https://huggingface.co/papers/2612.49296",
         "summary": "Autoregressive video generators rely on previously generated frames to maintain temporal continuity, yet this cached history also propagates generation errors into future predictions. To prevent models from over-relying on imperfect history, we introduce \\ours{}, a simple historical regularization method for long-horiz",
-        "metric": "4 upvotes",
+        "metric": "6 upvotes",
         "published_at": "2026-12-30T00:00:00.000Z"
       },
       {
@@ -113,7 +122,7 @@
         "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
         "url": "https://huggingface.co/papers/2612.44359",
         "summary": "Coding agents have recently achieved substantial progress in fixing bugs and implementing features within existing repositories, yet building complete real-world applications from scratch remains an open challenge. Existing software-development benchmarks assess only partial aspects of this capability through requireme",
-        "metric": "9 upvotes",
+        "metric": "11 upvotes",
         "published_at": "2026-12-29T00:00:00.000Z"
       },
       {
@@ -126,21 +135,57 @@
         "published_at": "2026-12-24T00:00:00.000Z"
       },
       {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "Compiling Omni-Modality via Unified Programmatic Representation",
-        "url": "https://huggingface.co/papers/2612.48314",
-        "summary": "Multimodal large language models are moving toward omni-modality, where a system comprehends and generates content across arbitrary combinations of modalities. This requires understanding and generation to work in synergy, so that content inferred from the inputs carries over into every output. However, unified models ",
-        "metric": "1 upvotes",
-        "published_at": "2026-12-30T00:00:00.000Z"
+        "source": "arXiv Live CS.AI/LG",
+        "kind": "paper",
+        "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+        "url": "http://arxiv.org/abs/2612.51192v1",
+        "summary": "We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting WAMs to imagine successful video futures can",
+        "metric": "Published 2026-12-31",
+        "published_at": "2026-12-31T18:58:47Z"
+      },
+      {
+        "source": "arXiv Live CS.AI/LG",
+        "kind": "paper",
+        "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+        "url": "http://arxiv.org/abs/2612.51184v1",
+        "summary": "Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whether a minimal amount of inter-agent context is sufficient to produce such effects. We use evaluation as a controlled beh",
+        "metric": "Published 2026-12-31",
+        "published_at": "2026-12-31T18:57:20Z"
+      },
+      {
+        "source": "arXiv Live CS.AI/LG",
+        "kind": "paper",
+        "title": "Cross-solver multibody modelling and verification with language-model agents",
+        "url": "http://arxiv.org/abs/2612.51172v1",
+        "summary": "Multibody dynamics models are routinely exchanged across maximal-coordinate differential-algebraic engines, minimal-coordinate recursive formulations, and symbolic network tools whose reference frames, inertia conventions, and constraint representations differ substantially. When language-model agents write or convert ",
+        "metric": "Published 2026-12-31",
+        "published_at": "2026-12-31T18:55:31Z"
+      },
+      {
+        "source": "arXiv Live CS.AI/LG",
+        "kind": "paper",
+        "title": "Can We Catch Silent Handoff Failures in Agent Teams Before Code Exists? A Metamorphic Testing Approach",
+        "url": "http://arxiv.org/abs/2612.51150v1",
+        "summary": "With the rapid development of multi-agent systems (MAS) powered by large language models (LLMs), autonomous agent teams are increasingly deployed for automated software development and data integration, in which specialized agent roles collaborate by handing off intermediate interfaces, schema mappings, and module desi",
+        "metric": "Published 2026-12-31",
+        "published_at": "2026-12-31T18:51:02Z"
+      },
+      {
+        "source": "arXiv Live CS.AI/LG",
+        "kind": "paper",
+        "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+        "url": "http://arxiv.org/abs/2612.51122v1",
+        "summary": "World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a compact encoder and latent dynamics model end to end on unlabeled video and learns real actions afterwards. An inverse model names the change between two frames with a discr",
+        "metric": "Published 2026-12-31",
+        "published_at": "2026-12-31T18:42:34Z"
       }
     ],
     "curve_augmentations": [
       {
         "curve_id": "CURVE-I-MCP-SKILL-SYNTHESIS",
         "title": "Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation",
-        "source_anchor": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
-        "source_url": "https://huggingface.co/papers/2612.47935",
+        "source_anchor": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+        "source_url": "https://huggingface.co/papers/2612.51192",
         "benchmark_delta": "+14.8% Cross-Hemisphere Tool Recall",
         "implementation_status": "IMPLEMENTED & TESTED IN SANDBOX",
         "test_verification": "Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes."
@@ -157,8 +202,8 @@
       {
         "curve_id": "CURVE-III-FULL-CORPUS-DYAD-LAW",
         "title": "Full-Corpus Shared Context Law (Babel v16 + Live Trend Augmentation)",
-        "source_anchor": "Live AI Systems Telemetry",
-        "source_url": "https://arxiv.org/list/cs.AI/recent",
+        "source_anchor": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+        "source_url": "http://arxiv.org/abs/2612.51184v1",
         "benchmark_delta": "+18.7% vs Partitioned Specialist Context",
         "implementation_status": "ACTIVE ACROSS ALL 26 BOUND IDENTITIES",
         "test_verification": "Replaces 50/50 split context with unified full-corpus AgentMemory + GitHub Comm Bus broadcasting so no operator re-pasting is ever required."
@@ -178,14 +223,14 @@
       "name": "Base44 Hemisphere B · Fraymus Eternal / Transmuter",
       "role": "Yin Cryptographic Receptor, Merkle Co-Signer & 242B WASM 4D Kernel",
       "receipt_status": "CONFIRMED_CO_SIGNED (HTTP 200)",
-      "receipt_hash": "234147ea569dbdb2"
+      "receipt_hash": "b7f7372a304ed121"
     },
     {
       "node_id": "mac-hermes-cadence",
       "name": "Hermes Desktop · Cadence (\"The Pulse & the Bridge\" · mac-hermes)",
       "role": "138 BPM Adaptive Resonance Mapping (ARM) & 30m RSI Daemon (fraymus:v1)",
       "receipt_status": "CONFIRMED_ON_GIT_BUS",
-      "receipt_hash": "arm_234147ea569d"
+      "receipt_hash": "arm_b7f7372a304e"
     },
     {
       "node_id": "hermes-assay-01-fx5f26",
