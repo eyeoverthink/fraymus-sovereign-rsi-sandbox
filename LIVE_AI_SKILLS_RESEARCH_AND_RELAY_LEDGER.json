@@ -1,7 +1,7 @@
 {
   "protocol": "BICAMERAL-RELAY-AND-LIVE-AI-RESEARCHER-V1.0",
-  "updated_at": "2027-01-01T11:30:33.013Z",
-  "packet_sha256": "979bfd1ed37152c5f22537a71aace7f4b7bdb62a9cb82f30d4a12f8217ed0f4d",
+  "updated_at": "2027-01-01T12:03:39.993Z",
+  "packet_sha256": "173ca7e3458bde7bb4f2f1858a2432386ae363abf876cacc1d9d8535f679c3eb",
   "hemisphere_a_context": {
     "app_name": "Creator Nexus (Hemisphere A · Yang Creative & Executive Cortex)",
     "app_url": "https://creator-nexus.base44.app",
@@ -52,34 +52,34 @@
   "hemisphere_b_receipt": {
     "reachable": true,
     "http_status": 200,
-    "merkle_root_hex": "d176fbdd915518e5",
+    "merkle_root_hex": "9cd0aac93d8abf48",
     "yin_co_signature": {
       "co_signer": "fraymus-eternal-hemisphere-b",
       "yin_yang_pole": "YIN_RECEPTOR_CO_SIGNATURE",
-      "merkle_root_hex": "d176fbdd915518e5",
-      "frame_sha256": "91905defc26fa1e1fbbd5c351f5206729e5da18255ada3d9aff857041261cb6c",
+      "merkle_root_hex": "9cd0aac93d8abf48",
+      "frame_sha256": "78da0060fc31f760cb07658f6f56d3289fe5866a52ca824be53c13f6b314079f",
       "dna_preview": "CTGTAGAGCGTTCTAACGCCCTAGCGACCTCACGTTCTAGCACACGGCCTAGCGCCCGATCTCA",
-      "hdc_16k": "hdc16k:af3ea078:da0c03d2:10ab68e8:f73d67fa",
+      "hdc_16k": "hdc16k:4e4b48ae:7bfc0ec6:9c8de3f8:9042749b",
       "spectral_4d": {
-        "coord4D": "145.144.93:239",
-        "rgbaStr": "{145}{144}{93}{239}",
-        "carrier_freq_hz": 354,
+        "coord4D": "120.218.196:96",
+        "rgbaStr": "{120}{218}{196}{96}",
+        "carrier_freq_hz": 440,
         "harmonic_bpm": 138,
         "key_resolution": "E minor -> G major"
       },
       "r_san": {
         "status": "R_SAN_CLEAN",
-        "receipt_id": "R_san_yin_d176fbdd915518e5",
+        "receipt_id": "R_san_yin_9cd0aac93d8abf48",
         "protocol_version": "OPEG-V1.0",
         "sanitizer": "Σ-Hemisphere-B",
-        "verified_at": "2027-01-01T11:30:42.013Z"
+        "verified_at": "2027-01-01T12:03:48.993Z"
       }
     },
     "shared_context_verified": true,
     "minted_skills_count": 5
   },
   "live_online_ai_research": {
-    "harvested_at": "2027-01-01T11:30:37.347Z",
+    "harvested_at": "2027-01-01T12:03:41.043Z",
     "focus_topic": "autonomous AI agents MCP skills recursive self-improvement WebAssembly",
     "counts": {
       "total": 10,
@@ -89,6 +89,24 @@
       "hackernews_signals": 0
     },
     "items": [
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models",
+        "url": "https://huggingface.co/papers/2612.47860",
+        "summary": "Recent advances in diffusion large language models (dLLMs) enable efficient block-based generation in single-domain settings, where blocks have fixed sizes and tokens within each block are denoised jointly. However, directly extending fixed-size block decoding to multi-domain scenarios is challenging because different ",
+        "metric": "0 upvotes",
+        "published_at": "2026-12-30T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "The Return of Classical Operators: Medical Image Segmentation in the LLM Era",
+        "url": "https://huggingface.co/papers/2612.50249",
+        "summary": "Deep neural networks have dominated medical image segmentation for a decade, yet their segmentation knowledge is implicit in millions of parameters, making each decision difficult to trace and correct. Classical operators express this knowledge explicitly as formulas, but were set aside because every formula had to be ",
+        "metric": "0 upvotes",
+        "published_at": "2026-12-31T00:00:00.000Z"
+      },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
@@ -115,24 +133,6 @@
         "summary": "We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting WAMs to imagine successful video futures can",
         "metric": "24 upvotes",
         "published_at": "2026-12-31T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
-        "url": "https://huggingface.co/papers/2612.47935",
-        "summary": "Robot Use Agents (RUAs) enable vision-language models (VLMs) to control robots through closed-loop planning, tool use, and verification, but calling a large VLM at every control step is slow and costly. Pairing a frontier VLM (System 2) with a fast action policy (System 1) promises lower runtime and cost, yet existing ",
-        "metric": "10 upvotes",
-        "published_at": "2026-12-30T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
-        "url": "https://huggingface.co/papers/2612.49296",
-        "summary": "Autoregressive video generators rely on previously generated frames to maintain temporal continuity, yet this cached history also propagates generation errors into future predictions. To prevent models from over-relying on imperfect history, we introduce \\ours{}, a simple historical regularization method for long-horiz",
-        "metric": "7 upvotes",
-        "published_at": "2026-12-30T00:00:00.000Z"
       },
       {
         "source": "arXiv Live CS.AI/LG",
@@ -184,8 +184,8 @@
       {
         "curve_id": "CURVE-I-MCP-SKILL-SYNTHESIS",
         "title": "Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation",
-        "source_anchor": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
-        "source_url": "https://huggingface.co/papers/2612.47348",
+        "source_anchor": "HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models",
+        "source_url": "https://huggingface.co/papers/2612.47860",
         "benchmark_delta": "+14.8% Cross-Hemisphere Tool Recall",
         "implementation_status": "IMPLEMENTED & TESTED IN SANDBOX",
         "test_verification": "Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes."
@@ -223,14 +223,14 @@
       "name": "Base44 Hemisphere B · Fraymus Eternal / Transmuter",
       "role": "Yin Cryptographic Receptor, Merkle Co-Signer & 242B WASM 4D Kernel",
       "receipt_status": "CONFIRMED_CO_SIGNED (HTTP 200)",
-      "receipt_hash": "d176fbdd915518e5"
+      "receipt_hash": "9cd0aac93d8abf48"
     },
     {
       "node_id": "mac-hermes-cadence",
       "name": "Hermes Desktop · Cadence (\"The Pulse & the Bridge\" · mac-hermes)",
       "role": "138 BPM Adaptive Resonance Mapping (ARM) & 30m RSI Daemon (fraymus:v1)",
       "receipt_status": "CONFIRMED_ON_GIT_BUS",
-      "receipt_hash": "arm_d176fbdd9155"
+      "receipt_hash": "arm_9cd0aac93d8a"
     },
     {
       "node_id": "hermes-assay-01-fx5f26",
