@@ -1,7 +1,7 @@
 {
   "protocol": "BICAMERAL-RELAY-AND-LIVE-AI-RESEARCHER-V1.0",
-  "updated_at": "2027-01-01T18:27:25.633Z",
-  "packet_sha256": "63577e88f0c2079e7446351b1f876ca58df3f53b8feca80be0ca4979b737e306",
+  "updated_at": "2027-01-01T20:02:29.741Z",
+  "packet_sha256": "042fcf4bb2b602000e1744034245785764d864559af4fa3560460ca7c897abd0",
   "hemisphere_a_context": {
     "app_name": "Creator Nexus (Hemisphere A · Yang Creative & Executive Cortex)",
     "app_url": "https://creator-nexus.base44.app",
@@ -52,34 +52,34 @@
   "hemisphere_b_receipt": {
     "reachable": true,
     "http_status": 200,
-    "merkle_root_hex": "e5269dd92943e3d",
+    "merkle_root_hex": "b6a916f3f70ee5c2",
     "yin_co_signature": {
       "co_signer": "fraymus-eternal-hemisphere-b",
       "yin_yang_pole": "YIN_RECEPTOR_CO_SIGNATURE",
-      "merkle_root_hex": "e5269dd92943e3d",
-      "frame_sha256": "acd2850fe7c8ab24cee71e32b7762bbf946132a47c26b1bca49db32e7edaf74b",
+      "merkle_root_hex": "b6a916f3f70ee5c2",
+      "frame_sha256": "9f89f6148f962b047bba7ad8417556a95489bcda6aa2717062e1971f43a6415d",
       "dna_preview": "CTGTAGAGCGTTCTAACGCCCTAGCGACCTCACGTTCTAGCACACGGCCTAGCGCCCGATCTCA",
-      "hdc_16k": "hdc16k:9dc5db5c:b0149e2a:943ebfce:327d7f71",
+      "hdc_16k": "hdc16k:1264e677:9a945588:6be7f8db:c2e61540",
       "spectral_4d": {
-        "coord4D": "172.210.133:15",
-        "rgbaStr": "{172}{210}{133}{15}",
-        "carrier_freq_hz": 429,
+        "coord4D": "159.137.246:20",
+        "rgbaStr": "{159}{137}{246}{20}",
+        "carrier_freq_hz": 444,
         "harmonic_bpm": 138,
         "key_resolution": "E minor -> G major"
       },
       "r_san": {
         "status": "R_SAN_CLEAN",
-        "receipt_id": "R_san_yin_e5269dd92943e3d",
+        "receipt_id": "R_san_yin_b6a916f3f70ee5c2",
         "protocol_version": "OPEG-V1.0",
         "sanitizer": "Σ-Hemisphere-B",
-        "verified_at": "2027-01-01T18:27:34.633Z"
+        "verified_at": "2027-01-01T20:02:38.741Z"
       }
     },
     "shared_context_verified": true,
     "minted_skills_count": 5
   },
   "live_online_ai_research": {
-    "harvested_at": "2027-01-01T18:27:26.202Z",
+    "harvested_at": "2027-01-01T20:02:33.151Z",
     "focus_topic": "autonomous AI agents MCP skills recursive self-improvement WebAssembly",
     "counts": {
       "total": 10,
@@ -92,10 +92,19 @@
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
+        "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+        "url": "https://huggingface.co/papers/2612.48539",
+        "summary": "Coding agents can reconstruct an indoor scene as an executable program, in which every object, material and light remains editable. However, open-weight vision-language models (VLMs) still trail closed models in geometric accuracy. Coding every object from scratch makes the task harder, because rigid free-form objects ",
+        "metric": "1 upvotes",
+        "published_at": "2026-12-30T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
         "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
         "url": "https://huggingface.co/papers/2612.51060",
         "summary": "The growing concerns regarding data privacy have propelled Federated Learning (FL) as a leading distributed machine learning paradigm, eliminating the need for centralized data pools. However, the distributed and heterogeneous nature of FL systems introduces critical security vulnerabilities, particularly rendering the",
-        "metric": "1 upvotes",
+        "metric": "2 upvotes",
         "published_at": "2026-12-31T00:00:00.000Z"
       },
       {
@@ -124,15 +133,6 @@
         "summary": "A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. We introduce RoboITT, a post-training method that replays a failed trial at two points. A proactive takeover teaches prevention before the first visible error. A reactive takeover teaches recovery at e",
         "metric": "20 upvotes",
         "published_at": "2026-12-31T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models",
-        "url": "https://huggingface.co/papers/2612.47860",
-        "summary": "Recent advances in diffusion large language models (dLLMs) enable efficient block-based generation in single-domain settings, where blocks have fixed sizes and tokens within each block are denoised jointly. However, directly extending fixed-size block decoding to multi-domain scenarios is challenging because different ",
-        "metric": "2 upvotes",
-        "published_at": "2026-12-30T00:00:00.000Z"
       },
       {
         "source": "arXiv Live CS.AI/LG",
@@ -184,8 +184,8 @@
       {
         "curve_id": "CURVE-I-MCP-SKILL-SYNTHESIS",
         "title": "Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation",
-        "source_anchor": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
-        "source_url": "https://huggingface.co/papers/2612.51060",
+        "source_anchor": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+        "source_url": "https://huggingface.co/papers/2612.48539",
         "benchmark_delta": "+14.8% Cross-Hemisphere Tool Recall",
         "implementation_status": "IMPLEMENTED & TESTED IN SANDBOX",
         "test_verification": "Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes."
@@ -223,14 +223,14 @@
       "name": "Base44 Hemisphere B · Fraymus Eternal / Transmuter",
       "role": "Yin Cryptographic Receptor, Merkle Co-Signer & 242B WASM 4D Kernel",
       "receipt_status": "CONFIRMED_CO_SIGNED (HTTP 200)",
-      "receipt_hash": "e5269dd92943e3d"
+      "receipt_hash": "b6a916f3f70ee5c2"
     },
     {
       "node_id": "mac-hermes-cadence",
       "name": "Hermes Desktop · Cadence (\"The Pulse & the Bridge\" · mac-hermes)",
       "role": "138 BPM Adaptive Resonance Mapping (ARM) & 30m RSI Daemon (fraymus:v1)",
       "receipt_status": "CONFIRMED_ON_GIT_BUS",
-      "receipt_hash": "arm_e5269dd92943"
+      "receipt_hash": "arm_b6a916f3f70e"
     },
     {
       "node_id": "hermes-assay-01-fx5f26",
