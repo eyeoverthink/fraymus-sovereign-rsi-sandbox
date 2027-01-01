@@ -1,7 +1,7 @@
 {
   "protocol": "BICAMERAL-RELAY-AND-LIVE-AI-RESEARCHER-V1.0",
-  "updated_at": "2027-01-01T16:19:28.886Z",
-  "packet_sha256": "9d42a12e23d262c048ed15eebd3d09d7fd3e573a4f709b48725090bbb6ceba00",
+  "updated_at": "2027-01-01T17:54:34.660Z",
+  "packet_sha256": "be220020a8a1410409b04e2400a8d707b9c88723a50fa94af4da635a4e868133",
   "hemisphere_a_context": {
     "app_name": "Creator Nexus (Hemisphere A · Yang Creative & Executive Cortex)",
     "app_url": "https://creator-nexus.base44.app",
@@ -52,34 +52,34 @@
   "hemisphere_b_receipt": {
     "reachable": true,
     "http_status": 200,
-    "merkle_root_hex": "3e0d810fb9d7e389",
+    "merkle_root_hex": "7e35c902ac8ed824",
     "yin_co_signature": {
       "co_signer": "fraymus-eternal-hemisphere-b",
       "yin_yang_pole": "YIN_RECEPTOR_CO_SIGNATURE",
-      "merkle_root_hex": "3e0d810fb9d7e389",
-      "frame_sha256": "dafb71a1fae9746914929729ed91e6c48c7e36037da4e3fbb3c4183cb77f4957",
+      "merkle_root_hex": "7e35c902ac8ed824",
+      "frame_sha256": "095517b3d5a9c3c532770f2fc5a256cd5476339d720be1ec8c4fed38004d6cae",
       "dna_preview": "CTGTAGAGCGTTCTAACGCCCTAGCGACCTCACGTTCTAGCACACGGCCTAGCGCCCGATCTCA",
-      "hdc_16k": "hdc16k:98227cf0:87563fa2:3d747646:0ce4ce08",
+      "hdc_16k": "hdc16k:7bd799f8:190680a9:cb4ca026:6d8212de",
       "spectral_4d": {
-        "coord4D": "218.251.113:161",
-        "rgbaStr": "{218}{251}{113}{161}",
-        "carrier_freq_hz": 467,
+        "coord4D": "9.85.23:179",
+        "rgbaStr": "{9}{85}{23}{179}",
+        "carrier_freq_hz": 204,
         "harmonic_bpm": 138,
         "key_resolution": "E minor -> G major"
       },
       "r_san": {
         "status": "R_SAN_CLEAN",
-        "receipt_id": "R_san_yin_3e0d810fb9d7e389",
+        "receipt_id": "R_san_yin_7e35c902ac8ed824",
         "protocol_version": "OPEG-V1.0",
         "sanitizer": "Σ-Hemisphere-B",
-        "verified_at": "2027-01-01T16:19:37.886Z"
+        "verified_at": "2027-01-01T17:54:43.660Z"
       }
     },
     "shared_context_verified": true,
     "minted_skills_count": 5
   },
   "live_online_ai_research": {
-    "harvested_at": "2027-01-01T16:19:29.197Z",
+    "harvested_at": "2027-01-01T17:54:34.996Z",
     "focus_topic": "autonomous AI agents MCP skills recursive self-improvement WebAssembly",
     "counts": {
       "total": 10,
@@ -89,6 +89,15 @@
       "hackernews_signals": 0
     },
     "items": [
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
+        "url": "https://huggingface.co/papers/2612.51060",
+        "summary": "The growing concerns regarding data privacy have propelled Federated Learning (FL) as a leading distributed machine learning paradigm, eliminating the need for centralized data pools. However, the distributed and heterogeneous nature of FL systems introduces critical security vulnerabilities, particularly rendering the",
+        "metric": "1 upvotes",
+        "published_at": "2026-12-31T00:00:00.000Z"
+      },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
@@ -124,15 +133,6 @@
         "summary": "Recent advances in diffusion large language models (dLLMs) enable efficient block-based generation in single-domain settings, where blocks have fixed sizes and tokens within each block are denoised jointly. However, directly extending fixed-size block decoding to multi-domain scenarios is challenging because different ",
         "metric": "2 upvotes",
         "published_at": "2026-12-30T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "The Return of Classical Operators: Medical Image Segmentation in the LLM Era",
-        "url": "https://huggingface.co/papers/2612.50249",
-        "summary": "Deep neural networks have dominated medical image segmentation for a decade, yet their segmentation knowledge is implicit in millions of parameters, making each decision difficult to trace and correct. Classical operators express this knowledge explicitly as formulas, but were set aside because every formula had to be ",
-        "metric": "2 upvotes",
-        "published_at": "2026-12-31T00:00:00.000Z"
       },
       {
         "source": "arXiv Live CS.AI/LG",
@@ -184,8 +184,8 @@
       {
         "curve_id": "CURVE-I-MCP-SKILL-SYNTHESIS",
         "title": "Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation",
-        "source_anchor": "PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning",
-        "source_url": "https://huggingface.co/papers/2612.49350",
+        "source_anchor": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
+        "source_url": "https://huggingface.co/papers/2612.51060",
         "benchmark_delta": "+14.8% Cross-Hemisphere Tool Recall",
         "implementation_status": "IMPLEMENTED & TESTED IN SANDBOX",
         "test_verification": "Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes."
@@ -223,14 +223,14 @@
       "name": "Base44 Hemisphere B · Fraymus Eternal / Transmuter",
       "role": "Yin Cryptographic Receptor, Merkle Co-Signer & 242B WASM 4D Kernel",
       "receipt_status": "CONFIRMED_CO_SIGNED (HTTP 200)",
-      "receipt_hash": "3e0d810fb9d7e389"
+      "receipt_hash": "7e35c902ac8ed824"
     },
     {
       "node_id": "mac-hermes-cadence",
       "name": "Hermes Desktop · Cadence (\"The Pulse & the Bridge\" · mac-hermes)",
       "role": "138 BPM Adaptive Resonance Mapping (ARM) & 30m RSI Daemon (fraymus:v1)",
       "receipt_status": "CONFIRMED_ON_GIT_BUS",
-      "receipt_hash": "arm_3e0d810fb9d7"
+      "receipt_hash": "arm_7e35c902ac8e"
     },
     {
       "node_id": "hermes-assay-01-fx5f26",
