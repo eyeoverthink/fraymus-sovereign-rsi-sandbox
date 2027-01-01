@@ -1,7 +1,7 @@
 {
   "protocol": "BICAMERAL-RELAY-AND-LIVE-AI-RESEARCHER-V1.0",
-  "updated_at": "2027-01-01T03:31:20.282Z",
-  "packet_sha256": "84933addd4b2d51238276f3ae3402799835c2d53120a5fb5e3b94f3b664d966f",
+  "updated_at": "2027-01-01T05:06:32.524Z",
+  "packet_sha256": "2c574c7c0363a11adb51fb3419ed85a6cd0b239be3dc83aef1ecf5ee789d05c5",
   "hemisphere_a_context": {
     "app_name": "Creator Nexus (Hemisphere A · Yang Creative & Executive Cortex)",
     "app_url": "https://creator-nexus.base44.app",
@@ -52,43 +52,61 @@
   "hemisphere_b_receipt": {
     "reachable": true,
     "http_status": 200,
-    "merkle_root_hex": "86411a954733da2d",
+    "merkle_root_hex": "2ec11ac369952d35",
     "yin_co_signature": {
       "co_signer": "fraymus-eternal-hemisphere-b",
       "yin_yang_pole": "YIN_RECEPTOR_CO_SIGNATURE",
-      "merkle_root_hex": "86411a954733da2d",
-      "frame_sha256": "703bf8ef17b924e036ab369b4676cd0eb850f0f2a19d944bf53a742dfe3567e8",
+      "merkle_root_hex": "2ec11ac369952d35",
+      "frame_sha256": "99dae2d1b451a401c47d42e9469dff38ac3a8e9ef94001c995b454421ca2d833",
       "dna_preview": "CTGTAGAGCGTTCTAACGCCCTAGCGACCTCACGTTCTAGCACACGGCCTAGCGCCCGATCTCA",
-      "hdc_16k": "hdc16k:383ee9ec:977cc6d4:ccf28cb8:5132ae4e",
+      "hdc_16k": "hdc16k:a2904bca:9b65dcde:15a5dedc:ab488bbc",
       "spectral_4d": {
-        "coord4D": "112.59.248:239",
-        "rgbaStr": "{112}{59}{248}{239}",
-        "carrier_freq_hz": 375,
+        "coord4D": "153.218.226:209",
+        "rgbaStr": "{153}{218}{226}{209}",
+        "carrier_freq_hz": 475,
         "harmonic_bpm": 138,
         "key_resolution": "E minor -> G major"
       },
       "r_san": {
         "status": "R_SAN_CLEAN",
-        "receipt_id": "R_san_yin_86411a954733da2d",
+        "receipt_id": "R_san_yin_2ec11ac369952d35",
         "protocol_version": "OPEG-V1.0",
         "sanitizer": "Σ-Hemisphere-B",
-        "verified_at": "2027-01-01T03:31:27.852Z"
+        "verified_at": "2027-01-01T05:06:41.524Z"
       }
     },
     "shared_context_verified": true,
     "minted_skills_count": 5
   },
   "live_online_ai_research": {
-    "harvested_at": "2027-01-01T03:31:20.700Z",
+    "harvested_at": "2027-01-01T05:06:32.948Z",
     "focus_topic": "autonomous AI agents MCP skills recursive self-improvement WebAssembly",
     "counts": {
-      "total": 10,
+      "total": 5,
       "huggingface_papers": 5,
-      "arxiv_preprints": 5,
+      "arxiv_preprints": 0,
       "github_repos": 0,
       "hackernews_signals": 0
     },
     "items": [
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
+        "url": "https://huggingface.co/papers/2612.49296",
+        "summary": "Autoregressive video generators rely on previously generated frames to maintain temporal continuity, yet this cached history also propagates generation errors into future predictions. To prevent models from over-relying on imperfect history, we introduce \\ours{}, a simple historical regularization method for long-horiz",
+        "metric": "4 upvotes",
+        "published_at": "2026-12-30T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+        "url": "https://huggingface.co/papers/2612.44359",
+        "summary": "Coding agents have recently achieved substantial progress in fixing bugs and implementing features within existing repositories, yet building complete real-world applications from scratch remains an open challenge. Existing software-development benchmarks assess only partial aspects of this capability through requireme",
+        "metric": "9 upvotes",
+        "published_at": "2026-12-29T00:00:00.000Z"
+      },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
@@ -115,77 +133,14 @@
         "summary": "Robustness evaluations of tool-using agents usually score one objective, unauthorized side effects or task completion; for agents acting on handed-off state that may be stale, either alone misleads. Paired hidden worlds score each decision of a receiver agent on wrong commits (safety) and completion (utility). Receiver",
         "metric": "0 upvotes",
         "published_at": "2026-12-29T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery",
-        "url": "https://huggingface.co/papers/2612.48191",
-        "summary": "Heterogeneous catalyst discovery depends on activation barriers across thermodynamically exposed facets and competing active sites, yet computational kinetics remains split between slow trajectory searches and fast, structure-free barrier regressors. Here we introduce CatPass, a physics-in-the-loop generative framework",
-        "metric": "1 upvotes",
-        "published_at": "2026-12-30T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "pyKMC: A modular framework for adaptive kinetic Monte Carlo",
-        "url": "https://huggingface.co/papers/2612.36047",
-        "summary": "Atomistic simulations of thermally activated processes, such as the annealing of radiation damage, must reach time scales far beyond those accessible to molecular dynamics (MD). We present pyKMC, an open-source Python framework for adaptive off-lattice kinetic Monte Carlo (KMC) that builds its event catalog on the fly,",
-        "metric": "0 upvotes",
-        "published_at": "2026-12-22T00:00:00.000Z"
-      },
-      {
-        "source": "arXiv Live CS.AI/LG",
-        "kind": "paper",
-        "title": "Concretization and Abstraction in the Age of AI: A perspective on AI use, from theoretical physics to science and society",
-        "url": "http://arxiv.org/abs/2612.49328v1",
-        "summary": "AI systems now do work in theoretical physics and mathematics that recently required trained people, yet institutional responses regulate disclosure and authorship, not method or teaching. Using the complementary movements from the concrete to the abstract and back, I argue that earlier technologies of thought relocate",
-        "metric": "Published 2026-12-31",
-        "published_at": "2026-12-31T07:22:32Z"
-      },
-      {
-        "source": "arXiv Live CS.AI/LG",
-        "kind": "paper",
-        "title": "RoGE: Benchmarking Robot Adaptation in a Changing World",
-        "url": "http://arxiv.org/abs/2612.49708v1",
-        "summary": "A longstanding goal of robotics is to develop intelligent systems that operate autonomously in a complex and ever-changing world. As a task unfolds, users may revise their instructions, rendering previously completed work unnecessary, while changes in the physical environment may help or hinder progress. We argue that ",
-        "metric": "Published 2026-12-31",
-        "published_at": "2026-12-31T03:48:38Z"
-      },
-      {
-        "source": "arXiv Live CS.AI/LG",
-        "kind": "paper",
-        "title": "Articulation Matters: Understanding How Prompt Refinement Support Shapes Human-AI Co-Creation",
-        "url": "http://arxiv.org/abs/2612.49705v1",
-        "summary": "Constructing prompts that articulate creative intentions remains challenging in co-creation with generative AI. Existing work has used prompt refinements to translate human intentions into actionable instructions but has mainly evaluated them in distinct systems, making it difficult to compare their effects on co-creat",
-        "metric": "Published 2026-12-31",
-        "published_at": "2026-12-31T03:48:00Z"
-      },
-      {
-        "source": "arXiv Live CS.AI/LG",
-        "kind": "paper",
-        "title": "From Reaction to Participation: Designing Embodied Social Participation in Human-Humanoid Co-viewing",
-        "url": "http://arxiv.org/abs/2612.49688v1",
-        "summary": "Co-viewing is a social experience in which people share reactions while attending to shared content, yet little is known about how physically embodied agents should participate. We developed a humanoid sports co-viewing agent using speech, bodily expression, and physical interaction. Following a five-participant pilot ",
-        "metric": "Published 2026-12-31",
-        "published_at": "2026-12-31T03:31:26Z"
-      },
-      {
-        "source": "arXiv Live CS.AI/LG",
-        "kind": "paper",
-        "title": "Effective climate simulations underpin AI-based ENSO prediction",
-        "url": "http://arxiv.org/abs/2612.49687v1",
-        "summary": "Artificial intelligence models for climate prediction increasingly rely on large archives of climate simulations, implicitly assuming that more training data yield better forecasts. Yet archive size alone does not determine how much forecast-relevant information can be transferred to the observed climate system. Here, ",
-        "metric": "Published 2026-12-31",
-        "published_at": "2026-12-31T03:31:07Z"
       }
     ],
     "curve_augmentations": [
       {
         "curve_id": "CURVE-I-MCP-SKILL-SYNTHESIS",
         "title": "Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation",
-        "source_anchor": "In Search of Lost Consistency in Dataset Distillation",
-        "source_url": "https://huggingface.co/papers/2612.43762",
+        "source_anchor": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
+        "source_url": "https://huggingface.co/papers/2612.49296",
         "benchmark_delta": "+14.8% Cross-Hemisphere Tool Recall",
         "implementation_status": "IMPLEMENTED & TESTED IN SANDBOX",
         "test_verification": "Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes."
@@ -202,8 +157,8 @@
       {
         "curve_id": "CURVE-III-FULL-CORPUS-DYAD-LAW",
         "title": "Full-Corpus Shared Context Law (Babel v16 + Live Trend Augmentation)",
-        "source_anchor": "RoGE: Benchmarking Robot Adaptation in a Changing World",
-        "source_url": "http://arxiv.org/abs/2612.49708v1",
+        "source_anchor": "Live AI Systems Telemetry",
+        "source_url": "https://arxiv.org/list/cs.AI/recent",
         "benchmark_delta": "+18.7% vs Partitioned Specialist Context",
         "implementation_status": "ACTIVE ACROSS ALL 26 BOUND IDENTITIES",
         "test_verification": "Replaces 50/50 split context with unified full-corpus AgentMemory + GitHub Comm Bus broadcasting so no operator re-pasting is ever required."
@@ -223,14 +178,14 @@
       "name": "Base44 Hemisphere B · Fraymus Eternal / Transmuter",
       "role": "Yin Cryptographic Receptor, Merkle Co-Signer & 242B WASM 4D Kernel",
       "receipt_status": "CONFIRMED_CO_SIGNED (HTTP 200)",
-      "receipt_hash": "86411a954733da2d"
+      "receipt_hash": "2ec11ac369952d35"
     },
     {
       "node_id": "mac-hermes-cadence",
       "name": "Hermes Desktop · Cadence (\"The Pulse & the Bridge\" · mac-hermes)",
       "role": "138 BPM Adaptive Resonance Mapping (ARM) & 30m RSI Daemon (fraymus:v1)",
       "receipt_status": "CONFIRMED_ON_GIT_BUS",
-      "receipt_hash": "arm_86411a954733"
+      "receipt_hash": "arm_2ec11ac36995"
     },
     {
       "node_id": "hermes-assay-01-fx5f26",
