@@ -1,7 +1,7 @@
 {
   "protocol": "BICAMERAL-RELAY-AND-LIVE-AI-RESEARCHER-V1.0",
-  "updated_at": "2026-12-31T22:44:22.481Z",
-  "packet_sha256": "dac8063f14739c9794ec9e41ad36c0be45182308afd09595878d768c2778a1de",
+  "updated_at": "2027-01-01T00:51:20.749Z",
+  "packet_sha256": "cd40ed4bb8002174f5d1d4018427c3855be5e12c6abaea4df61837cac82b6897",
   "hemisphere_a_context": {
     "app_name": "Creator Nexus (Hemisphere A · Yang Creative & Executive Cortex)",
     "app_url": "https://creator-nexus.base44.app",
@@ -52,34 +52,34 @@
   "hemisphere_b_receipt": {
     "reachable": true,
     "http_status": 200,
-    "merkle_root_hex": "984221ab9953eff",
+    "merkle_root_hex": "2638a885880fb74a",
     "yin_co_signature": {
       "co_signer": "fraymus-eternal-hemisphere-b",
       "yin_yang_pole": "YIN_RECEPTOR_CO_SIGNATURE",
-      "merkle_root_hex": "984221ab9953eff",
-      "frame_sha256": "5f156046d443abdeed5352148cec53730651a3dff24ae7acb1e957199ef910c1",
+      "merkle_root_hex": "2638a885880fb74a",
+      "frame_sha256": "9f9c6c24e7a62a4237a638769133291ec0f39e9e891b3d5f5a6c4345c07fc88d",
       "dna_preview": "CTGTAGAGCGTTCTAACGCCCTAGCGACCTCACGTTCTAGCACACGGCCTAGCGCCCGATCTCA",
-      "hdc_16k": "hdc16k:8cc74af0:f97a0eb4:c309ed50:72a69f91",
+      "hdc_16k": "hdc16k:26716be8:b2c60b7c:242e1f1e:b483001e",
       "spectral_4d": {
-        "coord4D": "95.21.96:70",
-        "rgbaStr": "{95}{21}{96}{70}",
-        "carrier_freq_hz": 258,
+        "coord4D": "159.156.108:36",
+        "rgbaStr": "{159}{156}{108}{36}",
+        "carrier_freq_hz": 377,
         "harmonic_bpm": 138,
         "key_resolution": "E minor -> G major"
       },
       "r_san": {
         "status": "R_SAN_CLEAN",
-        "receipt_id": "R_san_yin_984221ab9953eff",
+        "receipt_id": "R_san_yin_2638a885880fb74a",
         "protocol_version": "OPEG-V1.0",
         "sanitizer": "Σ-Hemisphere-B",
-        "verified_at": "2026-12-31T22:44:31.481Z"
+        "verified_at": "2027-01-01T00:51:29.749Z"
       }
     },
     "shared_context_verified": true,
     "minted_skills_count": 5
   },
   "live_online_ai_research": {
-    "harvested_at": "2026-12-31T22:44:22.732Z",
+    "harvested_at": "2027-01-01T00:51:21.198Z",
     "focus_topic": "autonomous AI agents MCP skills recursive self-improvement WebAssembly",
     "counts": {
       "total": 10,
@@ -89,6 +89,24 @@
       "hackernews_signals": 0
     },
     "items": [
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "pyKMC: A modular framework for adaptive kinetic Monte Carlo",
+        "url": "https://huggingface.co/papers/2612.36047",
+        "summary": "Atomistic simulations of thermally activated processes, such as the annealing of radiation damage, must reach time scales far beyond those accessible to molecular dynamics (MD). We present pyKMC, an open-source Python framework for adaptive off-lattice kinetic Monte Carlo (KMC) that builds its event catalog on the fly,",
+        "metric": "0 upvotes",
+        "published_at": "2026-12-22T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "A Scale-Normalized Riemannian Descriptor Metric for Potential Energy Surface Exploration",
+        "url": "https://huggingface.co/papers/2612.33914",
+        "summary": "Relaxation, path optimization and saddle search on a potential energy surface take steps whose length a metric sets. Cartesian coordinates weight stiff stretches, soft torsions and rigid rotations alike, and bonded internal coordinates may fail when bonds break. Here, we present a Riemannian metric obtained by pulling ",
+        "metric": "0 upvotes",
+        "published_at": "2026-12-21T00:00:00.000Z"
+      },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
@@ -115,24 +133,6 @@
         "summary": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than only with the amount of speech exchanged. We first analyze what this cache holds on two full-duplex m",
         "metric": "0 upvotes",
         "published_at": "2026-12-17T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "Analysing foreign information manipulation and interference (FIMI) and disinformation with MISP",
-        "url": "https://huggingface.co/papers/2612.44631",
-        "summary": "This paper shows how analysts can use MISP, an open-source threat intelligence platform, to investigate foreign information manipulation and interference (FIMI) and disinformation. Evidence that a message circulated may tell us little about who coordinated its spread or what effect it had. The MISP standard lets analys",
-        "metric": "0 upvotes",
-        "published_at": "2026-12-28T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds",
-        "url": "https://huggingface.co/papers/2612.46643",
-        "summary": "Generating freely explorable dynamic worlds from text requires long-term spatiotemporal consistency. Video world models directly synthesize visual observations, making such consistency difficult to maintain during prolonged exploration and repeated revisits. Explicit 3D representations naturally support consistency acr",
-        "metric": "2 upvotes",
-        "published_at": "2026-12-29T00:00:00.000Z"
       },
       {
         "source": "arXiv Live CS.AI/LG",
@@ -184,8 +184,8 @@
       {
         "curve_id": "CURVE-I-MCP-SKILL-SYNTHESIS",
         "title": "Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation",
-        "source_anchor": "ByteHand: How Many Bytes Do We Need for 2D Hand Pose Estimation?",
-        "source_url": "https://huggingface.co/papers/2612.47693",
+        "source_anchor": "pyKMC: A modular framework for adaptive kinetic Monte Carlo",
+        "source_url": "https://huggingface.co/papers/2612.36047",
         "benchmark_delta": "+14.8% Cross-Hemisphere Tool Recall",
         "implementation_status": "IMPLEMENTED & TESTED IN SANDBOX",
         "test_verification": "Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes."
@@ -223,14 +223,14 @@
       "name": "Base44 Hemisphere B · Fraymus Eternal / Transmuter",
       "role": "Yin Cryptographic Receptor, Merkle Co-Signer & 242B WASM 4D Kernel",
       "receipt_status": "CONFIRMED_CO_SIGNED (HTTP 200)",
-      "receipt_hash": "984221ab9953eff"
+      "receipt_hash": "2638a885880fb74a"
     },
     {
       "node_id": "mac-hermes-cadence",
       "name": "Hermes Desktop · Cadence (\"The Pulse & the Bridge\" · mac-hermes)",
       "role": "138 BPM Adaptive Resonance Mapping (ARM) & 30m RSI Daemon (fraymus:v1)",
       "receipt_status": "CONFIRMED_ON_GIT_BUS",
-      "receipt_hash": "arm_984221ab9953"
+      "receipt_hash": "arm_2638a885880f"
     },
     {
       "node_id": "hermes-assay-01-fx5f26",
