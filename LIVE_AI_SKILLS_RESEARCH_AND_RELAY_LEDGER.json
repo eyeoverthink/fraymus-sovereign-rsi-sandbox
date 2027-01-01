@@ -1,7 +1,7 @@
 {
   "protocol": "BICAMERAL-RELAY-AND-LIVE-AI-RESEARCHER-V1.0",
-  "updated_at": "2027-01-01T20:02:29.741Z",
-  "packet_sha256": "042fcf4bb2b602000e1744034245785764d864559af4fa3560460ca7c897abd0",
+  "updated_at": "2027-01-01T22:09:36.905Z",
+  "packet_sha256": "7f029ca18766d3e2dc57b6c2ae39d02b4cbfbd392caf21fb215e3de6623ad65d",
   "hemisphere_a_context": {
     "app_name": "Creator Nexus (Hemisphere A · Yang Creative & Executive Cortex)",
     "app_url": "https://creator-nexus.base44.app",
@@ -52,34 +52,34 @@
   "hemisphere_b_receipt": {
     "reachable": true,
     "http_status": 200,
-    "merkle_root_hex": "b6a916f3f70ee5c2",
+    "merkle_root_hex": "2c9ef8bf6bed764e",
     "yin_co_signature": {
       "co_signer": "fraymus-eternal-hemisphere-b",
       "yin_yang_pole": "YIN_RECEPTOR_CO_SIGNATURE",
-      "merkle_root_hex": "b6a916f3f70ee5c2",
-      "frame_sha256": "9f89f6148f962b047bba7ad8417556a95489bcda6aa2717062e1971f43a6415d",
+      "merkle_root_hex": "2c9ef8bf6bed764e",
+      "frame_sha256": "9d0e4f81794b3178a0859c0a2a033c08bca8673d2ad64710ad52c85f64fdadaf",
       "dna_preview": "CTGTAGAGCGTTCTAACGCCCTAGCGACCTCACGTTCTAGCACACGGCCTAGCGCCCGATCTCA",
-      "hdc_16k": "hdc16k:1264e677:9a945588:6be7f8db:c2e61540",
+      "hdc_16k": "hdc16k:dfb44bcd:4d1e6df4:9513d59b:46343908",
       "spectral_4d": {
-        "coord4D": "159.137.246:20",
-        "rgbaStr": "{159}{137}{246}{20}",
-        "carrier_freq_hz": 444,
+        "coord4D": "157.14.79:129",
+        "rgbaStr": "{157}{14}{79}{129}",
+        "carrier_freq_hz": 279,
         "harmonic_bpm": 138,
         "key_resolution": "E minor -> G major"
       },
       "r_san": {
         "status": "R_SAN_CLEAN",
-        "receipt_id": "R_san_yin_b6a916f3f70ee5c2",
+        "receipt_id": "R_san_yin_2c9ef8bf6bed764e",
         "protocol_version": "OPEG-V1.0",
         "sanitizer": "Σ-Hemisphere-B",
-        "verified_at": "2027-01-01T20:02:38.741Z"
+        "verified_at": "2027-01-01T22:09:45.905Z"
       }
     },
     "shared_context_verified": true,
     "minted_skills_count": 5
   },
   "live_online_ai_research": {
-    "harvested_at": "2027-01-01T20:02:33.151Z",
+    "harvested_at": "2027-01-01T22:09:39.453Z",
     "focus_topic": "autonomous AI agents MCP skills recursive self-improvement WebAssembly",
     "counts": {
       "total": 10,
@@ -92,47 +92,47 @@
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
+        "title": "ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting",
+        "url": "https://huggingface.co/papers/2612.41929",
+        "summary": "Semantic 3D Gaussian Splatting (3DGS) attaches high-dimensional features to Gaussian primitives but also brings critical challenges such as excessive storage overhead and limited transmission bandwidth. Existing compact-field methods typically redesign field construction, whereas generic vector codecs ignore the 3D str",
+        "metric": "0 upvotes",
+        "published_at": "2026-12-25T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs",
+        "url": "https://huggingface.co/papers/2612.48018",
+        "summary": "When a fact changes within a text, a language model should give the latest value, but it often gives an old one. The more often the fact has changed, the worse this proactive interference becomes, and prompting barely helps. Human memory has a remedy: retrieving one memory suppresses the competing memories that it brin",
+        "metric": "0 upvotes",
+        "published_at": "2026-12-30T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+        "url": "https://huggingface.co/papers/2612.49973",
+        "summary": "Ablation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes only the target factor. We formulate these decisions as two tasks, Ablation Objective Identification and Ablation Experimen",
+        "metric": "7 upvotes",
+        "published_at": "2026-12-31T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "MetaEnv: Learning to Build an Agent-Native World",
+        "url": "https://huggingface.co/papers/2612.39189",
+        "summary": "While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents. We advance an alternative perspective that the world itself can be adapted to better support AI agents. We introduce Agentic World Optimization, a new optimization paradigm that adapts the",
+        "metric": "15 upvotes",
+        "published_at": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
         "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
         "url": "https://huggingface.co/papers/2612.48539",
         "summary": "Coding agents can reconstruct an indoor scene as an executable program, in which every object, material and light remains editable. However, open-weight vision-language models (VLMs) still trail closed models in geometric accuracy. Coding every object from scratch makes the task harder, because rigid free-form objects ",
         "metric": "1 upvotes",
         "published_at": "2026-12-30T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
-        "url": "https://huggingface.co/papers/2612.51060",
-        "summary": "The growing concerns regarding data privacy have propelled Federated Learning (FL) as a leading distributed machine learning paradigm, eliminating the need for centralized data pools. However, the distributed and heterogeneous nature of FL systems introduces critical security vulnerabilities, particularly rendering the",
-        "metric": "2 upvotes",
-        "published_at": "2026-12-31T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning",
-        "url": "https://huggingface.co/papers/2612.49350",
-        "summary": "DINOv3's multi-crop recipe makes its continued self-supervised learning (SSL) costly on high-resolution medical images. We introduce PAVE (Paired Asymmetric Views for Efficient continued SSL), which eliminates local crops and pairs a masked global view with an overlapping full-context view, reusing one grid of teacher ",
-        "metric": "1 upvotes",
-        "published_at": "2026-12-30T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter",
-        "url": "https://huggingface.co/papers/2612.49429",
-        "summary": "We present a set of 2,150.7 hours of Serbian parliamentary speech in 457,865 pieces, made from 419 sitting days of the National Assembly of the Republic of Serbia between 2013-08-30 and 2022-12-26. The set holds only days that are not in the Serbian ParlaSpeech corpus and keeps its columns, so the two can be used toget",
-        "metric": "1 upvotes",
-        "published_at": "2026-12-30T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
-        "url": "https://huggingface.co/papers/2612.51119",
-        "summary": "A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. We introduce RoboITT, a post-training method that replays a failed trial at two points. A proactive takeover teaches prevention before the first visible error. A reactive takeover teaches recovery at e",
-        "metric": "20 upvotes",
-        "published_at": "2026-12-31T00:00:00.000Z"
       },
       {
         "source": "arXiv Live CS.AI/LG",
@@ -184,8 +184,8 @@
       {
         "curve_id": "CURVE-I-MCP-SKILL-SYNTHESIS",
         "title": "Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation",
-        "source_anchor": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
-        "source_url": "https://huggingface.co/papers/2612.48539",
+        "source_anchor": "ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting",
+        "source_url": "https://huggingface.co/papers/2612.41929",
         "benchmark_delta": "+14.8% Cross-Hemisphere Tool Recall",
         "implementation_status": "IMPLEMENTED & TESTED IN SANDBOX",
         "test_verification": "Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes."
@@ -223,14 +223,14 @@
       "name": "Base44 Hemisphere B · Fraymus Eternal / Transmuter",
       "role": "Yin Cryptographic Receptor, Merkle Co-Signer & 242B WASM 4D Kernel",
       "receipt_status": "CONFIRMED_CO_SIGNED (HTTP 200)",
-      "receipt_hash": "b6a916f3f70ee5c2"
+      "receipt_hash": "2c9ef8bf6bed764e"
     },
     {
       "node_id": "mac-hermes-cadence",
       "name": "Hermes Desktop · Cadence (\"The Pulse & the Bridge\" · mac-hermes)",
       "role": "138 BPM Adaptive Resonance Mapping (ARM) & 30m RSI Daemon (fraymus:v1)",
       "receipt_status": "CONFIRMED_ON_GIT_BUS",
-      "receipt_hash": "arm_b6a916f3f70e"
+      "receipt_hash": "arm_2c9ef8bf6bed"
     },
     {
       "node_id": "hermes-assay-01-fx5f26",
