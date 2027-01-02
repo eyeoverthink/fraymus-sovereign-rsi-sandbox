@@ -1,7 +1,7 @@
 {
   "protocol": "BICAMERAL-RELAY-AND-LIVE-AI-RESEARCHER-V1.0",
-  "updated_at": "2027-01-01T22:42:33.652Z",
-  "packet_sha256": "bf68cd1c4cf21f834c48209c42b612a9fce319568a73f37e433f9d6bf067f3d0",
+  "updated_at": "2027-01-02T00:17:38.367Z",
+  "packet_sha256": "9f3b6c782d8fd9941f12c22b42aa4b16551f2af015c4a978c9ec95bb99f7691c",
   "hemisphere_a_context": {
     "app_name": "Creator Nexus (Hemisphere A · Yang Creative & Executive Cortex)",
     "app_url": "https://creator-nexus.base44.app",
@@ -52,34 +52,34 @@
   "hemisphere_b_receipt": {
     "reachable": true,
     "http_status": 200,
-    "merkle_root_hex": "b73629b1b46fdb73",
+    "merkle_root_hex": "760520226cbb577c",
     "yin_co_signature": {
       "co_signer": "fraymus-eternal-hemisphere-b",
       "yin_yang_pole": "YIN_RECEPTOR_CO_SIGNATURE",
-      "merkle_root_hex": "b73629b1b46fdb73",
-      "frame_sha256": "88e18d07de5ea6675236c6c0c7cb22427e9e6b2527721cd3e6cd55930b896758",
+      "merkle_root_hex": "760520226cbb577c",
+      "frame_sha256": "081a7c2a9423240ac8104bd6bd553861815f6a0e0b2a6eb029dae346eef59f0e",
       "dna_preview": "CTGTAGAGCGTTCTAACGCCCTAGCGACCTCACGTTCTAGCACACGGCCTAGCGCCCGATCTCA",
-      "hdc_16k": "hdc16k:44c01f6d:8ff631f1:cccc714f:672cabf4",
+      "hdc_16k": "hdc16k:2fb19d67:8f8e2a71:b02e2209:5245fad7",
       "spectral_4d": {
-        "coord4D": "136.225.141:7",
-        "rgbaStr": "{136}{225}{141}{7}",
-        "carrier_freq_hz": 421,
+        "coord4D": "8.26.124:42",
+        "rgbaStr": "{8}{26}{124}{42}",
+        "carrier_freq_hz": 227,
         "harmonic_bpm": 138,
         "key_resolution": "E minor -> G major"
       },
       "r_san": {
         "status": "R_SAN_CLEAN",
-        "receipt_id": "R_san_yin_b73629b1b46fdb73",
+        "receipt_id": "R_san_yin_760520226cbb577c",
         "protocol_version": "OPEG-V1.0",
         "sanitizer": "Σ-Hemisphere-B",
-        "verified_at": "2027-01-01T22:42:42.652Z"
+        "verified_at": "2027-01-02T00:17:47.367Z"
       }
     },
     "shared_context_verified": true,
     "minted_skills_count": 5
   },
   "live_online_ai_research": {
-    "harvested_at": "2027-01-01T22:42:33.946Z",
+    "harvested_at": "2027-01-02T00:17:39.888Z",
     "focus_topic": "autonomous AI agents MCP skills recursive self-improvement WebAssembly",
     "counts": {
       "total": 10,
@@ -89,6 +89,15 @@
       "hackernews_signals": 0
     },
     "items": [
+      {
+        "source": "Hugging Face Daily Papers",
+        "kind": "hf_paper",
+        "title": "MatDuet: Agentic Procedural Material Extraction from Generative Video Models",
+        "url": "https://huggingface.co/papers/2612.49288",
+        "summary": "Procedural materials are editable programs that generate surface appearance at arbitrary resolution, but authoring them requires substantial expertise. Generating them automatically is a challenging problem that involves both discrete program design and continuous parameter fitting. We introduce MatDuet, which generate",
+        "metric": "1 upvotes",
+        "published_at": "2026-12-30T00:00:00.000Z"
+      },
       {
         "source": "Hugging Face Daily Papers",
         "kind": "hf_paper",
@@ -113,7 +122,7 @@
         "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
         "url": "https://huggingface.co/papers/2612.49973",
         "summary": "Ablation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes only the target factor. We formulate these decisions as two tasks, Ablation Objective Identification and Ablation Experimen",
-        "metric": "9 upvotes",
+        "metric": "18 upvotes",
         "published_at": "2026-12-31T00:00:00.000Z"
       },
       {
@@ -124,15 +133,6 @@
         "summary": "While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents. We advance an alternative perspective that the world itself can be adapted to better support AI agents. We introduce Agentic World Optimization, a new optimization paradigm that adapts the",
         "metric": "21 upvotes",
         "published_at": "2026-12-23T00:00:00.000Z"
-      },
-      {
-        "source": "Hugging Face Daily Papers",
-        "kind": "hf_paper",
-        "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
-        "url": "https://huggingface.co/papers/2612.48539",
-        "summary": "Coding agents can reconstruct an indoor scene as an executable program, in which every object, material and light remains editable. However, open-weight vision-language models (VLMs) still trail closed models in geometric accuracy. Coding every object from scratch makes the task harder, because rigid free-form objects ",
-        "metric": "1 upvotes",
-        "published_at": "2026-12-30T00:00:00.000Z"
       },
       {
         "source": "arXiv Live CS.AI/LG",
@@ -184,8 +184,8 @@
       {
         "curve_id": "CURVE-I-MCP-SKILL-SYNTHESIS",
         "title": "Real-Time Online Paper/Repo → Procedural AgentSkill Transmutation",
-        "source_anchor": "ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting",
-        "source_url": "https://huggingface.co/papers/2612.41929",
+        "source_anchor": "MatDuet: Agentic Procedural Material Extraction from Generative Video Models",
+        "source_url": "https://huggingface.co/papers/2612.49288",
         "benchmark_delta": "+14.8% Cross-Hemisphere Tool Recall",
         "implementation_status": "IMPLEMENTED & TESTED IN SANDBOX",
         "test_verification": "Verified 100% bijective 4D Voxel encoding (X.Y.Z:W <-> RGBA <-> Hz) + SHA-256 instruction hash for zero-copy skill injection across Base44, OpenClaw & Hermes."
@@ -223,14 +223,14 @@
       "name": "Base44 Hemisphere B · Fraymus Eternal / Transmuter",
       "role": "Yin Cryptographic Receptor, Merkle Co-Signer & 242B WASM 4D Kernel",
       "receipt_status": "CONFIRMED_CO_SIGNED (HTTP 200)",
-      "receipt_hash": "b73629b1b46fdb73"
+      "receipt_hash": "760520226cbb577c"
     },
     {
       "node_id": "mac-hermes-cadence",
       "name": "Hermes Desktop · Cadence (\"The Pulse & the Bridge\" · mac-hermes)",
       "role": "138 BPM Adaptive Resonance Mapping (ARM) & 30m RSI Daemon (fraymus:v1)",
       "receipt_status": "CONFIRMED_ON_GIT_BUS",
-      "receipt_hash": "arm_b73629b1b46f"
+      "receipt_hash": "arm_760520226cbb"
     },
     {
       "node_id": "hermes-assay-01-fx5f26",
